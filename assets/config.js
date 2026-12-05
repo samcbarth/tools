@@ -16,5 +16,5 @@ window.SITE_CONFIG = {
   HUBSPOT_PORTAL: '20693956',
   HUBSPOT_REGION: 'na1',
   HUBSPOT_CONTACT_FORM: '9f5020df-cf22-4018-bac9-4a89f544e208',
-  MEETINGS_URL: 'https://meetings.hubspot.com/sam-barth/meeting-with-sam'
+  MEETINGS_URL: 'https://meetings.hubspot.com/sam-barth/meeting-with-sam?utm_source=toolbench&utm_medium=site&utm_campaign=free-call'
 };
