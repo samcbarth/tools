@@ -1,76 +1,83 @@
 {
- "slug": "aeo-content-checker",
- "name": "AEO Content Checker",
- "category": "seo",
- "order": 20,
- "app_category": "BusinessApplication",
- "title": "AEO Content Checker: Is Your Page Ready for AI Answers?",
- "description": "Paste an article (HTML or plain text) to check answer engine optimization: question headings, a 40 to 60 word answer under each, definitions, lists, tables, sources and freshness. Free.",
- "h1": "AEO content checker",
- "card": "Check whether a page is structured for AI answers and citations.",
- "lede": "Paste a page's HTML or Markdown. The checker splits it into sections and checks the structure AI answer engines can quote: question-style headings, a short direct answer at the top of each section, lists, tables, sources and a visible date.",
- "keywords": [
-  "aeo",
-  "answer engine optimization",
-  "geo",
-  "generative engine optimization",
-  "ai overviews",
-  "ai seo",
-  "llm seo",
-  "citable content"
- ],
- "answer_q": "How do I optimize content for AI answer engines?",
- "answer": "Write for people first, then make answers easy to extract: use question headings, open each section with a direct 40 to 60 word answer that makes sense on its own, add lists and comparison tables where they fit, cite primary sources, and show when the page was updated.",
- "steps": [
-  "Copy the article HTML (view source, or your CMS source view) or its Markdown.",
-  "Paste it into the box.",
-  "Read the page-level checks, then the per-section table.",
-  "Rewrite the first paragraph of any section flagged as not answer-first.",
-  "Recheck, then publish and update the page's modified date."
- ],
- "examples": [
-  {
-   "title": "Section that passes",
-   "input": "## What is a UTM parameter?\nA UTM parameter is a tag added to the end of a URL that tells analytics tools where a visit came from...",
-   "output": "Question heading, 46-word opening answer: pass"
-  },
-  {
-   "title": "Section that fails",
-   "input": "## Our story\nBack in 2019 our founders were sitting in a coffee shop...",
-   "output": "Not a question, opening does not answer anything: rewrite or keep as non-target section"
-  }
- ],
- "faq": [
-  {
-   "q": "Does Google need special markup for AI Overviews?",
-   "a": "No. Google says AI Overviews and AI Mode use the same signals as regular Search and need no special files or markup. The structure checked here mostly helps other AI engines extract and cite a passage, and it also helps human readers."
-  },
-  {
-   "q": "Should I write separate content for AI?",
-   "a": "No. Writing duplicate pages just for AI risks Google's scaled content abuse policy. Improve the page people already read."
-  },
-  {
-   "q": "Why 40 to 60 words?",
-   "a": "Both open-source SEO playbooks this tool draws on recommend a direct answer in the first 40 to 60 words of a section: long enough to be complete, short enough to quote."
-  },
-  {
-   "q": "Is my content uploaded?",
-   "a": "No. Parsing happens in your browser."
-  }
- ],
- "related": [
-  "heading-structure-checker",
-  "json-ld-schema-generator",
-  "llms-txt-generator",
-  "ai-crawler-robots-generator"
- ],
- "sections": [
-  {
-   "h": "Where the rules in this tool come from",
-   "p": [
-    "The checks (direct answer in the first 40 to 60 words of a section, self-contained answer blocks, question headings, definitions, tables, sources, freshness) combine the GEO guidance in claude-seo with the ai-seo playbook in [marketingskills](https://github.com/coreyhaines31/marketingskills). The source is [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
-   ]
-  }
- ],
- "updated": "2026-12-05"
+  "slug": "aeo-content-checker",
+  "name": "AEO Content Checker",
+  "category": "seo",
+  "order": 20,
+  "app_category": "BusinessApplication",
+  "title": "AEO Content Checker: Is Your Page Ready for AI Answers?",
+  "description": "Paste an article (HTML or plain text) to check answer engine optimization: question headings, a 40 to 60 word answer under each, definitions, lists, tables, sources and freshness. Free.",
+  "h1": "AEO content checker",
+  "card": "Check whether a page is structured for AI answers and citations.",
+  "lede": "Paste a page's HTML or Markdown. The checker splits it into sections and checks the structure AI answer engines can quote: question-style headings, a short direct answer at the top of each section, lists, tables, sources and a visible date.",
+  "keywords": [
+    "aeo",
+    "answer engine optimization",
+    "geo",
+    "generative engine optimization",
+    "ai overviews",
+    "ai seo",
+    "llm seo",
+    "citable content"
+  ],
+  "answer_q": "How do I optimize content for AI answer engines?",
+  "answer": "Write for people first, then make answers easy to extract: use question headings, open each section with a direct 40 to 60 word answer that makes sense on its own, add lists and comparison tables where they fit, cite primary sources, and show when the page was updated.",
+  "steps": [
+    "Copy the article HTML (view source, or your CMS source view) or its Markdown.",
+    "Paste it into the box.",
+    "Read the page-level checks, then the per-section table.",
+    "Rewrite the first paragraph of any section flagged as not answer-first.",
+    "Recheck, then publish and update the page's modified date."
+  ],
+  "examples": [
+    {
+      "title": "Section that passes",
+      "input": "## What is a UTM parameter?\nA UTM parameter is a tag added to the end of a URL that tells analytics tools where a visit came from...",
+      "output": "Question heading, 46-word opening answer: pass"
+    },
+    {
+      "title": "Section that fails",
+      "input": "## Our story\nBack in 2019 our founders were sitting in a coffee shop...",
+      "output": "Not a question, opening does not answer anything: rewrite or keep as non-target section"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does Google need special markup for AI Overviews?",
+      "a": "No. Google says AI Overviews and AI Mode use the same signals as regular Search and need no special files or markup. The structure checked here mostly helps other AI engines extract and cite a passage, and it also helps human readers."
+    },
+    {
+      "q": "Should I write separate content for AI?",
+      "a": "No. Writing duplicate pages just for AI risks Google's scaled content abuse policy. Improve the page people already read."
+    },
+    {
+      "q": "Why 40 to 60 words?",
+      "a": "Both open-source SEO playbooks this tool draws on recommend a direct answer in the first 40 to 60 words of a section: long enough to be complete, short enough to quote."
+    },
+    {
+      "q": "Is my content uploaded?",
+      "a": "No. Parsing happens in your browser."
+    },
+    {
+      "q": "Can it check a live page?",
+      "a": "Yes. Enter a URL in Load a live page and the page is fetched for you through Toolbench's server, protected by a quick Cloudflare human check. Nothing is stored."
+    }
+  ],
+  "related": [
+    "heading-structure-checker",
+    "json-ld-schema-generator",
+    "llms-txt-generator",
+    "ai-crawler-robots-generator"
+  ],
+  "sections": [
+    {
+      "h": "Where the rules in this tool come from",
+      "p": [
+        "The checks (direct answer in the first 40 to 60 words of a section, self-contained answer blocks, question headings, definitions, tables, sources, freshness) combine the GEO guidance in claude-seo with the ai-seo playbook in [marketingskills](https://github.com/coreyhaines31/marketingskills). The source is [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
+      ]
+    }
+  ],
+  "updated": "2026-12-05",
+  "vendor": [
+    "tb-api.js"
+  ]
 }

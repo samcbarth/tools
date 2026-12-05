@@ -31,7 +31,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Toolbench Dispatch RSS" href="/feed.xml">
 <link rel="alternate" type="application/feed+json" title="Toolbench Dispatch JSON Feed" href="/news/feed.json">
-<link rel="stylesheet" href="/assets/style.css?v=076f551b1a">
+<link rel="stylesheet" href="/assets/style.css?v=db6d5a2c4e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@900&family=Inter:wght@400;500;700&display=swap">
@@ -91,9 +91,10 @@
   }
  ]
 }</script>
-<script src="/assets/config.js?v=076f551b1a" defer></script>
-<script src="/assets/site.js?v=076f551b1a" defer></script>
-<script src="/assets/tools/heading-structure-checker.js?v=076f551b1a" defer></script>
+<script src="/assets/config.js?v=db6d5a2c4e" defer></script>
+<script src="/assets/site.js?v=db6d5a2c4e" defer></script>
+<script src="/assets/vendor/tb-api.js?v=db6d5a2c4e" defer></script>
+<script src="/assets/tools/heading-structure-checker.js?v=db6d5a2c4e" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -112,6 +113,7 @@
 <p class="lede">Paste the HTML of a page. You get its heading outline as an indented tree plus a list of problems that hurt accessibility and make the page harder for search engines and AI tools to understand.</p>
 <p class="privacy-note">Runs entirely in your browser. Nothing you type, paste or open here is uploaded to any server.</p>
 <section class="tool" aria-label="Heading Structure Checker" id="tool">
+<div class="tb-urlfetch" data-fill="html:#hs-in"></div>
 <div class="field"><label for="hs-in">Page HTML</label>
 <textarea id="hs-in" class="mono">&lt;header&gt;&lt;h1&gt;Acme&lt;/h1&gt;&lt;/header&gt;
 &lt;main&gt;
@@ -139,7 +141,7 @@
 
 <div class="ad-slot" data-slot="mid_content"></div>
 <h2>Frequently asked questions</h2>
-<h3>Is more than one H1 bad for SEO?</h3><p>Google has said multiple H1s are not a ranking problem by themselves. One clear H1 is still the cleanest structure for readers, screen readers and AI tools, so the checker flags it as a warning.</p><h3>Does it fetch my page?</h3><p>No. Browsers block one site from reading another, so paste the HTML yourself.</p><h3>Why do skipped levels matter?</h3><p>Screen reader users jump between headings by level. A jump from H2 to H4 suggests missing content and makes the outline confusing.</p>
+<h3>Is more than one H1 bad for SEO?</h3><p>Google has said multiple H1s are not a ranking problem by themselves. One clear H1 is still the cleanest structure for readers, screen readers and AI tools, so the checker flags it as a warning.</p><h3>Does it fetch my page?</h3><p>No. Browsers block one site from reading another, so paste the HTML yourself.</p><h3>Why do skipped levels matter?</h3><p>Screen reader users jump between headings by level. A jump from H2 to H4 suggests missing content and makes the outline confusing.</p><h3>Can it check a live page?</h3><p>Yes. Enter a URL in Load a live page and the page is fetched for you through Toolbench&#x27;s server, protected by a quick Cloudflare human check. Nothing is stored.</p>
 
 <div class="ad-slot" data-slot="end_content"></div>
 </article>

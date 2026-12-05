@@ -1,0 +1,65 @@
+{
+ "slug": "broken-link-checker",
+ "name": "Broken Link Checker",
+ "category": "seo",
+ "order": 22,
+ "app_category": "DeveloperApplication",
+ "vendor": [
+  "tb-api.js"
+ ],
+ "title": "Broken Link Checker: Find 404s and Redirected Links on a Page",
+ "description": "Check the links on any web page for 404s, server errors, timeouts and redirects. See the status of each link and export the broken ones to CSV. Free, one page at a time.",
+ "h1": "Broken link checker",
+ "card": "Find 404s and redirected links on any page.",
+ "lede": "Enter a page URL. The tool reads its links and checks each one, then shows which are broken, which redirect and which are fine. Export the list to hand to whoever edits the page.",
+ "keywords": [
+  "broken link checker",
+  "check links on page",
+  "404 checker",
+  "dead link finder",
+  "link checker"
+ ],
+ "answer_q": "How do I find broken links on a web page?",
+ "answer": "Collect every link on the page, request each one and look at the status code. Anything in the 400s (such as 404 Not Found) or 500s is broken; 3xx means it redirects and is worth updating to the final URL. This tool does that for up to 25 links per check.",
+ "steps": [
+  "Enter the page URL.",
+  "Pass the quick human check.",
+  "Filter to broken or redirected links.",
+  "Download the CSV and fix the links in your CMS."
+ ],
+ "examples": [
+  {
+   "title": "Old blog post",
+   "text": "Older posts often link to pages that moved. Check them yearly and update or remove dead links."
+  },
+  {
+   "title": "Resource pages",
+   "text": "Pages full of outbound links decay fastest. Check them every quarter."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are only some links checked?",
+   "a": "To keep the free tool fast and fair, each check covers the first 25 unique links in the page HTML. Check deeper pages separately."
+  },
+  {
+   "q": "Why does a working link show 403?",
+   "a": "Some sites block automated requests even when the page works in a browser. Open those links yourself to confirm."
+  },
+  {
+   "q": "Why is there a human check?",
+   "a": "This tool fetches pages through Toolbench's server, so it is protected by Cloudflare Turnstile to keep bots and scrapers from abusing it. Most visitors never see a challenge; occasionally you may be asked to tick a box."
+  },
+  {
+   "q": "Is the page I check stored?",
+   "a": "No. The server fetches the URL, returns the result to your browser and keeps nothing. Private and local network addresses are blocked."
+  }
+ ],
+ "related": [
+  "redirect-chain-checker",
+  "heading-structure-checker",
+  "robots-sitemap-checker",
+  "security-headers-checker"
+ ],
+ "updated": "2026-12-05"
+}

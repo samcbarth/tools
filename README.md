@@ -1,6 +1,6 @@
 # Toolbench (tools.samcbarth.com)
 
-67 free browser tools for marketers, HubSpot admins, developers and small business, plus a news section (Toolbench Dispatch). Part of the samcbarth.com site network; shared rules live in `C:\SamSites\NETWORK.md`.
+71 free browser tools for marketers, HubSpot admins, developers and small business, plus a news section (Toolbench Dispatch). Part of the samcbarth.com site network; shared rules live in `C:\SamSites\NETWORK.md`.
 
 Every tool runs entirely in the visitor's browser. Nothing a visitor enters is uploaded.
 

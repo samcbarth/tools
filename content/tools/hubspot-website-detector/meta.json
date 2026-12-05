@@ -1,0 +1,74 @@
+{
+ "slug": "hubspot-website-detector",
+ "name": "HubSpot Website Detector",
+ "category": "hubspot",
+ "order": 24,
+ "app_category": "BusinessApplication",
+ "vendor": [
+  "tb-api.js"
+ ],
+ "title": "Is This Site Using HubSpot? Website Detector for Tracking Code, Portal ID and Forms",
+ "description": "Check any website for the HubSpot tracking code, portal (Hub) ID, HubSpot forms, chat, cookie banner, meetings embeds and CMS hosting, plus other marketing tools like GA4, GTM, Meta pixel, Marketo and Pardot.",
+ "h1": "HubSpot website detector",
+ "card": "See if a site runs HubSpot: tracking code, portal ID, forms, chat, CMS.",
+ "lede": "Enter a URL and the tool fetches the page and looks for HubSpot's tracking code, the portal ID, forms, chat widget, cookie banner, meetings embeds and CMS hosting. It also lists other marketing and analytics tools it finds.",
+ "keywords": [
+  "is this site using hubspot",
+  "hubspot tracking code checker",
+  "find hubspot portal id",
+  "hubspot detector",
+  "hub id lookup",
+  "website tech lookup"
+ ],
+ "answer_q": "How can I tell if a website uses HubSpot?",
+ "answer": "Look in the page source for a script from `js.hs-scripts.com/<number>.js`. That is the HubSpot tracking code and the number is the portal (Hub) ID. HubSpot forms load from `js.hsforms.net`, chat from `js.usemessages.com`, and sites hosted on HubSpot's CMS send `x-hs-` response headers. This tool checks all of these for you.",
+ "steps": [
+  "Enter the site URL (the home page is usually best).",
+  "Pass the quick human check.",
+  "Read the HubSpot findings and the portal ID if one was found.",
+  "Check the other tools list for analytics, ads and competing marketing platforms."
+ ],
+ "examples": [
+  {
+   "title": "Prospect research",
+   "text": "Before a sales call, check whether the prospect already has HubSpot tracking on their site and whether forms are HubSpot forms or another tool."
+  },
+  {
+   "title": "Audit your own site",
+   "text": "After a redesign, confirm the tracking code is still on the page and points to the right portal ID."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does it say no tracking code when I know the site uses HubSpot?",
+   "a": "The tool reads the HTML the server sends. If HubSpot is added through Google Tag Manager or another script after the page loads, it will not be in that HTML. A GTM container in the results is a hint that more tools load later."
+  },
+  {
+   "q": "Is the portal ID private?",
+   "a": "No. It is in the public page source of every site that runs the tracking code."
+  },
+  {
+   "q": "Why is there a human check?",
+   "a": "This tool fetches pages through Toolbench's server, so it is protected by Cloudflare Turnstile to keep bots and scrapers from abusing it. Most visitors never see a challenge; occasionally you may be asked to tick a box."
+  },
+  {
+   "q": "Is the page I check stored?",
+   "a": "No. The server fetches the URL, returns the result to your browser and keeps nothing. Private and local network addresses are blocked."
+  }
+ ],
+ "related": [
+  "hubspot-portal-audit-checklist",
+  "security-headers-checker",
+  "redirect-chain-checker",
+  "email-authentication-checker"
+ ],
+ "sections": [
+  {
+   "h": "Need HubSpot help?",
+   "p": [
+    "Found something broken, or no tracking at all? [Book a call with Sam](https://meetings.hubspot.com/sam-barth/meeting-with-sam?utm_source=toolbench&utm_medium=tool&utm_campaign=hubspot-detector) and we will look at it together."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

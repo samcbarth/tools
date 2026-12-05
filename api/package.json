@@ -1,0 +1,6 @@
+{
+  "name": "toolbench-api",
+  "private": true,
+  "type": "module",
+  "description": "Turnstile-gated URL fetch API for tools.samcbarth.com (Cloudflare Worker + Vercel Function)"
+}

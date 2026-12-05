@@ -1,0 +1,67 @@
+{
+ "slug": "redirect-chain-checker",
+ "name": "Redirect Chain Checker",
+ "category": "seo",
+ "order": 20,
+ "app_category": "DeveloperApplication",
+ "vendor": [
+  "tb-api.js"
+ ],
+ "title": "Redirect Checker: See Every 301 and 302 Hop, Status Code and Delay",
+ "description": "Follow a URL through every redirect and see each hop's status code, location and response time. Flags redirect chains, temporary 302s, HTTP to HTTPS issues, loops and canonical mismatches.",
+ "h1": "Redirect chain checker",
+ "card": "Trace every redirect hop with status codes and timing.",
+ "lede": "Enter a URL to follow it hop by hop, exactly as a browser or Googlebot would. See each status code, where it points and how long it took, plus warnings for chains, temporary redirects and canonical tags that disagree with the final URL.",
+ "keywords": [
+  "redirect checker",
+  "301 redirect checker",
+  "redirect chain",
+  "http status checker",
+  "check redirects",
+  "302 vs 301"
+ ],
+ "answer_q": "What is a redirect chain and why does it matter?",
+ "answer": "A redirect chain is when a URL redirects to another URL that redirects again before reaching the final page. Each extra hop adds delay, and search engines may stop following long chains. Point old URLs straight at the final destination with a single 301.",
+ "steps": [
+  "Enter the URL to test, including old or short links.",
+  "Pass the quick human check.",
+  "Read each hop and its status.",
+  "Fix any warnings: collapse chains into one hop and use 301 for permanent moves."
+ ],
+ "examples": [
+  {
+   "title": "Typical chain",
+   "input": "http://example.com",
+   "output": "301 to https://example.com, 301 to https://www.example.com, 200"
+  },
+  {
+   "title": "After a migration",
+   "text": "Test a handful of old URLs from your previous site to confirm each lands on the right page in one hop."
+  }
+ ],
+ "faq": [
+  {
+   "q": "301 or 302?",
+   "a": "Use 301 (or 308) for permanent moves so search engines transfer signals to the new URL. Use 302 (or 307) only for temporary moves."
+  },
+  {
+   "q": "Does it follow JavaScript or meta refresh redirects?",
+   "a": "It follows HTTP redirects (3xx with a Location header) and reports a meta refresh tag if the final page has one. JavaScript redirects are not run."
+  },
+  {
+   "q": "Why is there a human check?",
+   "a": "This tool fetches pages through Toolbench's server, so it is protected by Cloudflare Turnstile to keep bots and scrapers from abusing it. Most visitors never see a challenge; occasionally you may be asked to tick a box."
+  },
+  {
+   "q": "Is the page I check stored?",
+   "a": "No. The server fetches the URL, returns the result to your browser and keeps nothing. Private and local network addresses are blocked."
+  }
+ ],
+ "related": [
+  "security-headers-checker",
+  "broken-link-checker",
+  "robots-sitemap-checker",
+  "hreflang-generator"
+ ],
+ "updated": "2026-12-05"
+}

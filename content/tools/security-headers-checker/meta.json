@@ -1,0 +1,66 @@
+{
+ "slug": "security-headers-checker",
+ "name": "HTTP Security Headers Checker",
+ "category": "seo",
+ "order": 21,
+ "app_category": "DeveloperApplication",
+ "vendor": [
+  "tb-api.js"
+ ],
+ "title": "Security Headers Checker: HSTS, CSP, X-Frame-Options and More, Graded",
+ "description": "Check a site's HTTP response headers for HSTS, Content-Security-Policy, X-Content-Type-Options, frame protection, Referrer-Policy and Permissions-Policy. Get a grade, fixes, and the full header list.",
+ "h1": "HTTP security headers checker",
+ "card": "Grade a site's security headers and see what to add.",
+ "lede": "Enter a URL to see the response headers it sends and how its security headers stack up. Each missing or weak header comes with a short explanation and a suggested value.",
+ "keywords": [
+  "security headers checker",
+  "http headers checker",
+  "hsts check",
+  "content security policy check",
+  "x-frame-options",
+  "response headers"
+ ],
+ "answer_q": "Which security headers should a website send?",
+ "answer": "At minimum: Strict-Transport-Security (forces HTTPS), X-Content-Type-Options: nosniff, frame protection (X-Frame-Options or a CSP frame-ancestors rule), Referrer-Policy, and ideally a Content-Security-Policy and Permissions-Policy. Also avoid headers that reveal server software versions.",
+ "steps": [
+  "Enter the URL.",
+  "Pass the quick human check.",
+  "Review the grade and each header's status.",
+  "Add missing headers in your server, CDN or hosting settings."
+ ],
+ "examples": [
+  {
+   "title": "Static site on a CDN",
+   "text": "Most CDNs (Cloudflare, Netlify, Vercel) let you add response headers in a config file or dashboard rule."
+  },
+  {
+   "title": "HubSpot CMS",
+   "text": "HubSpot sets HSTS when HTTPS is enforced. Other headers depend on your HubSpot plan's domain security settings."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How is the grade calculated?",
+   "a": "Each important header earns points (HSTS and CSP count most), and headers that leak server versions cost a little. It is a quick guide, not a full security audit."
+  },
+  {
+   "q": "Will adding a CSP break my site?",
+   "a": "It can, if it blocks scripts you use. Start with Content-Security-Policy-Report-Only to see what would be blocked before enforcing it."
+  },
+  {
+   "q": "Why is there a human check?",
+   "a": "This tool fetches pages through Toolbench's server, so it is protected by Cloudflare Turnstile to keep bots and scrapers from abusing it. Most visitors never see a challenge; occasionally you may be asked to tick a box."
+  },
+  {
+   "q": "Is the page I check stored?",
+   "a": "No. The server fetches the URL, returns the result to your browser and keeps nothing. Private and local network addresses are blocked."
+  }
+ ],
+ "related": [
+  "redirect-chain-checker",
+  "hubspot-website-detector",
+  "ai-crawler-robots-generator",
+  "jwt-decoder"
+ ],
+ "updated": "2026-12-05"
+}

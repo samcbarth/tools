@@ -31,7 +31,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Toolbench Dispatch RSS" href="/feed.xml">
 <link rel="alternate" type="application/feed+json" title="Toolbench Dispatch JSON Feed" href="/news/feed.json">
-<link rel="stylesheet" href="/assets/style.css?v=076f551b1a">
+<link rel="stylesheet" href="/assets/style.css?v=db6d5a2c4e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@900&family=Inter:wght@400;500;700&display=swap">
@@ -91,9 +91,10 @@
   }
  ]
 }</script>
-<script src="/assets/config.js?v=076f551b1a" defer></script>
-<script src="/assets/site.js?v=076f551b1a" defer></script>
-<script src="/assets/tools/aeo-content-checker.js?v=076f551b1a" defer></script>
+<script src="/assets/config.js?v=db6d5a2c4e" defer></script>
+<script src="/assets/site.js?v=db6d5a2c4e" defer></script>
+<script src="/assets/vendor/tb-api.js?v=db6d5a2c4e" defer></script>
+<script src="/assets/tools/aeo-content-checker.js?v=db6d5a2c4e" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -112,6 +113,7 @@
 <p class="lede">Paste a page&#x27;s HTML or Markdown. The checker splits it into sections and checks the structure AI answer engines can quote: question-style headings, a short direct answer at the top of each section, lists, tables, sources and a visible date.</p>
 <p class="privacy-note">Runs entirely in your browser. Nothing you type, paste or open here is uploaded to any server.</p>
 <section class="tool" aria-label="AEO Content Checker" id="tool">
+<div class="tb-urlfetch" data-fill="html:#ae-in"></div>
 <div class="field"><label for="ae-in">Article HTML or Markdown</label>
 <textarea id="ae-in" class="mono" style="min-height:220px">&lt;h1&gt;UTM parameters explained&lt;/h1&gt;
 &lt;p&gt;Updated December 5, 2026&lt;/p&gt;
@@ -140,14 +142,14 @@ Back in 2019 our founders were sitting in a coffee shop...</pre><p><strong>Resul
 <h2>Where the rules in this tool come from</h2><p>The checks (direct answer in the first 40 to 60 words of a section, self-contained answer blocks, question headings, definitions, tables, sources, freshness) combine the GEO guidance in claude-seo with the ai-seo playbook in <a href="https://github.com/coreyhaines31/marketingskills">marketingskills</a>. The source is <a href="https://github.com/AgriciDaniel/claude-seo">AgriciDaniel/claude-seo</a> on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser.</p>
 <div class="ad-slot" data-slot="mid_content"></div>
 <h2>Frequently asked questions</h2>
-<h3>Does Google need special markup for AI Overviews?</h3><p>No. Google says AI Overviews and AI Mode use the same signals as regular Search and need no special files or markup. The structure checked here mostly helps other AI engines extract and cite a passage, and it also helps human readers.</p><h3>Should I write separate content for AI?</h3><p>No. Writing duplicate pages just for AI risks Google&#x27;s scaled content abuse policy. Improve the page people already read.</p><h3>Why 40 to 60 words?</h3><p>Both open-source SEO playbooks this tool draws on recommend a direct answer in the first 40 to 60 words of a section: long enough to be complete, short enough to quote.</p><h3>Is my content uploaded?</h3><p>No. Parsing happens in your browser.</p>
+<h3>Does Google need special markup for AI Overviews?</h3><p>No. Google says AI Overviews and AI Mode use the same signals as regular Search and need no special files or markup. The structure checked here mostly helps other AI engines extract and cite a passage, and it also helps human readers.</p><h3>Should I write separate content for AI?</h3><p>No. Writing duplicate pages just for AI risks Google&#x27;s scaled content abuse policy. Improve the page people already read.</p><h3>Why 40 to 60 words?</h3><p>Both open-source SEO playbooks this tool draws on recommend a direct answer in the first 40 to 60 words of a section: long enough to be complete, short enough to quote.</p><h3>Is my content uploaded?</h3><p>No. Parsing happens in your browser.</p><h3>Can it check a live page?</h3><p>Yes. Enter a URL in Load a live page and the page is fetched for you through Toolbench&#x27;s server, protected by a quick Cloudflare human check. Nothing is stored.</p>
 
 <div class="ad-slot" data-slot="end_content"></div>
 </article>
 <h2>Related tools</h2>
 <div class="cards"><a class="card" href="/heading-structure-checker/"><h3>Heading Structure Checker</h3><p>See a page&#x27;s H1 to H6 outline and fix skipped or duplicate headings.</p></a><a class="card" href="/json-ld-schema-generator/"><h3>JSON-LD Schema Generator</h3><p>Create LocalBusiness, Article and Product structured data.</p></a><a class="card" href="/llms-txt-generator/"><h3>llms.txt Generator</h3><p>Write an llms.txt file that points AI assistants to your key pages.</p></a><a class="card" href="/ai-crawler-robots-generator/"><h3>AI Crawler robots.txt Generator</h3><p>Decide which AI bots can crawl your site and get robots.txt rules.</p></a></div>
 </main>
-<aside class="side"><div class="side-inner"><p class="side-title">More SEO and AI search tools</p><ul class="side-list"><li><a href="/meta-length-checker/">Meta Title and Description Length Checker</a></li><li><a href="/json-ld-schema-generator/">JSON-LD Schema Generator</a></li><li><a href="/llms-txt-generator/">llms.txt Generator</a></li><li><a href="/robots-sitemap-checker/">robots.txt and Sitemap Checker</a></li><li><a href="/slug-generator/">URL Slug Generator</a></li><li><a href="/heading-structure-checker/">Heading Structure Checker</a></li></ul><p class="side-title">Latest news</p><ul class="side-list"><li><a href="/news/google-ai-plus-loses-pro-models/">Google AI Plus subscribers lose Pro model choice in AI Mode on November 13</a></li><li><a href="/news/hubspot-q3-2026-results/">HubSpot reports Q3 2026 revenue of $947.6 million, up 17%</a></li><li><a href="/news/hubspot-sunsets-design-manager-serverless-node20/">HubSpot sets February 2027 shutdown for design manager serverless functions</a></li><li><a href="/news/chrome-devtools-november-2026/">Chrome DevTools update adds more tools for AI coding agents</a></li></ul><div class="ad-slot" data-slot="sidebar"></div></div></aside>
+<aside class="side"><div class="side-inner"><p class="side-title">More SEO and AI search tools</p><ul class="side-list"><li><a href="/meta-length-checker/">Meta Title and Description Length Checker</a></li><li><a href="/json-ld-schema-generator/">JSON-LD Schema Generator</a></li><li><a href="/llms-txt-generator/">llms.txt Generator</a></li><li><a href="/robots-sitemap-checker/">robots.txt and Sitemap Checker</a></li><li><a href="/slug-generator/">URL Slug Generator</a></li><li><a href="/redirect-chain-checker/">Redirect Chain Checker</a></li></ul><p class="side-title">Latest news</p><ul class="side-list"><li><a href="/news/google-ai-plus-loses-pro-models/">Google AI Plus subscribers lose Pro model choice in AI Mode on November 13</a></li><li><a href="/news/hubspot-q3-2026-results/">HubSpot reports Q3 2026 revenue of $947.6 million, up 17%</a></li><li><a href="/news/hubspot-sunsets-design-manager-serverless-node20/">HubSpot sets February 2027 shutdown for design manager serverless functions</a></li><li><a href="/news/chrome-devtools-november-2026/">Chrome DevTools update adds more tools for AI coding agents</a></li></ul><div class="ad-slot" data-slot="sidebar"></div></div></aside>
 </div></div>
 <footer class="site-foot"><div class="wrap">
 <div class="foot-links">

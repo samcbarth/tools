@@ -31,7 +31,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Toolbench Dispatch RSS" href="/feed.xml">
 <link rel="alternate" type="application/feed+json" title="Toolbench Dispatch JSON Feed" href="/news/feed.json">
-<link rel="stylesheet" href="/assets/style.css?v=076f551b1a">
+<link rel="stylesheet" href="/assets/style.css?v=db6d5a2c4e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@900&family=Inter:wght@400;500;700&display=swap">
@@ -91,9 +91,10 @@
   }
  ]
 }</script>
-<script src="/assets/config.js?v=076f551b1a" defer></script>
-<script src="/assets/site.js?v=076f551b1a" defer></script>
-<script src="/assets/tools/robots-sitemap-checker.js?v=076f551b1a" defer></script>
+<script src="/assets/config.js?v=db6d5a2c4e" defer></script>
+<script src="/assets/site.js?v=db6d5a2c4e" defer></script>
+<script src="/assets/vendor/tb-api.js?v=db6d5a2c4e" defer></script>
+<script src="/assets/tools/robots-sitemap-checker.js?v=db6d5a2c4e" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -112,6 +113,7 @@
 <p class="lede">Paste a robots.txt file to test any path for any crawler, or paste a sitemap to find duplicates, relative URLs and invalid dates.</p>
 <p class="privacy-note">Runs entirely in your browser. Nothing you type, paste or open here is uploaded to any server.</p>
 <section class="tool" aria-label="robots.txt and Sitemap Checker" id="tool">
+<div class="tb-urlfetch" data-fill="origin:#r-site,robots:#r-text,sitemap:#x-text"></div>
 <div class="tabs" role="tablist">
 <button type="button" role="tab" aria-selected="true" data-tab="robots">robots.txt</button>
 <button type="button" role="tab" aria-selected="false" data-tab="sitemap">Sitemap</button>
@@ -173,14 +175,14 @@ Path: /admin/public/help</pre><p><strong>Result</strong></p><pre>ALLOWED. The lo
 <h2>Why does Fetch sometimes fail?</h2><p>This tool asks for the file straight from your browser and never sends your request through a server. Browsers only let one site read another site&#x27;s files when that site allows it (CORS), and most do not for robots.txt. When that happens, open the file in a new tab, copy it, and paste it in.</p>
 <div class="ad-slot" data-slot="mid_content"></div>
 <h2>Frequently asked questions</h2>
-<h3>Does Disallow remove a page from Google?</h3><p>No. Disallow stops crawling, but a blocked URL can still be indexed from links. To keep a page out of results, allow crawling and add a noindex tag.</p><h3>How do I block AI crawlers?</h3><p>Add a group for each crawler you want to block, for example <code>User-agent: GPTBot</code> followed by <code>Disallow: /</code>. Check each AI company&#x27;s documentation for its crawler names.</p><h3>What does a $ at the end of a rule mean?</h3><p>It anchors the rule to the end of the URL. <code>Disallow: /*.pdf$</code> blocks URLs ending in .pdf but not /file.pdf?download=1.</p><h3>How big can a sitemap be?</h3><p>The sitemaps.org protocol allows up to 50,000 URLs and 50 MB uncompressed per file. Larger sites split into several sitemaps listed in a sitemap index.</p>
+<h3>Does Disallow remove a page from Google?</h3><p>No. Disallow stops crawling, but a blocked URL can still be indexed from links. To keep a page out of results, allow crawling and add a noindex tag.</p><h3>How do I block AI crawlers?</h3><p>Add a group for each crawler you want to block, for example <code>User-agent: GPTBot</code> followed by <code>Disallow: /</code>. Check each AI company&#x27;s documentation for its crawler names.</p><h3>What does a $ at the end of a rule mean?</h3><p>It anchors the rule to the end of the URL. <code>Disallow: /*.pdf$</code> blocks URLs ending in .pdf but not /file.pdf?download=1.</p><h3>How big can a sitemap be?</h3><p>The sitemaps.org protocol allows up to 50,000 URLs and 50 MB uncompressed per file. Larger sites split into several sitemaps listed in a sitemap index.</p><h3>Can it check a live page?</h3><p>Yes. Enter a URL in Load a live page and the page is fetched for you through Toolbench&#x27;s server, protected by a quick Cloudflare human check. Nothing is stored.</p>
 <h2>Related news</h2><ul class="news-list"><li><h3><a href="/news/google-september-2026-spam-update-complete/">Google&#x27;s September 2026 spam update finished after nearly two weeks</a></h3><div class="meta-line">October 8, 2026</div></li><li><h3><a href="/news/hubspot-domains-tls-1-2/">HubSpot-hosted domains now require TLS 1.2 or newer</a></h3><div class="meta-line">October 6, 2026</div></li></ul>
 <div class="ad-slot" data-slot="end_content"></div>
 </article>
 <h2>Related tools</h2>
 <div class="cards"><a class="card" href="/llms-txt-generator/"><h3>llms.txt Generator</h3><p>Write an llms.txt file that points AI assistants to your key pages.</p></a><a class="card" href="/json-ld-schema-generator/"><h3>JSON-LD Schema Generator</h3><p>Create LocalBusiness, Article and Product structured data.</p></a><a class="card" href="/regex-tester/"><h3>Regex Tester</h3><p>Test regular expressions with highlights, groups and replace.</p></a><a class="card" href="/meta-length-checker/"><h3>Meta Title and Description Length Checker</h3><p>Measure title tags and meta descriptions in pixels and characters.</p></a></div>
 </main>
-<aside class="side"><div class="side-inner"><p class="side-title">More SEO and AI search tools</p><ul class="side-list"><li><a href="/meta-length-checker/">Meta Title and Description Length Checker</a></li><li><a href="/json-ld-schema-generator/">JSON-LD Schema Generator</a></li><li><a href="/llms-txt-generator/">llms.txt Generator</a></li><li><a href="/slug-generator/">URL Slug Generator</a></li><li><a href="/aeo-content-checker/">AEO Content Checker</a></li><li><a href="/heading-structure-checker/">Heading Structure Checker</a></li></ul><p class="side-title">Latest news</p><ul class="side-list"><li><a href="/news/google-ai-plus-loses-pro-models/">Google AI Plus subscribers lose Pro model choice in AI Mode on November 13</a></li><li><a href="/news/hubspot-q3-2026-results/">HubSpot reports Q3 2026 revenue of $947.6 million, up 17%</a></li><li><a href="/news/hubspot-sunsets-design-manager-serverless-node20/">HubSpot sets February 2027 shutdown for design manager serverless functions</a></li><li><a href="/news/chrome-devtools-november-2026/">Chrome DevTools update adds more tools for AI coding agents</a></li></ul><div class="ad-slot" data-slot="sidebar"></div></div></aside>
+<aside class="side"><div class="side-inner"><p class="side-title">More SEO and AI search tools</p><ul class="side-list"><li><a href="/meta-length-checker/">Meta Title and Description Length Checker</a></li><li><a href="/json-ld-schema-generator/">JSON-LD Schema Generator</a></li><li><a href="/llms-txt-generator/">llms.txt Generator</a></li><li><a href="/slug-generator/">URL Slug Generator</a></li><li><a href="/aeo-content-checker/">AEO Content Checker</a></li><li><a href="/redirect-chain-checker/">Redirect Chain Checker</a></li></ul><p class="side-title">Latest news</p><ul class="side-list"><li><a href="/news/google-ai-plus-loses-pro-models/">Google AI Plus subscribers lose Pro model choice in AI Mode on November 13</a></li><li><a href="/news/hubspot-q3-2026-results/">HubSpot reports Q3 2026 revenue of $947.6 million, up 17%</a></li><li><a href="/news/hubspot-sunsets-design-manager-serverless-node20/">HubSpot sets February 2027 shutdown for design manager serverless functions</a></li><li><a href="/news/chrome-devtools-november-2026/">Chrome DevTools update adds more tools for AI coding agents</a></li></ul><div class="ad-slot" data-slot="sidebar"></div></div></aside>
 </div></div>
 <footer class="site-foot"><div class="wrap">
 <div class="foot-links">
