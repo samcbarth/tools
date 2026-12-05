@@ -91,4 +91,20 @@ Client-side, no backend needed:
 - HubSpot: `hubspot-portal-audit-checklist`, `lead-scoring-model-builder`, `deal-pipeline-forecast-calculator`, `lifecycle-stage-mapper`, plus `email-signature-generator` (marketing).
 - Bring-your-own-key AI (`assets/vendor/tb-byok.js`): `ai-subject-line-rewriter`, `ai-meta-description-writer`, `ai-cold-email-rewriter`. The visitor's key goes straight from their browser to Anthropic, OpenAI or Google and lives in sessionStorage only. Anthropic calls send `anthropic-dangerous-direct-browser-access: true`; OpenAI and Gemini model lists load from the provider with the visitor's key.
 
-The backend (URL audits, HubSpot website detector, Turnstile humans-only gate) is planned in `PLAN-batch2.md` and not built yet.
+
+## Backend (api/)
+
+`api/src/handler.js` is one Web-standard handler deployed twice:
+
+- Cloudflare Worker `toolbench-api` (primary): https://toolbench-api.toolbench-api.workers.dev/check. Deploy: `cd api && npx wrangler deploy`. Free plan subrequest cap, so `MAX_LINKS = 25` in `wrangler.toml`.
+- Vercel project `toolbench-api` (fallback): https://toolbench-api.vercel.app/api/check. Deploy: `cd api && npx vercel deploy --prod --yes`.
+
+`POST /check {url, token, links?, extras?: ["robots","sitemap","llms"]}` follows redirects (max 10, 10 s timeout, 2 MB cap), optionally checks the page's links and fetches robots.txt, sitemap.xml and llms.txt.
+
+Humans only: every call needs a fresh Cloudflare Turnstile token (widget "Toolbench API", domains tools.samcbarth.com and localhost, sitekey in `assets/vendor/tb-api.js`). The server verifies it with siteverify (single use, hostname checked), enforces Origin (tools.samcbarth.com, localhost:8822), rejects bot user agents and requests without Accept-Language, rate limits 20 per minute per IP, and blocks private, local and non-standard-port targets (SSRF guard with a DNS check).
+
+Secrets: `TURNSTILE_SECRET` is a Worker secret and a Vercel env var, never in the repo. Local copy: `C:\Users\samcb\.secrets\toolbench-turnstile.env`.
+
+Client: `assets/vendor/tb-api.js` (`TBAPI.check(url, opts)`, Cloudflare first, Vercel on 5xx or network failure). Any tool can add `<div class="tb-urlfetch" data-fill="html:#textarea"></div>` plus `"vendor": ["tb-api.js"]` to get a "Load a live page" row.
+
+Backend tools: `hubspot-website-detector`, `redirect-chain-checker`, `security-headers-checker`, `broken-link-checker`; live-page rows on `og-preview`, `robots-sitemap-checker`, `aeo-content-checker`, `heading-structure-checker`.

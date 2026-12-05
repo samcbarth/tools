@@ -1,5 +1,7 @@
 # Toolbench batch 2 plan (2026-12-05)
 
+Status 2026-12-05: built and live. AEO audit by URL ships as the live-page row on aeo-content-checker rather than a separate page. See README, Backend.
+
 Decisions from Sam: all four tool groups, backend on both Cloudflare and Vercel, LLM tools as bring-your-own-key.
 
 ## Backend: one codebase, two hosts
