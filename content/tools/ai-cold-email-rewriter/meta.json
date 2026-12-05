@@ -1,0 +1,71 @@
+{
+ "slug": "ai-cold-email-rewriter",
+ "name": "AI Cold Email Rewriter",
+ "category": "ai",
+ "order": 22,
+ "app_category": "BusinessApplication",
+ "vendor": [
+  "tb-byok.js"
+ ],
+ "title": "AI Cold Email Rewriter: Shorter, Clearer, Less Salesy (Bring Your Own Key)",
+ "description": "Rewrite a cold email with Claude, GPT or Gemini using your own API key. The rewrite follows proven cold email rules: under 100 words, one ask, no cliches, a specific reason for writing. Then check it with the free cold email checker.",
+ "h1": "AI cold email rewriter",
+ "card": "Rewrite cold emails to be shorter and more human with your own AI key.",
+ "lede": "Paste a draft and a line about the prospect. The model rewrites it to be short, specific and low-pressure, keeping your facts and dropping filler, then lists what it changed. Run the result through the cold email checker before you send.",
+ "keywords": [
+  "cold email rewriter",
+  "ai cold email",
+  "rewrite sales email",
+  "cold outreach ai",
+  "chatgpt cold email"
+ ],
+ "answer_q": "What makes a cold email work?",
+ "answer": "A specific reason you are writing to this person, one clear problem you can help with, proof in a sentence, and one easy ask. Most good cold emails are under 100 words, avoid cliches like \"I hope this finds you well\", and read like a note from a person, not a template.",
+ "steps": [
+  "Choose a provider and paste your API key.",
+  "Paste your draft email.",
+  "Add a line about the prospect and what you offer.",
+  "Press Rewrite, read the changes, and edit anything the model got wrong.",
+  "Check the result in the cold email checker."
+ ],
+ "examples": [
+  {
+   "title": "Long template",
+   "input": "A 220-word email that opens with \"I hope this email finds you well\" and asks for a 30-minute call",
+   "output": "A 70-word note that opens with the prospect's situation and asks a yes/no question"
+  },
+  {
+   "title": "Keep it true",
+   "text": "The model is told not to invent results, customers or numbers. If your draft has no proof, it leaves a placeholder for you to fill in."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is my API key safe?",
+   "a": "The key is sent only from your browser to the provider you choose (Anthropic, OpenAI or Google). Toolbench has no server in that path and never sees it. It is kept in this tab's session storage and cleared when the tab closes. For extra safety, create a separate key with a low spending limit."
+  },
+  {
+   "q": "Why do I need my own key?",
+   "a": "Each request costs money at the AI provider. Using your own key keeps the tool free and means your text goes to a provider you already trust, under your own account's data terms."
+  },
+  {
+   "q": "Will it make up facts about me or the prospect?",
+   "a": "The instructions forbid inventing names, numbers, customers or results, and ask for [placeholders] where something is missing. Always read the rewrite before sending."
+  }
+ ],
+ "related": [
+  "cold-email-checker",
+  "ai-subject-line-rewriter",
+  "email-subject-line-checker",
+  "email-signature-generator"
+ ],
+ "sections": [
+  {
+   "h": "How the AI part works",
+   "p": [
+    "You pick a provider and paste your own API key. The request goes directly from your browser to that provider's API, so you pay them directly for what you use, usually a fraction of a cent per run. The rewrite rules mirror the checks in the cold email checker, so a rewrite should score well there. Read it anyway: you are the one sending it."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

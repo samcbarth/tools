@@ -1,0 +1,66 @@
+{
+ "slug": "email-authentication-checker",
+ "name": "SPF, DKIM and DMARC Checker",
+ "category": "marketing",
+ "order": 20,
+ "app_category": "BusinessApplication",
+ "title": "SPF, DKIM and DMARC Checker: Test Email Authentication Free",
+ "description": "Enter a domain to look up its SPF, DKIM, DMARC and MX records live, count SPF DNS lookups against the limit of 10, and get a pass or fix list for email deliverability.",
+ "h1": "SPF, DKIM and DMARC checker",
+ "card": "Look up a domain's SPF, DKIM, DMARC and MX records and fix gaps.",
+ "lede": "Type a sending domain. The tool queries public DNS from your browser, checks the SPF record (including the 10 DNS lookup limit), looks for DKIM keys on common selectors or your own, reads the DMARC policy, and lists what to fix.",
+ "keywords": [
+  "spf checker",
+  "dmarc checker",
+  "dkim checker",
+  "email authentication",
+  "deliverability",
+  "mx lookup",
+  "dns lookup"
+ ],
+ "answer_q": "How do I check if my domain has SPF, DKIM and DMARC?",
+ "answer": "Look up three DNS TXT records: the SPF record on the domain itself (starts with `v=spf1`), a DKIM key at `selector._domainkey.domain`, and the DMARC record at `_dmarc.domain` (starts with `v=DMARC1`). This tool does all three lookups and explains each result.",
+ "steps": [
+  "Enter the domain you send email from, for example `example.com`.",
+  "Add a DKIM selector if you know it (it is in the `s=` tag of a DKIM-Signature header); otherwise common selectors are tried.",
+  "Press Check.",
+  "Fix each item marked Fix, starting with DMARC and SPF.",
+  "Recheck after DNS changes; most records update within an hour."
+ ],
+ "examples": [
+  {
+   "title": "Typical gap",
+   "input": "example.com",
+   "output": "SPF pass (4 lookups), DKIM found on selector google, DMARC p=none: monitoring only, move to quarantine once reports look clean."
+  },
+  {
+   "title": "HubSpot senders",
+   "text": "HubSpot's DKIM records are CNAMEs on selectors like `hs1-<portal id>` and `hs2-<portal id>`. Enter that selector to confirm they resolve."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does SPF have a 10 lookup limit?",
+   "a": "The SPF standard (RFC 7208) caps the DNS lookups an SPF check may trigger at 10. Every `include`, `a`, `mx`, `ptr`, `exists` and `redirect` counts, including those inside included records. Over 10, the check fails with a permanent error."
+  },
+  {
+   "q": "Why can't the tool find my DKIM key?",
+   "a": "DKIM keys live under a selector name that only the sender knows. Open a message you sent, view its headers, and copy the `s=` value from the DKIM-Signature line into the selector field."
+  },
+  {
+   "q": "Is DMARC required?",
+   "a": "Gmail and Yahoo require bulk senders to have SPF, DKIM and a DMARC record. Even small senders benefit, because DMARC tells receivers what to do with mail that fails and sends you reports."
+  },
+  {
+   "q": "Where do the lookups go?",
+   "a": "Your browser asks Cloudflare's public DNS-over-HTTPS service (with Google's as a fallback) for public DNS records. No other data is sent."
+  }
+ ],
+ "related": [
+  "spf-record-builder",
+  "dmarc-record-generator",
+  "email-header-analyzer",
+  "email-list-cleaner"
+ ],
+ "updated": "2026-12-05"
+}

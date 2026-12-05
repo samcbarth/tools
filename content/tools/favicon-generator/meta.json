@@ -1,0 +1,61 @@
+{
+ "slug": "favicon-generator",
+ "name": "Favicon Generator",
+ "category": "images",
+ "order": 20,
+ "app_category": "DesignApplication",
+ "title": "Favicon Generator: ICO, PNG, Apple Touch Icon and Manifest",
+ "description": "Create a full favicon set from an image or a letter: favicon.ico, 16 to 512 pixel PNGs, apple-touch-icon and a web manifest, with the HTML tags to paste. Downloads as a zip. No upload.",
+ "h1": "Favicon generator",
+ "card": "Make favicon.ico, PNG icons and the HTML tags from an image or letter.",
+ "lede": "Upload a square logo or type one or two letters and pick colors. Get favicon.ico, every common PNG size, an Apple touch icon and a site.webmanifest in one zip, plus the head tags to paste.",
+ "keywords": [
+  "favicon generator",
+  "favicon.ico",
+  "apple touch icon",
+  "site icon",
+  "web manifest",
+  "png to ico"
+ ],
+ "answer_q": "What favicon files does a website need?",
+ "answer": "A `favicon.ico` (with 16, 32 and 48 pixel sizes) for older browsers, a 32 pixel PNG, a 180 pixel `apple-touch-icon.png` for iPhones, and 192 and 512 pixel PNGs listed in a `site.webmanifest` for Android and installed web apps.",
+ "steps": [
+  "Upload a square image (512 pixels or larger) or switch to Letter and type initials.",
+  "Pick background, text color and corner rounding.",
+  "Check the previews at each size.",
+  "Download the zip and upload the files to your site root.",
+  "Paste the HTML tags into your page head."
+ ],
+ "examples": [
+  {
+   "title": "Initials icon",
+   "input": "Letters: SB, purple background, white text",
+   "output": "favicon.ico, favicon-32x32.png, apple-touch-icon.png, android-chrome-192x192.png, android-chrome-512x512.png, site.webmanifest"
+  },
+  {
+   "title": "HubSpot sites",
+   "text": "HubSpot takes one favicon image in Settings > Website > Pages > Branding. Upload the 512 pixel PNG there."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are images uploaded?",
+   "a": "No. Icons are drawn on a canvas in your browser and zipped locally."
+  },
+  {
+   "q": "Why does my favicon not change?",
+   "a": "Browsers cache favicons aggressively. Hard refresh, or add a version query such as `/favicon.ico?v=2` to the link tags."
+  },
+  {
+   "q": "What image works best?",
+   "a": "A simple square mark with no small text. Detailed logos turn to mush at 16 pixels."
+  }
+ ],
+ "related": [
+  "image-resizer",
+  "image-compressor",
+  "og-preview",
+  "color-contrast-checker"
+ ],
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,16 @@
+<div class="tabs" role="tablist"><button type="button" id="yj-y2j" aria-selected="true">YAML to JSON</button><button type="button" id="yj-j2y" aria-selected="false">JSON to YAML</button></div>
+<div class="row two">
+<div class="field"><label for="yj-in">Input</label><textarea id="yj-in" class="mono" style="min-height:260px">name: Deploy site
+on:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python build.py</textarea></div>
+<div class="field"><label for="yj-out">Output</label><textarea id="yj-out" class="mono" readonly style="min-height:260px"></textarea></div>
+</div>
+<div class="btns"><button class="btn" id="yj-copy" type="button">Copy output</button><button class="btn secondary" id="yj-dl" type="button">Download</button></div>
+<div id="yj-st" class="status"></div>

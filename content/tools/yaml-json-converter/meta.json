@@ -1,0 +1,71 @@
+{
+ "slug": "yaml-json-converter",
+ "name": "YAML to JSON Converter",
+ "category": "data",
+ "order": 23,
+ "app_category": "DeveloperApplication",
+ "vendor": [
+  "js-yaml.js"
+ ],
+ "title": "YAML to JSON Converter (and JSON to YAML), Free and Private",
+ "description": "Convert YAML to JSON or JSON to YAML instantly, with validation and clear error locations. Handles configs for GitHub Actions, Docker Compose, Kubernetes and OpenAPI. Runs in your browser.",
+ "h1": "YAML to JSON converter",
+ "card": "Convert YAML to JSON and back, with validation.",
+ "lede": "Paste YAML to get JSON, or switch direction to turn JSON into YAML. Errors point to the line and column so you can fix broken configs fast.",
+ "keywords": [
+  "yaml to json",
+  "json to yaml",
+  "yaml converter",
+  "yaml validator",
+  "yml",
+  "config converter"
+ ],
+ "answer_q": "How do I convert YAML to JSON?",
+ "answer": "Paste the YAML and the tool parses it with the open-source js-yaml library and prints the same data as formatted JSON. Switch the direction to go from JSON to YAML.",
+ "steps": [
+  "Choose the direction.",
+  "Paste YAML or JSON.",
+  "Fix any error shown with its line number.",
+  "Copy or download the result."
+ ],
+ "examples": [
+  {
+   "title": "GitHub Actions snippet",
+   "input": "on:\n  push:\n    branches: [main]",
+   "output": "{\n  \"on\": {\n    \"push\": {\n      \"branches\": [\"main\"]\n    }\n  }\n}"
+  },
+  {
+   "title": "Validate a config",
+   "text": "A YAML error such as bad indentation shows the line and column, which is quicker than waiting for a failed deploy."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are comments kept?",
+   "a": "No. JSON has no comments, so YAML comments are dropped when converting to JSON."
+  },
+  {
+   "q": "Why did `no` become false?",
+   "a": "Older YAML treated yes/no as booleans. This converter follows YAML 1.2, where only true and false are booleans, but quote values if a tool you use reads YAML 1.1."
+  },
+  {
+   "q": "Is it private?",
+   "a": "Yes. Conversion runs in your browser."
+  }
+ ],
+ "related": [
+  "json-formatter",
+  "csv-json-converter",
+  "sql-formatter",
+  "mcp-config-builder"
+ ],
+ "sections": [
+  {
+   "h": "Library used",
+   "p": [
+    "Parsing uses [js-yaml](https://github.com/nodeca/js-yaml) (MIT License), loaded from this site."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

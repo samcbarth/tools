@@ -5,6 +5,10 @@
   <url><loc>https://tools.samcbarth.com/hubspot-import-column-mapper/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/hubspot-seat-cost-calculator/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tools.samcbarth.com/hubspot-workflow-code-library/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/hubspot-portal-audit-checklist/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/lead-scoring-model-builder/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/deal-pipeline-forecast-calculator/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/lifecycle-stage-mapper/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/utm-builder/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tools.samcbarth.com/email-list-cleaner/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tools.samcbarth.com/og-preview/</loc><lastmod>2026-11-09</lastmod></url>
@@ -15,6 +19,11 @@
   <url><loc>https://tools.samcbarth.com/cold-email-checker/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/cac-ltv-calculator/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/landing-page-cro-checklist/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/email-authentication-checker/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/spf-record-builder/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/dmarc-record-generator/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/email-header-analyzer/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/email-signature-generator/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/meta-length-checker/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tools.samcbarth.com/json-ld-schema-generator/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tools.samcbarth.com/llms-txt-generator/</loc><lastmod>2026-11-09</lastmod></url>
@@ -37,12 +46,22 @@
   <url><loc>https://tools.samcbarth.com/url-encoder-decoder/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/jwt-decoder/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/cron-expression-explainer/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/pdf-merge-split/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/mermaid-diagram-editor/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/sql-formatter/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/yaml-json-converter/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/csv-to-sql/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/word-counter/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tools.samcbarth.com/case-converter/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tools.samcbarth.com/image-compressor/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tools.samcbarth.com/color-contrast-checker/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/favicon-generator/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/image-resizer/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/llm-token-counter/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/mcp-config-builder/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/ai-subject-line-rewriter/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/ai-meta-description-writer/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://tools.samcbarth.com/ai-cold-email-rewriter/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://tools.samcbarth.com/qr-code-generator/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tools.samcbarth.com/password-generator/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tools.samcbarth.com/timestamp-converter/</loc><lastmod>2026-11-09</lastmod></url>

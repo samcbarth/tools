@@ -9,6 +9,10 @@ Built and maintained by Sam Barth, a HubSpot consultant. Each tool page has the 
 - [HubSpot Import Column Mapper](https://tools.samcbarth.com/hubspot-import-column-mapper/): Map spreadsheet column headers to HubSpot contact, company and deal property internal names before an import. Renames headers so HubSpot auto-matches them and flags missing unique identifiers.
 - [HubSpot Seat Cost Calculator](https://tools.samcbarth.com/hubspot-seat-cost-calculator/): Estimate HubSpot cost by hub, tier and seat count using the prices on HubSpot's public pricing pages, including required onboarding fees. Last checked November 9, 2026.
 - [HubSpot Workflow Custom Code Library](https://tools.samcbarth.com/hubspot-workflow-code-library/): Search 26 ready-made HubSpot workflow custom code actions (Node.js and Python) from HubSpot's open-source samples: format phone numbers, capitalize names, dedupe contacts, rotate leads, create renewal deals and more.
+- [HubSpot Portal Audit Checklist](https://tools.samcbarth.com/hubspot-portal-audit-checklist/): A 29-point HubSpot portal audit covering data quality, properties, lifecycle stages, pipelines, workflows, email authentication, reporting, users and integrations. Get a weighted score and a prioritized fix list.
+- [Lead Scoring Model Builder](https://tools.samcbarth.com/lead-scoring-model-builder/): Design a lead scoring model with fit and engagement criteria, positive and negative points, and an MQL threshold. Test sample leads and export a spec you can build in HubSpot or any CRM.
+- [Deal Pipeline Forecast Calculator](https://tools.samcbarth.com/deal-pipeline-forecast-calculator/): Paste your open deals and stage probabilities to get a weighted sales forecast by month, best case and committed totals, and coverage against a quota. Works with a HubSpot or any CRM deal export.
+- [Lifecycle Stage and Lead Status Mapper](https://tools.samcbarth.com/lifecycle-stage-mapper/): Map status values from Salesforce, Pipedrive, Zoho or a spreadsheet to HubSpot lifecycle stages and lead statuses, with internal values ready for import. Auto-suggests a mapping you can adjust.
 
 ## Marketing
 - [UTM Builder](https://tools.samcbarth.com/utm-builder/): Build clean UTM links for email, social and ads. Adds utm_source, utm_medium and utm_campaign, keeps them lowercase, and warns about mistakes. Runs in your browser.
@@ -21,6 +25,11 @@ Built and maintained by Sam Barth, a HubSpot consultant. Each tool page has the 
 - [Cold Email Checker](https://tools.samcbarth.com/cold-email-checker/): Paste a cold email to check word count, reading grade, you-versus-I balance, number of asks and links, template cliches and jargon, using rules from an open-source cold email playbook.
 - [CAC, LTV and Payback Calculator](https://tools.samcbarth.com/cac-ltv-calculator/): Calculate customer acquisition cost, lifetime value, LTV to CAC ratio and CAC payback months from spend, new customers, revenue per customer, gross margin and churn. Free.
 - [Landing Page CRO Checklist](https://tools.samcbarth.com/landing-page-cro-checklist/): Interactive conversion rate optimization checklist for landing pages: value proposition, headline, CTA, trust, objections and friction. Get a score, a fix list and test ideas. Free.
+- [SPF, DKIM and DMARC Checker](https://tools.samcbarth.com/email-authentication-checker/): Enter a domain to look up its SPF, DKIM, DMARC and MX records live, count SPF DNS lookups against the limit of 10, and get a pass or fix list for email deliverability.
+- [SPF Record Builder](https://tools.samcbarth.com/spf-record-builder/): Build an SPF record by ticking the services that send email for your domain (Google Workspace, Microsoft 365, SendGrid, Mailchimp and more), adding IPs and custom includes. Counts DNS lookups.
+- [DMARC Record Generator](https://tools.samcbarth.com/dmarc-record-generator/): Generate a DMARC TXT record: policy (none, quarantine, reject), subdomain policy, report addresses, percentage and alignment. Includes a rollout plan from monitoring to enforcement.
+- [Email Header Analyzer](https://tools.samcbarth.com/email-header-analyzer/): Paste raw email headers to see the delivery path hop by hop with delays, SPF, DKIM and DMARC results, From and Return-Path alignment, and why a message landed in spam or failed.
+- [Email Signature Generator](https://tools.samcbarth.com/email-signature-generator/): Build a clean HTML email signature with photo, title, phone, links and a meeting button. Copy it as rich text for Gmail and Outlook or as HTML for HubSpot. No sign-up, nothing uploaded.
 
 ## SEO and AI search
 - [Meta Title and Description Length Checker](https://tools.samcbarth.com/meta-length-checker/): Check title tag and meta description length in characters and estimated pixels, and preview the search snippet. Free and runs in your browser.
@@ -47,6 +56,11 @@ Built and maintained by Sam Barth, a HubSpot consultant. Each tool page has the 
 - [URL Encoder and Decoder](https://tools.samcbarth.com/url-encoder-decoder/): Percent-encode or decode URLs and query strings, and break any URL into its parts and parameters in a readable table. Runs in your browser.
 - [JWT Decoder](https://tools.samcbarth.com/jwt-decoder/): Decode a JSON Web Token to read its header and payload, see issued and expiry times in plain dates, and check whether it has expired. Nothing is uploaded.
 - [Cron Expression Explainer](https://tools.samcbarth.com/cron-expression-explainer/): Paste a cron expression to read it in plain English and see the next 10 run times in your time zone. Supports ranges, steps, lists and @daily shortcuts.
+- [PDF Merge, Split and Reorder](https://tools.samcbarth.com/pdf-merge-split/): Merge several PDFs into one, keep or reorder chosen pages, or split a PDF into single pages, entirely in your browser. Files are never uploaded, so it is safe for contracts and invoices.
+- [Mermaid Diagram Editor](https://tools.samcbarth.com/mermaid-diagram-editor/): Write Mermaid flowcharts, sequence diagrams, Gantt charts and ER diagrams with a live preview, starter templates (including a HubSpot lead flow) and SVG or PNG export. Runs in your browser.
+- [SQL Formatter](https://tools.samcbarth.com/sql-formatter/): Format and indent SQL queries for standard SQL, MySQL, PostgreSQL, SQLite, SQL Server, BigQuery, Snowflake, Redshift and more. Choose keyword case and indent. Runs in your browser.
+- [YAML to JSON Converter](https://tools.samcbarth.com/yaml-json-converter/): Convert YAML to JSON or JSON to YAML instantly, with validation and clear error locations. Handles configs for GitHub Actions, Docker Compose, Kubernetes and OpenAPI. Runs in your browser.
+- [CSV to SQL Converter](https://tools.samcbarth.com/csv-to-sql/): Turn a CSV into a CREATE TABLE statement with detected column types plus batched INSERT statements for MySQL, PostgreSQL, SQLite or SQL Server. Handles quotes and NULLs. Runs in your browser.
 
 ## Text and writing
 - [Word and Character Counter](https://tools.samcbarth.com/word-counter/): Count words, characters, sentences and paragraphs, estimate reading time, and see how your text fits limits for meta descriptions, X posts and LinkedIn. Runs in your browser.
@@ -55,10 +69,15 @@ Built and maintained by Sam Barth, a HubSpot consultant. Each tool page has the 
 ## Images and design
 - [Image Compressor and WebP Converter](https://tools.samcbarth.com/image-compressor/): Compress JPG, PNG and WebP images and convert them to WebP, JPEG or PNG in your browser. Resize to a max width, compare before and after, and download. Nothing is uploaded.
 - [Color Contrast Checker](https://tools.samcbarth.com/color-contrast-checker/): Check the contrast ratio between text and background colors against WCAG 2 AA and AAA, preview the text, and get the nearest passing color. Runs in your browser.
+- [Favicon Generator](https://tools.samcbarth.com/favicon-generator/): Create a full favicon set from an image or a letter: favicon.ico, 16 to 512 pixel PNGs, apple-touch-icon and a web manifest, with the HTML tags to paste. Downloads as a zip. No upload.
+- [Image Resizer and Cropper](https://tools.samcbarth.com/image-resizer/): Resize or crop images to exact sizes, with presets for Open Graph, LinkedIn, Instagram, X, YouTube thumbnails and email headers. Export JPG, PNG or WebP. Images never leave your device.
 
 ## AI and LLM
 - [LLM Token Counter and Cost Calculator](https://tools.samcbarth.com/llm-token-counter/): Count tokens in a prompt with the real o200k tokenizer used by recent OpenAI models, see characters and words per token, and estimate API cost per request and per month at your own prices.
 - [MCP Server Config Builder](https://tools.samcbarth.com/mcp-config-builder/): Fill in an MCP server's command, arguments and environment variables (or a remote URL) once and get the config for Claude Desktop, Claude Code (.mcp.json and CLI), Cursor and VS Code.
+- [AI Subject Line Rewriter](https://tools.samcbarth.com/ai-subject-line-rewriter/): Rewrite an email subject line into ten stronger options with Claude, GPT or Gemini using your own API key. Pick a tone and email type, then score each idea with the free subject line checker.
+- [AI Meta Description Writer](https://tools.samcbarth.com/ai-meta-description-writer/): Write SEO title tags and meta descriptions with Claude, GPT or Gemini using your own API key. Paste page content and a keyword; get five options with live character counts that fit Google's display limits.
+- [AI Cold Email Rewriter](https://tools.samcbarth.com/ai-cold-email-rewriter/): Rewrite a cold email with Claude, GPT or Gemini using your own API key. The rewrite follows proven cold email rules: under 100 words, one ask, no cliches, a specific reason for writing. Then check it with the free cold email checker.
 
 ## Utilities
 - [QR Code Generator](https://tools.samcbarth.com/qr-code-generator/): Make QR codes for links, text, Wi-Fi logins and email in your browser. Choose colors and error correction, and download PNG or SVG. No sign-up, no tracking redirect.

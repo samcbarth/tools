@@ -1,0 +1,62 @@
+{
+ "slug": "image-resizer",
+ "name": "Image Resizer and Cropper",
+ "category": "images",
+ "order": 21,
+ "app_category": "DesignApplication",
+ "title": "Image Resizer: Resize and Crop for Social, Web and Email (No Upload)",
+ "description": "Resize or crop images to exact sizes, with presets for Open Graph, LinkedIn, Instagram, X, YouTube thumbnails and email headers. Export JPG, PNG or WebP. Images never leave your device.",
+ "h1": "Image resizer and cropper",
+ "card": "Resize or crop images to exact social and web sizes.",
+ "lede": "Open an image, pick a preset such as Open Graph (1200 x 630) or LinkedIn banner, or type your own size. Choose fit or fill (crop), move the crop focus, and download as JPG, PNG or WebP.",
+ "keywords": [
+  "image resizer",
+  "resize image",
+  "crop image",
+  "social media image size",
+  "og image size",
+  "linkedin banner size"
+ ],
+ "answer_q": "How do I resize an image to an exact size without stretching it?",
+ "answer": "Use Fill (crop): the image is scaled to cover the target size and the overflow is cropped, keeping its proportions. Use Fit to keep the whole image and pad the rest with a background color.",
+ "steps": [
+  "Open an image.",
+  "Pick a preset or type width and height.",
+  "Choose Fill (crop) or Fit (pad), and move the focus if the crop cuts something important.",
+  "Pick format and quality.",
+  "Download."
+ ],
+ "examples": [
+  {
+   "title": "Open Graph image",
+   "input": "Screenshot 1920 x 1080, preset Open Graph",
+   "output": "1200 x 630 JPG cropped from the center"
+  },
+  {
+   "title": "Email header",
+   "input": "Banner, width 600, height auto",
+   "output": "600 pixels wide, height scaled to keep proportions"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is the image uploaded?",
+   "a": "No. Resizing happens on a canvas in your browser."
+  },
+  {
+   "q": "Which format should I use?",
+   "a": "JPG for photos, PNG for screenshots, logos and anything with transparency, WebP for smaller web files where supported."
+  },
+  {
+   "q": "Can I enlarge a small image?",
+   "a": "Yes, but enlarging adds no detail, so it will look soft. Start from the largest original you have."
+  }
+ ],
+ "related": [
+  "image-compressor",
+  "favicon-generator",
+  "og-preview",
+  "pdf-merge-split"
+ ],
+ "updated": "2026-12-05"
+}

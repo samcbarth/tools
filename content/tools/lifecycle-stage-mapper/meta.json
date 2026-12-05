@@ -1,0 +1,68 @@
+{
+ "slug": "lifecycle-stage-mapper",
+ "name": "Lifecycle Stage and Lead Status Mapper",
+ "category": "hubspot",
+ "order": 23,
+ "app_category": "BusinessApplication",
+ "title": "HubSpot Lifecycle Stage and Lead Status Mapper for CRM Migrations",
+ "description": "Map status values from Salesforce, Pipedrive, Zoho or a spreadsheet to HubSpot lifecycle stages and lead statuses, with internal values ready for import. Auto-suggests a mapping you can adjust.",
+ "h1": "Lifecycle stage and lead status mapper",
+ "card": "Map old CRM statuses to HubSpot lifecycle stage and lead status.",
+ "lede": "Paste the status values from your old CRM or spreadsheet, one per line. The tool suggests a HubSpot lifecycle stage and lead status for each. Adjust the dropdowns and copy a mapping table or a find-and-replace list for your import file.",
+ "keywords": [
+  "hubspot lifecycle stage",
+  "lead status",
+  "crm migration mapping",
+  "salesforce to hubspot",
+  "lifecycle stage internal values",
+  "hubspot import"
+ ],
+ "answer_q": "What is the difference between lifecycle stage and lead status in HubSpot?",
+ "answer": "Lifecycle stage tracks where a contact sits in the overall funnel (Subscriber, Lead, MQL, SQL, Opportunity, Customer, Evangelist, Other). Lead status tracks what sales is doing with a lead right now (New, Attempted to Contact, Connected, Bad Timing and so on). Map old statuses to both.",
+ "steps": [
+  "Paste your old status values, one per line (copy the column from your export and remove duplicates).",
+  "Review the suggested lifecycle stage and lead status for each.",
+  "Change any dropdown that is wrong.",
+  "Copy the mapping table, or download a CSV with HubSpot internal values for your import file."
+ ],
+ "examples": [
+  {
+   "title": "Salesforce lead statuses",
+   "input": "Open - Not Contacted\nWorking - Contacted\nClosed - Converted\nClosed - Not Converted",
+   "output": "Lead / New, Lead / Attempted to Contact... Customer or Opportunity, Other / Unqualified"
+  },
+  {
+   "title": "Imports",
+   "text": "When importing, use the internal values (for example marketingqualifiedlead) or the labels; HubSpot accepts both for these default properties."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can lifecycle stage move backwards?",
+   "a": "By default HubSpot only moves lifecycle stage forward automatically. To set an earlier stage, clear the property first, or use a workflow that clears and resets it."
+  },
+  {
+   "q": "Should I create custom lifecycle stages?",
+   "a": "Only if a stage really does not fit. Default stages work with HubSpot's built-in reports. Many portals can add custom stages, but agree definitions first."
+  },
+  {
+   "q": "Is anything sent to HubSpot?",
+   "a": "No. The mapping is built in your browser."
+  }
+ ],
+ "related": [
+  "hubspot-import-column-mapper",
+  "hubspot-portal-audit-checklist",
+  "lead-scoring-model-builder",
+  "csv-cleaner"
+ ],
+ "sections": [
+  {
+   "h": "Migration help",
+   "p": [
+    "Want a second pair of eyes? [Book a call with Sam](https://meetings.hubspot.com/sam-barth/meeting-with-sam) to walk through your portal."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

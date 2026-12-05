@@ -1,0 +1,70 @@
+{
+ "slug": "lead-scoring-model-builder",
+ "name": "Lead Scoring Model Builder",
+ "category": "hubspot",
+ "order": 21,
+ "app_category": "BusinessApplication",
+ "title": "Lead Scoring Model Builder: Fit and Engagement Points, MQL Threshold",
+ "description": "Design a lead scoring model with fit and engagement criteria, positive and negative points, and an MQL threshold. Test sample leads and export a spec you can build in HubSpot or any CRM.",
+ "h1": "Lead scoring model builder",
+ "card": "Design fit and engagement lead scores and test them on sample leads.",
+ "lede": "List the criteria that make a lead a good fit and the actions that show interest, give each points, and set the score that makes someone an MQL. Tick criteria to test a sample lead, then copy the spec.",
+ "keywords": [
+  "lead scoring",
+  "lead scoring model",
+  "hubspot lead scoring",
+  "mql threshold",
+  "lead score template",
+  "fit and engagement score"
+ ],
+ "answer_q": "How do you build a lead scoring model?",
+ "answer": "Split the score into fit (who they are: job title, company size, industry, country) and engagement (what they do: pricing page visits, demo requests, email clicks). Give the strongest buying signals the most points, subtract points for poor fit such as students or competitors, and set an MQL threshold that sales agrees is worth a call.",
+ "steps": [
+  "Edit the criteria table: one row per criterion with a type (fit or engagement) and points.",
+  "Use negative points for disqualifiers.",
+  "Set the MQL threshold.",
+  "Tick criteria in the tester to see how a sample lead scores.",
+  "Copy the spec and build it in your CRM."
+ ],
+ "examples": [
+  {
+   "title": "B2B SaaS starter",
+   "input": "Director or above +15, 50-1000 employees +15, Demo request +30, Pricing page +10, Student email -30",
+   "output": "Threshold 50: a director at a 200-person company who requested a demo scores 60, an MQL"
+  },
+  {
+   "title": "Calibrate with closed deals",
+   "text": "Score ten recent customers and ten lost leads by hand. If customers do not clearly score higher, change the points."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a good MQL threshold?",
+   "a": "There is no universal number. Pick a threshold where most leads above it are worth a sales call, then review monthly with sales and adjust."
+  },
+  {
+   "q": "Should engagement points expire?",
+   "a": "Usually yes. Interest from a year ago is not interest today, so many teams only count engagement from the last 30 to 90 days."
+  },
+  {
+   "q": "Can I save my model?",
+   "a": "It is kept in this browser's local storage, and you can copy the spec as text or CSV."
+  }
+ ],
+ "related": [
+  "hubspot-portal-audit-checklist",
+  "lifecycle-stage-mapper",
+  "deal-pipeline-forecast-calculator",
+  "hubspot-property-name-generator"
+ ],
+ "sections": [
+  {
+   "h": "Building it in HubSpot",
+   "p": [
+    "HubSpot has a lead scoring tool that supports fit and engagement groups, and older portals use the HubSpot Score property. Either way, the criteria and points from this spec carry over. Use a workflow to set lifecycle stage to MQL when the score crosses your threshold.",
+    "Want a second pair of eyes? [Book a call with Sam](https://meetings.hubspot.com/sam-barth/meeting-with-sam) to walk through your portal."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

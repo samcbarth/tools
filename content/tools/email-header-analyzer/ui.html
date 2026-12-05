@@ -1,0 +1,25 @@
+<div class="field"><label for="eh-in">Raw headers</label><textarea id="eh-in" class="mono" style="min-height:220px">Delivered-To: jane@example.org
+Received: by 2002:a05:6a10:aa01 with SMTP id x1csp123456pxb;
+        Fri, 5 Dec 2026 09:14:07 -0800 (PST)
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id a1sor2345678qkb.12.2026.12.05.09.14.05
+        for &lt;jane@example.org&gt;;
+        Fri, 05 Dec 2026 09:14:05 -0800 (PST)
+Received: from outbound.example.com (outbound.example.com [203.0.113.10])
+        by mail-sor-f41.google.com with ESMTP id abc123;
+        Fri, 05 Dec 2026 09:13:58 -0800 (PST)
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@example.com header.s=google header.b=AbCdEf;
+       spf=pass (google.com: domain of news@example.com designates 203.0.113.10 as permitted sender) smtp.mailfrom=news@example.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=example.com
+Return-Path: &lt;news@example.com&gt;
+From: Example News &lt;news@example.com&gt;
+To: jane@example.org
+Subject: December product update
+Date: Fri, 5 Dec 2026 09:13:55 -0800
+Message-ID: &lt;abc123@example.com&gt;</textarea></div>
+<div class="stats" id="eh-stats"></div>
+<label>Summary</label>
+<ul class="checklist" id="eh-sum"></ul>
+<label>Delivery path <span class="hint">(first hop at top)</span></label>
+<div class="table-wrap" id="eh-hops"></div>

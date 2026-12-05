@@ -1,0 +1,71 @@
+{
+ "slug": "sql-formatter",
+ "name": "SQL Formatter",
+ "category": "data",
+ "order": 22,
+ "app_category": "DeveloperApplication",
+ "vendor": [
+  "sql-formatter.js"
+ ],
+ "title": "SQL Formatter: Beautify SQL for MySQL, Postgres, BigQuery and More",
+ "description": "Format and indent SQL queries for standard SQL, MySQL, PostgreSQL, SQLite, SQL Server, BigQuery, Snowflake, Redshift and more. Choose keyword case and indent. Runs in your browser.",
+ "h1": "SQL formatter",
+ "card": "Beautify messy SQL with the right dialect, case and indentation.",
+ "lede": "Paste a one-line or messy query and get readable SQL with consistent indentation and keyword case. Pick your database dialect so its syntax is handled correctly.",
+ "keywords": [
+  "sql formatter",
+  "sql beautifier",
+  "format sql",
+  "pretty print sql",
+  "sql indent",
+  "bigquery formatter"
+ ],
+ "answer_q": "How do I format a SQL query?",
+ "answer": "Paste the query, pick the dialect (for example PostgreSQL or BigQuery) and keyword case, and the formatter rewrites it with one clause per line and consistent indentation. It only changes whitespace and case, never what the query does.",
+ "steps": [
+  "Paste your SQL.",
+  "Choose the database dialect.",
+  "Pick keyword case and indent size.",
+  "Copy the formatted query."
+ ],
+ "examples": [
+  {
+   "title": "One-liner",
+   "input": "select id,email from contacts where lifecycle='lead' order by createdate desc limit 10",
+   "output": "SELECT\n  id,\n  email\nFROM\n  contacts\nWHERE\n  lifecycle = 'lead'\nORDER BY\n  createdate DESC\nLIMIT\n  10"
+  },
+  {
+   "title": "HubSpot data warehouse",
+   "text": "Use the Snowflake dialect for queries against HubSpot's Snowflake data share."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does formatting change my query?",
+   "a": "No. Only whitespace and the letter case of keywords change. Identifiers and string values stay exactly as written."
+  },
+  {
+   "q": "Is my SQL sent anywhere?",
+   "a": "No. Formatting runs in your browser, so queries with table names or data stay private."
+  },
+  {
+   "q": "Why do I see a parse error?",
+   "a": "The query may use syntax from a different dialect. Switch the dialect, or check for an unclosed quote or parenthesis."
+  }
+ ],
+ "related": [
+  "json-formatter",
+  "csv-to-sql",
+  "yaml-json-converter",
+  "regex-tester"
+ ],
+ "sections": [
+  {
+   "h": "Library used",
+   "p": [
+    "Formatting uses [sql-formatter](https://github.com/sql-formatter-org/sql-formatter) (MIT License), loaded from this site."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

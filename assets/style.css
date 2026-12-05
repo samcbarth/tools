@@ -89,7 +89,7 @@ h3 { font-size: 1.3rem; margin: 1.3em 0 .4em; }
 .row { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-bottom: 12px; }
 .row.two { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .field { margin-bottom: 12px; min-width: 0; }
-input[type=text], input[type=url], input[type=number], input[type=search], input[type=datetime-local], input[type=email], select, textarea {
+input[type=text], input[type=password], input[type=url], input[type=number], input[type=search], input[type=datetime-local], input[type=email], select, textarea {
   width: 100%; font: inherit; font-size: .95rem; color: #fff; background: var(--field); border: 1px solid var(--field-border); border-radius: var(--radius); padding: 9px 11px;
 }
 input::placeholder, textarea::placeholder { color: rgba(255,255,255,.50); }
@@ -232,3 +232,4 @@ mark.alt { background: #b8e3ff; }
 .checklist { list-style: none; padding: 0; margin: 6px 0 12px; }
 .checklist li { margin: 6px 0; line-height: 1.45; }
 .checklist .pill { min-width: 38px; text-align: center; margin-right: 4px; }
+.linkbtn { background: none; border: 0; padding: 0; margin-left: 6px; font: inherit; font-size: .8rem; font-weight: 400; color: var(--accent-text); text-decoration: underline; cursor: pointer; }

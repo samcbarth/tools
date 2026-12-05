@@ -1,0 +1,15 @@
+<div class="tabs" role="tablist"><button type="button" id="fv-tl" aria-selected="true">Letter</button><button type="button" id="fv-ti" aria-selected="false">Image</button></div>
+<div id="fv-letter" class="row">
+<div><label for="fv-txt">Letters</label><input id="fv-txt" type="text" maxlength="3" value="TB"></div>
+<div><label for="fv-bg">Background</label><input id="fv-bg" type="color" value="#9a00ff"></div>
+<div><label for="fv-fg">Text</label><input id="fv-fg" type="color" value="#ffffff"></div>
+<div><label for="fv-rad">Corner rounding</label><input id="fv-rad" type="range" min="0" max="50" value="20"></div>
+</div>
+<div id="fv-image" class="field" hidden><label for="fv-file">Square image</label><input id="fv-file" type="file" accept="image/*"></div>
+<div class="row"><div><label for="fv-name">App name <span class="hint">for the manifest</span></label><input id="fv-name" type="text" value="Toolbench"></div></div>
+<label>Previews</label>
+<div id="fv-prev" style="display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap;margin:6px 0 12px"></div>
+<div class="btns"><button class="btn" id="fv-zip" type="button">Download zip</button></div>
+<label for="fv-html">HTML tags</label><textarea id="fv-html" class="mono" readonly style="min-height:120px"></textarea>
+<div class="btns"><button class="btn secondary" id="fv-copy" type="button">Copy tags</button></div>
+<div id="fv-st" class="status"></div>

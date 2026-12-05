@@ -1,0 +1,19 @@
+<label for="pf-deals">Open deals <span class="hint">CSV: name, amount, stage, close date</span></label>
+<textarea id="pf-deals" class="mono" style="min-height:180px">Deal name,Amount,Deal stage,Close date
+Acme renewal,24000,Contract sent,2026-12-18
+Globex onboarding,12000,Decision maker bought-in,2026-12-29
+Initech website,8000,Presentation scheduled,2027-01-15
+Umbrella CRM migration,30000,Qualified to buy,2027-02-10
+Hooli retainer,6000,Appointment scheduled,2027-01-31
+Stark integration,15000,Contract sent,2027-01-08</textarea><input id="pf-file" type="file" accept=".csv,text/csv" aria-label="Open a CSV file">
+<label for="pf-stages">Stage probabilities <span class="hint">stage, percent, commit (yes or no)</span></label>
+<textarea id="pf-stages" class="mono" style="min-height:130px">Appointment scheduled, 20, no
+Qualified to buy, 40, no
+Presentation scheduled, 60, no
+Decision maker bought-in, 80, no
+Contract sent, 90, yes</textarea>
+<div class="row"><div><label for="pf-quota">Quota for the period</label><input id="pf-quota" type="number" value="60000"></div><div><label for="pf-cur">Currency symbol</label><input id="pf-cur" type="text" value="$" maxlength="3"></div></div>
+<div class="stats" id="pf-stats"></div>
+<div class="table-wrap" id="pf-month"></div>
+<div id="pf-st" class="status"></div>
+<div class="btns"><button class="btn secondary" id="pf-csv" type="button">Download forecast CSV</button></div>

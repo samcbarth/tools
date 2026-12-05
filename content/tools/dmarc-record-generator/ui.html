@@ -1,0 +1,19 @@
+<div class="row">
+<div><label for="dm-p">Policy (p)</label><select id="dm-p"><option value="none">none: monitor only</option><option value="quarantine">quarantine: send to spam</option><option value="reject">reject: block</option></select></div>
+<div><label for="dm-sp">Subdomain policy (sp)</label><select id="dm-sp"><option value="">Same as p</option><option>none</option><option>quarantine</option><option>reject</option></select></div>
+<div><label for="dm-pct">Apply to % of failing mail</label><input id="dm-pct" type="number" min="1" max="100" value="100"></div>
+</div>
+<div class="row two">
+<div><label for="dm-rua">Aggregate reports to (rua)</label><input id="dm-rua" type="text" value="dmarc@example.com"></div>
+<div><label for="dm-ruf">Failure reports to (ruf) <span class="hint">optional</span></label><input id="dm-ruf" type="text"></div>
+</div>
+<div class="row">
+<div><label for="dm-adkim">DKIM alignment</label><select id="dm-adkim"><option value="r">relaxed</option><option value="s">strict</option></select></div>
+<div><label for="dm-aspf">SPF alignment</label><select id="dm-aspf"><option value="r">relaxed</option><option value="s">strict</option></select></div>
+</div>
+<label>Record <span class="hint">TXT, host <code>_dmarc</code></span></label>
+<div id="dm-out" class="out"></div>
+<div class="btns"><button class="btn" id="dm-copy" type="button">Copy record</button></div>
+<div id="dm-st" class="status"></div>
+<label>Rollout plan</label>
+<ol id="dm-plan"></ol>

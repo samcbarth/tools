@@ -1,0 +1,70 @@
+{
+ "slug": "ai-subject-line-rewriter",
+ "name": "AI Subject Line Rewriter",
+ "category": "ai",
+ "order": 20,
+ "app_category": "BusinessApplication",
+ "vendor": [
+  "tb-byok.js"
+ ],
+ "title": "AI Email Subject Line Rewriter (Bring Your Own Key)",
+ "description": "Rewrite an email subject line into ten stronger options with Claude, GPT or Gemini using your own API key. Pick a tone and email type, then score each idea with the free subject line checker.",
+ "h1": "AI subject line rewriter",
+ "card": "Get ten better subject lines from Claude, GPT or Gemini with your own key.",
+ "lede": "Paste your subject line and a sentence about the email. The model you choose returns ten alternatives in different styles, kept under 60 characters and free of spam-trigger habits. Your key never touches our servers.",
+ "keywords": [
+  "ai subject line generator",
+  "subject line rewriter",
+  "email subject line ideas",
+  "chatgpt subject lines",
+  "claude email"
+ ],
+ "answer_q": "How do I write a better email subject line with AI?",
+ "answer": "Give the model the current subject line, what the email is about and who receives it, and ask for options in different styles (curiosity, benefit, question, personal). Then test the best two against each other instead of guessing.",
+ "steps": [
+  "Choose a provider and paste your API key.",
+  "Enter the subject line and describe the email.",
+  "Pick the email type and tone.",
+  "Press Rewrite, then check favorites in the subject line checker."
+ ],
+ "examples": [
+  {
+   "title": "Newsletter",
+   "input": "Our December update",
+   "output": "Ten options such as \"3 HubSpot reports we built this month\""
+  },
+  {
+   "title": "Cold outreach",
+   "text": "Choose Cold email for short, lowercase-friendly lines that read like a person wrote them."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is my API key safe?",
+   "a": "The key is sent only from your browser to the provider you choose (Anthropic, OpenAI or Google). Toolbench has no server in that path and never sees it. It is kept in this tab's session storage and cleared when the tab closes. For extra safety, create a separate key with a low spending limit."
+  },
+  {
+   "q": "Why do I need my own key?",
+   "a": "Each request costs money at the AI provider. Using your own key keeps the tool free and means your text goes to a provider you already trust, under your own account's data terms."
+  },
+  {
+   "q": "Will the subject lines avoid spam filters?",
+   "a": "The prompt asks for no all caps, no excessive punctuation and no spam-style phrases, but always run your favorite through the subject line checker and send a test."
+  }
+ ],
+ "related": [
+  "email-subject-line-checker",
+  "ai-cold-email-rewriter",
+  "ab-test-sample-size-calculator",
+  "headline-analyzer"
+ ],
+ "sections": [
+  {
+   "h": "How the AI part works",
+   "p": [
+    "You pick a provider and paste your own API key. The request goes directly from your browser to that provider's API, so you pay them directly for what you use, usually a fraction of a cent per run. Anthropic's Claude models are listed by default; for OpenAI and Google, press load list to pick from the models your key can use."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

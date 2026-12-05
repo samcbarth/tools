@@ -1,0 +1,59 @@
+{
+ "slug": "csv-to-sql",
+ "name": "CSV to SQL Converter",
+ "category": "data",
+ "order": 24,
+ "app_category": "DeveloperApplication",
+ "title": "CSV to SQL: Generate CREATE TABLE and INSERT Statements",
+ "description": "Turn a CSV into a CREATE TABLE statement with detected column types plus batched INSERT statements for MySQL, PostgreSQL, SQLite or SQL Server. Handles quotes and NULLs. Runs in your browser.",
+ "h1": "CSV to SQL converter",
+ "card": "Generate CREATE TABLE and INSERT statements from a CSV.",
+ "lede": "Paste or open a CSV, name the table and pick your database. The tool detects column types, escapes values safely and writes a CREATE TABLE plus INSERT statements in batches.",
+ "keywords": [
+  "csv to sql",
+  "csv to insert",
+  "create table from csv",
+  "csv import sql",
+  "sql insert generator"
+ ],
+ "answer_q": "How do I import a CSV into a SQL database?",
+ "answer": "Generate a CREATE TABLE statement from the headers and INSERT statements from the rows, then run them in your database client. This tool infers integer, decimal, date, boolean and text columns and quotes identifiers for your dialect.",
+ "steps": [
+  "Paste the CSV or open the file.",
+  "Enter a table name and choose the dialect.",
+  "Check the detected column types.",
+  "Copy or download the SQL and run it in your database client."
+ ],
+ "examples": [
+  {
+   "title": "Contacts export",
+   "input": "email,signup_date,score\njane@acme.com,2026-11-02,72",
+   "output": "CREATE TABLE \"contacts\" (\"email\" TEXT, \"signup_date\" DATE, \"score\" INTEGER);\nINSERT INTO \"contacts\" (...) VALUES ('jane@acme.com', '2026-11-02', 72);"
+  },
+  {
+   "title": "Big files",
+   "text": "For hundreds of thousands of rows, use your database's bulk loader (COPY, LOAD DATA, .import) instead; INSERT scripts are best for small and medium tables."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are empty cells handled?",
+   "a": "Empty cells become NULL unless you turn that option off, in which case they become empty strings."
+  },
+  {
+   "q": "Are values escaped?",
+   "a": "Yes. Single quotes inside values are doubled, which is the standard SQL escape."
+  },
+  {
+   "q": "Is my data uploaded?",
+   "a": "No. Everything runs in your browser."
+  }
+ ],
+ "related": [
+  "csv-cleaner",
+  "csv-json-converter",
+  "sql-formatter",
+  "hubspot-import-column-mapper"
+ ],
+ "updated": "2026-12-05"
+}

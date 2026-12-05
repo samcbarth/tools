@@ -1,0 +1,20 @@
+<label for="ls-rules">Criteria <span class="hint">type (fit or engagement), criterion, points; one per line</span></label>
+<textarea id="ls-rules" class="mono" style="min-height:220px">fit, Job title is Director, VP or C-level, 15
+fit, Company size 50 to 1000 employees, 15
+fit, Industry is in target list, 10
+fit, Country is in sales territory, 5
+fit, Student or personal email domain, -30
+fit, Works at a competitor, -50
+engagement, Requested a demo, 30
+engagement, Visited pricing page, 10
+engagement, Attended a webinar, 10
+engagement, Clicked a marketing email in last 30 days, 5
+engagement, Downloaded content, 5
+engagement, Unsubscribed from all email, -20</textarea>
+<div class="row"><div><label for="ls-th">MQL threshold</label><input id="ls-th" type="number" value="50"></div></div>
+<div class="stats" id="ls-stats"></div>
+<label>Test a lead <span class="hint">tick what is true</span></label>
+<div id="ls-test" class="checks"></div>
+<div id="ls-verdict" class="status"></div>
+<label for="ls-out">Spec</label><textarea id="ls-out" readonly style="min-height:160px"></textarea>
+<div class="btns"><button class="btn" id="ls-copy" type="button">Copy spec</button><button class="btn secondary" id="ls-csv" type="button">Download CSV</button></div>

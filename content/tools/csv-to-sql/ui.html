@@ -1,0 +1,13 @@
+<div class="field"><label for="cs-in">CSV</label><textarea id="cs-in" class="mono">email,first name,signup_date,score,is_customer,revenue
+jane@acme.com,Jane,2026-11-02,72,true,1250.50
+bob@globex.com,Bob O'Neil,2026-10-15,48,false,
+sam@initech.com,Sam,2026-09-30,91,true,980</textarea><input id="cs-file" type="file" accept=".csv,text/csv" aria-label="Open a CSV file"></div>
+<div class="row">
+<div><label for="cs-tbl">Table name</label><input id="cs-tbl" type="text" value="contacts"></div>
+<div><label for="cs-dia">Dialect</label><select id="cs-dia"><option value="pg">PostgreSQL</option><option value="mysql">MySQL / MariaDB</option><option value="sqlite">SQLite</option><option value="mssql">SQL Server</option></select></div>
+<div><label for="cs-batch">Rows per INSERT</label><input id="cs-batch" type="number" min="1" value="500"></div>
+</div>
+<div class="checks"><label class="check"><input id="cs-create" type="checkbox" checked> Include CREATE TABLE</label><label class="check"><input id="cs-null" type="checkbox" checked> Empty cells as NULL</label></div>
+<div class="table-wrap" id="cs-types"></div>
+<label for="cs-out">SQL</label><textarea id="cs-out" class="mono" readonly style="min-height:220px"></textarea>
+<div class="btns"><button class="btn" id="cs-copy" type="button">Copy SQL</button><button class="btn secondary" id="cs-dl" type="button">Download .sql</button></div>

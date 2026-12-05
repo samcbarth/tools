@@ -1,0 +1,66 @@
+{
+ "slug": "hubspot-portal-audit-checklist",
+ "name": "HubSpot Portal Audit Checklist",
+ "category": "hubspot",
+ "order": 20,
+ "app_category": "BusinessApplication",
+ "title": "HubSpot Portal Audit Checklist: Score Your Portal Health",
+ "description": "A 29-point HubSpot portal audit covering data quality, properties, lifecycle stages, pipelines, workflows, email authentication, reporting, users and integrations. Get a weighted score and a prioritized fix list.",
+ "h1": "HubSpot portal audit checklist",
+ "card": "Score your HubSpot portal and get a prioritized fix list.",
+ "lede": "Tick what is true in your portal today. You get a health score per area, an overall weighted score, and a fix list ordered by impact that you can paste into a ticket or project plan.",
+ "keywords": [
+  "hubspot audit",
+  "hubspot portal audit",
+  "hubspot health check",
+  "crm audit checklist",
+  "hubspot cleanup"
+ ],
+ "answer_q": "What should a HubSpot portal audit check?",
+ "answer": "Data quality (duplicates, associations, marketing contacts), property hygiene, lifecycle stage definitions and automation, pipeline stages and stale deals, workflow ownership and errors, email authentication, reporting trust, user access, integrations and website tracking.",
+ "steps": [
+  "Open your portal in another tab.",
+  "Go through each area and tick the items that are true today.",
+  "Read your score per area.",
+  "Copy the fix list, which is ordered by impact, into your project tool."
+ ],
+ "examples": [
+  {
+   "title": "Quarterly health check",
+   "text": "Run the checklist every quarter and compare scores. Progress on the high-impact items (marked 3) matters most."
+  },
+  {
+   "title": "New admin onboarding",
+   "text": "A new HubSpot admin can use the fix list as a first 30-day plan."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How is the score weighted?",
+   "a": "Each item has an impact of 1 to 3. High-impact items, such as lifecycle definitions and email authentication, count three times as much as small ones."
+  },
+  {
+   "q": "Is my progress saved?",
+   "a": "Yes, in this browser's local storage. Nothing is sent anywhere."
+  },
+  {
+   "q": "Does this connect to my portal?",
+   "a": "No. It is a guided checklist, so it works for every HubSpot edition without any access."
+  }
+ ],
+ "related": [
+  "hubspot-property-name-generator",
+  "lifecycle-stage-mapper",
+  "lead-scoring-model-builder",
+  "email-authentication-checker"
+ ],
+ "sections": [
+  {
+   "h": "Need help with the fixes?",
+   "p": [
+    "Want a second pair of eyes? [Book a call with Sam](https://meetings.hubspot.com/sam-barth/meeting-with-sam) to walk through your portal."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

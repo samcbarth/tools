@@ -1,0 +1,61 @@
+{
+ "slug": "spf-record-builder",
+ "name": "SPF Record Builder",
+ "category": "marketing",
+ "order": 21,
+ "app_category": "BusinessApplication",
+ "title": "SPF Record Generator: Build a Valid SPF TXT Record",
+ "description": "Build an SPF record by ticking the services that send email for your domain (Google Workspace, Microsoft 365, SendGrid, Mailchimp and more), adding IPs and custom includes. Counts DNS lookups.",
+ "h1": "SPF record builder",
+ "card": "Build one valid SPF record from the services that send your email.",
+ "lede": "Tick every service that sends email as your domain, add any IP addresses or extra includes, choose how strict the record should be, and copy one valid SPF TXT record with its DNS lookup count.",
+ "keywords": [
+  "spf generator",
+  "spf record",
+  "spf builder",
+  "txt record",
+  "email authentication",
+  "spf include"
+ ],
+ "answer_q": "How do I create an SPF record?",
+ "answer": "List every service allowed to send email as your domain in one TXT record on the root domain, for example `v=spf1 include:_spf.google.com include:sendgrid.net ~all`. Keep it to one record and no more than 10 DNS lookups.",
+ "steps": [
+  "Tick each service that sends mail for the domain.",
+  "Add your own mail server IPs or other includes from your providers' setup guides.",
+  "Choose ~all (soft fail) while testing or -all (fail) once you are sure the list is complete.",
+  "Copy the record and add it as a TXT record on the root domain (host @), replacing any existing SPF record.",
+  "Verify with the SPF, DKIM and DMARC checker."
+ ],
+ "examples": [
+  {
+   "title": "Workspace plus a marketing tool",
+   "input": "Google Workspace, SendGrid, ~all",
+   "output": "v=spf1 include:_spf.google.com include:sendgrid.net ~all"
+  },
+  {
+   "title": "HubSpot",
+   "text": "HubSpot shows the exact SPF include for your portal in Settings > Content > Domains & URLs > Email sending domain. Paste it into Other includes."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can I have two SPF records?",
+   "a": "No. Two `v=spf1` records on the same domain make SPF fail. Merge everything into one record."
+  },
+  {
+   "q": "~all or -all?",
+   "a": "`~all` marks unlisted senders as suspicious; `-all` tells receivers to reject them. With DMARC in place, both work; `~all` is the safer start while you confirm every sender is listed."
+  },
+  {
+   "q": "Are these include values current?",
+   "a": "They are the includes the providers have published, but providers do change them. Confirm in each provider's domain setup page before publishing."
+  }
+ ],
+ "related": [
+  "email-authentication-checker",
+  "dmarc-record-generator",
+  "email-header-analyzer",
+  "email-subject-line-checker"
+ ],
+ "updated": "2026-12-05"
+}

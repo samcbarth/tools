@@ -1,0 +1,70 @@
+{
+ "slug": "ai-meta-description-writer",
+ "name": "AI Meta Description Writer",
+ "category": "ai",
+ "order": 21,
+ "app_category": "BusinessApplication",
+ "vendor": [
+  "tb-byok.js"
+ ],
+ "title": "AI Meta Description and Title Tag Writer (Bring Your Own Key)",
+ "description": "Write SEO title tags and meta descriptions with Claude, GPT or Gemini using your own API key. Paste page content and a keyword; get five options with live character counts that fit Google's display limits.",
+ "h1": "AI meta description writer",
+ "card": "Write title tags and meta descriptions that fit, using your own AI key.",
+ "lede": "Paste the page text (or a summary) and the main keyword. The model writes five title and description pairs, and the tool counts characters so you can see which fit before Google cuts them off.",
+ "keywords": [
+  "meta description generator",
+  "ai meta description",
+  "title tag generator",
+  "seo description writer",
+  "chatgpt meta description"
+ ],
+ "answer_q": "How long should a meta description be?",
+ "answer": "Aim for roughly 140 to 155 characters so it is not truncated on desktop results, and put the main point first because mobile shows less. Title tags work best at about 50 to 60 characters. Google may still rewrite either one if it thinks other page text matches the search better.",
+ "steps": [
+  "Choose a provider and paste your API key.",
+  "Paste the page content or a summary.",
+  "Add the target keyword and brand name.",
+  "Press Write and pick the pair that fits and reads best."
+ ],
+ "examples": [
+  {
+   "title": "Service page",
+   "input": "Keyword: hubspot onboarding; page about a 30-day onboarding package",
+   "output": "Five pairs with counts, such as a 57-character title and a 149-character description"
+  },
+  {
+   "title": "Blog posts",
+   "text": "Paste the intro and headings of the post; the model writes descriptions that promise what the post actually covers."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is my API key safe?",
+   "a": "The key is sent only from your browser to the provider you choose (Anthropic, OpenAI or Google). Toolbench has no server in that path and never sees it. It is kept in this tab's session storage and cleared when the tab closes. For extra safety, create a separate key with a low spending limit."
+  },
+  {
+   "q": "Why do I need my own key?",
+   "a": "Each request costs money at the AI provider. Using your own key keeps the tool free and means your text goes to a provider you already trust, under your own account's data terms."
+  },
+  {
+   "q": "Does a meta description affect rankings?",
+   "a": "Not directly. It affects how many people click your result, which is why it is worth writing well."
+  }
+ ],
+ "related": [
+  "meta-length-checker",
+  "meta-tag-generator",
+  "og-preview",
+  "aeo-content-checker"
+ ],
+ "sections": [
+  {
+   "h": "How the AI part works",
+   "p": [
+    "You pick a provider and paste your own API key. The request goes directly from your browser to that provider's API, so you pay them directly for what you use, usually a fraction of a cent per run. The character counts are calculated in your browser, so you can edit any option and see the count update in the meta length checker."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

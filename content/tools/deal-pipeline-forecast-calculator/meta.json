@@ -1,0 +1,69 @@
+{
+ "slug": "deal-pipeline-forecast-calculator",
+ "name": "Deal Pipeline Forecast Calculator",
+ "category": "hubspot",
+ "order": 22,
+ "app_category": "BusinessApplication",
+ "title": "Weighted Pipeline Forecast Calculator by Deal Stage and Month",
+ "description": "Paste your open deals and stage probabilities to get a weighted sales forecast by month, best case and committed totals, and coverage against a quota. Works with a HubSpot or any CRM deal export.",
+ "h1": "Deal pipeline forecast calculator",
+ "card": "Weighted forecast by month from your open deals and stage probabilities.",
+ "lede": "Paste deals (name, amount, stage, close date) or a CSV export, set the probability for each stage, and enter your quota. See the weighted forecast per month, best case, commit and pipeline coverage.",
+ "keywords": [
+  "pipeline forecast",
+  "weighted pipeline",
+  "sales forecast calculator",
+  "deal stage probability",
+  "pipeline coverage",
+  "hubspot forecast"
+ ],
+ "answer_q": "How is a weighted pipeline forecast calculated?",
+ "answer": "Multiply each open deal's amount by the win probability of its stage and add them up. A $10,000 deal in a 40% stage counts as $4,000. Group by close month to see the forecast over time.",
+ "steps": [
+  "Paste deals as CSV with columns name, amount, stage, close date (a HubSpot deal export works).",
+  "Check each stage's probability and which stages count as commit.",
+  "Enter your quota for the period.",
+  "Read the weighted forecast by month and the coverage ratio."
+ ],
+ "examples": [
+  {
+   "title": "Simple math",
+   "input": "$20,000 in Proposal (60%) + $10,000 in Discovery (20%)",
+   "output": "Weighted forecast $14,000, best case $30,000"
+  },
+  {
+   "title": "Coverage",
+   "text": "Pipeline coverage is open pipeline divided by quota. Many B2B teams aim for about 3x, but your own historical win rate is the better guide."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do the stage probabilities come from?",
+   "a": "HubSpot pipelines have a probability on every stage under deal pipeline settings. Better still, use your historical win rate from each stage."
+  },
+  {
+   "q": "What counts as commit?",
+   "a": "The stages you tick as commit, usually late stages such as Contract sent. Best case is every open deal at full value."
+  },
+  {
+   "q": "Is my deal data uploaded?",
+   "a": "No. It is processed in your browser."
+  }
+ ],
+ "related": [
+  "cac-ltv-calculator",
+  "lead-scoring-model-builder",
+  "hubspot-seat-cost-calculator",
+  "csv-cleaner"
+ ],
+ "sections": [
+  {
+   "h": "Getting the data out of HubSpot",
+   "p": [
+    "In the deals index, filter to open deals, choose the columns Deal name, Amount, Deal stage and Close date, then export as CSV and paste it here.",
+    "Want a second pair of eyes? [Book a call with Sam](https://meetings.hubspot.com/sam-barth/meeting-with-sam) to walk through your portal."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

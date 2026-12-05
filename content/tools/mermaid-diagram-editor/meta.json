@@ -1,0 +1,71 @@
+{
+ "slug": "mermaid-diagram-editor",
+ "name": "Mermaid Diagram Editor",
+ "category": "data",
+ "order": 21,
+ "app_category": "DeveloperApplication",
+ "vendor": [
+  "mermaid.js"
+ ],
+ "title": "Mermaid Diagram Editor: Live Preview, Export SVG and PNG",
+ "description": "Write Mermaid flowcharts, sequence diagrams, Gantt charts and ER diagrams with a live preview, starter templates (including a HubSpot lead flow) and SVG or PNG export. Runs in your browser.",
+ "h1": "Mermaid diagram editor",
+ "card": "Write Mermaid diagrams with a live preview and export SVG or PNG.",
+ "lede": "Type Mermaid syntax on the left and see the diagram render as you go. Start from a template, then export a crisp SVG for docs or a PNG for slides and Slack.",
+ "keywords": [
+  "mermaid",
+  "mermaid editor",
+  "flowchart maker",
+  "sequence diagram",
+  "diagram as code",
+  "mermaid live"
+ ],
+ "answer_q": "What is Mermaid?",
+ "answer": "Mermaid is a text-based diagram language. You describe boxes and arrows in plain text, such as `A --> B`, and it draws the diagram. GitHub, Notion, Obsidian and many docs tools render it, so diagrams live next to your notes and code.",
+ "steps": [
+  "Pick a template or start typing.",
+  "Edit the text; the preview updates as you type.",
+  "Fix any syntax error shown under the editor.",
+  "Export SVG or PNG, or copy the code into GitHub or Notion."
+ ],
+ "examples": [
+  {
+   "title": "Simple flow",
+   "input": "flowchart LR\n  Form --> Workflow --> Sales",
+   "output": "Three boxes joined left to right"
+  },
+  {
+   "title": "Document a HubSpot workflow",
+   "text": "Use the HubSpot lead flow template to sketch enrollment triggers, branches and handoffs before building the workflow."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which diagram types are supported?",
+   "a": "Flowcharts, sequence, class, state, ER, Gantt, pie, journey, mindmap, timeline and more: everything in Mermaid version 12."
+  },
+  {
+   "q": "Is my diagram saved?",
+   "a": "It stays in this browser's local storage so it survives a reload. Nothing is uploaded."
+  },
+  {
+   "q": "Why does PNG export look blurry?",
+   "a": "PNG is exported at twice the screen size. For print or large screens, use SVG, which scales without blur."
+  }
+ ],
+ "related": [
+  "markdown-to-html",
+  "json-formatter",
+  "text-diff-checker",
+  "hubspot-workflow-code-library"
+ ],
+ "sections": [
+  {
+   "h": "Library used",
+   "p": [
+    "Rendering uses [Mermaid](https://github.com/mermaid-js/mermaid) (MIT License), loaded from this site. The file is large (about 5.8 MB), so the first load can take a few seconds."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

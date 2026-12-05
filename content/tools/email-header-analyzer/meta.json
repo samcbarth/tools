@@ -1,0 +1,60 @@
+{
+ "slug": "email-header-analyzer",
+ "name": "Email Header Analyzer",
+ "category": "marketing",
+ "order": 23,
+ "app_category": "BusinessApplication",
+ "title": "Email Header Analyzer: Trace Delivery Hops, SPF, DKIM, DMARC",
+ "description": "Paste raw email headers to see the delivery path hop by hop with delays, SPF, DKIM and DMARC results, From and Return-Path alignment, and why a message landed in spam or failed.",
+ "h1": "Email header analyzer",
+ "card": "Read raw email headers: hops, delays and SPF, DKIM, DMARC results.",
+ "lede": "Paste the full headers of an email (Gmail: Show original; Outlook: View message source). The analyzer lists every server hop in order with the delay at each step, pulls out authentication results, and checks whether the From, Return-Path and DKIM domains align.",
+ "keywords": [
+  "email header analyzer",
+  "message header",
+  "email headers",
+  "spf dkim dmarc result",
+  "received headers",
+  "email trace"
+ ],
+ "answer_q": "How do I read email headers?",
+ "answer": "Read the `Received` lines from bottom to top: the bottom one is where the message started and the top one is the final delivery. The `Authentication-Results` line shows whether SPF, DKIM and DMARC passed. This tool orders the hops, calculates delays and summarizes the results.",
+ "steps": [
+  "Open the message and copy its full headers (Gmail: three dots > Show original; Outlook: File > Properties or View message source).",
+  "Paste them into the box.",
+  "Read the authentication summary for SPF, DKIM and DMARC.",
+  "Check the hop table for long delays.",
+  "Check the alignment section if DMARC failed."
+ ],
+ "examples": [
+  {
+   "title": "Why did my campaign go to spam?",
+   "text": "If DKIM passes but for the email provider's domain (for example `d=sendgrid.net`) rather than yours, DMARC alignment fails. Set up DKIM with your own domain in the sending tool."
+  },
+  {
+   "title": "Slow delivery",
+   "text": "A hop with a delay of several minutes points to the server that queued the message, often a spam filter or a greylisting receiver."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is it safe to paste headers here?",
+   "a": "Headers contain email addresses and server names but not the message body. The analysis runs in your browser and nothing is uploaded."
+  },
+  {
+   "q": "Why are some delays negative?",
+   "a": "Server clocks are not always in sync. Small negative delays usually mean one server's clock is a little off."
+  },
+  {
+   "q": "Can headers be faked?",
+   "a": "Lines added before the message reached your provider can be forged. The Authentication-Results line written by your own provider is the trustworthy part."
+  }
+ ],
+ "related": [
+  "email-authentication-checker",
+  "spf-record-builder",
+  "dmarc-record-generator",
+  "email-subject-line-checker"
+ ],
+ "updated": "2026-12-05"
+}

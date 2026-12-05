@@ -1,0 +1,60 @@
+{
+ "slug": "dmarc-record-generator",
+ "name": "DMARC Record Generator",
+ "category": "marketing",
+ "order": 22,
+ "app_category": "BusinessApplication",
+ "title": "DMARC Record Generator: Build Your _dmarc TXT Record",
+ "description": "Generate a DMARC TXT record: policy (none, quarantine, reject), subdomain policy, report addresses, percentage and alignment. Includes a rollout plan from monitoring to enforcement.",
+ "h1": "DMARC record generator",
+ "card": "Build a DMARC record and plan the move from p=none to reject.",
+ "lede": "Choose a policy, add the address that should receive reports, and copy the TXT record to publish at `_dmarc.yourdomain`. The tool explains each tag and suggests a safe rollout from monitoring to enforcement.",
+ "keywords": [
+  "dmarc generator",
+  "dmarc record",
+  "dmarc policy",
+  "_dmarc",
+  "email authentication",
+  "p=reject"
+ ],
+ "answer_q": "How do I set up DMARC?",
+ "answer": "Publish a TXT record at `_dmarc.yourdomain.com` such as `v=DMARC1; p=none; rua=mailto:dmarc@yourdomain.com`. Read the reports for a few weeks, fix any legitimate sender that fails SPF or DKIM alignment, then move to `p=quarantine` and finally `p=reject`.",
+ "steps": [
+  "Pick a policy; start with none (monitor) if DMARC is new for the domain.",
+  "Enter the mailbox that should receive aggregate (rua) reports.",
+  "Leave alignment relaxed unless you know you need strict.",
+  "Copy the record and add a TXT record with host `_dmarc`.",
+  "Check it with the SPF, DKIM and DMARC checker, then tighten the policy over time."
+ ],
+ "examples": [
+  {
+   "title": "Monitoring start",
+   "output": "v=DMARC1; p=none; rua=mailto:dmarc@example.com"
+  },
+  {
+   "title": "Enforced",
+   "output": "v=DMARC1; p=reject; sp=reject; rua=mailto:dmarc@example.com; adkim=r; aspf=r"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do rua and ruf mean?",
+   "a": "`rua` receives daily aggregate XML reports of who sends as your domain and whether they pass. `ruf` asks for per-message failure reports, which few receivers send."
+  },
+  {
+   "q": "Can reports go to another domain?",
+   "a": "Yes, but that domain must publish a record authorizing it, usually handled by DMARC reporting services automatically."
+  },
+  {
+   "q": "What does alignment mean?",
+   "a": "DMARC passes only if SPF or DKIM passes for a domain that matches the visible From domain. Relaxed alignment (`r`) accepts subdomains; strict (`s`) needs an exact match."
+  }
+ ],
+ "related": [
+  "email-authentication-checker",
+  "spf-record-builder",
+  "email-header-analyzer",
+  "email-list-cleaner"
+ ],
+ "updated": "2026-12-05"
+}

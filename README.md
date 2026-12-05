@@ -1,6 +1,6 @@
 # Toolbench (tools.samcbarth.com)
 
-48 free browser tools for marketers, HubSpot admins, developers and small business, plus a news section (Toolbench Dispatch). Part of the samcbarth.com site network; shared rules live in `C:\SamSites\NETWORK.md`.
+67 free browser tools for marketers, HubSpot admins, developers and small business, plus a news section (Toolbench Dispatch). Part of the samcbarth.com site network; shared rules live in `C:\SamSites\NETWORK.md`.
 
 Every tool runs entirely in the visitor's browser. Nothing a visitor enters is uploaded.
 
@@ -81,3 +81,14 @@ Then in the GitHub repo: Settings, Pages, source `main` / root, custom domain `t
 Several checkers port rules from MIT-licensed repos in the library and credit them on the page: coreyhaines31/marketingskills (A/B tests, headlines, subject lines, cold email, CRO, CAC/LTV, programmatic SEO) and AgriciDaniel/claude-seo (AEO checker, AI crawler list). HubSpot's public API spec repo was left out on purpose: its README says it is not licensed for external use.
 
 Vendored libraries in `assets/vendor/` (all MIT): `qrcode.js`, `marked.js` 18.4.0, `turndown.js` 7.2.5, `gpt-tokenizer-o200k.js` (gpt-tokenizer 4.1.2, o200k encoding bundled to an IIFE with esbuild, about 2.8 MB, loaded only on the token counter page).
+
+## Batch 2 (2026-12-05)
+
+Client-side, no backend needed:
+
+- Email deliverability: `email-authentication-checker` (DNS over HTTPS to Cloudflare, falls back to Google), `spf-record-builder`, `dmarc-record-generator`, `email-header-analyzer`.
+- Dev, PDF and diagrams (vendored MIT libs in `assets/vendor/`): `pdf-merge-split` (pdf-lib), `mermaid-diagram-editor` (mermaid, ~5.7 MB), `sql-formatter`, `yaml-json-converter` (js-yaml), `csv-to-sql`, `favicon-generator`, `image-resizer`.
+- HubSpot: `hubspot-portal-audit-checklist`, `lead-scoring-model-builder`, `deal-pipeline-forecast-calculator`, `lifecycle-stage-mapper`, plus `email-signature-generator` (marketing).
+- Bring-your-own-key AI (`assets/vendor/tb-byok.js`): `ai-subject-line-rewriter`, `ai-meta-description-writer`, `ai-cold-email-rewriter`. The visitor's key goes straight from their browser to Anthropic, OpenAI or Google and lives in sessionStorage only. Anthropic calls send `anthropic-dangerous-direct-browser-access: true`; OpenAI and Gemini model lists load from the provider with the visitor's key.
+
+The backend (URL audits, HubSpot website detector, Turnstile humans-only gate) is planned in `PLAN-batch2.md` and not built yet.

@@ -1,0 +1,9 @@
+<div class="field"><label for="sq-in">SQL</label><textarea id="sq-in" class="mono">select c.id,c.email,count(d.id) as deals from contacts c left join deals d on d.contact_id=c.id where c.lifecycle_stage='customer' and d.amount>1000 group by c.id,c.email having count(d.id)>1 order by deals desc limit 25</textarea></div>
+<div class="row">
+<div><label for="sq-lang">Dialect</label><select id="sq-lang"><option value="sql">Standard SQL</option><option value="mysql">MySQL</option><option value="mariadb">MariaDB</option><option value="postgresql">PostgreSQL</option><option value="sqlite">SQLite</option><option value="tsql">SQL Server (T-SQL)</option><option value="bigquery">BigQuery</option><option value="snowflake">Snowflake</option><option value="redshift">Redshift</option><option value="plsql">Oracle PL/SQL</option><option value="spark">Spark</option><option value="trino">Trino / Presto</option></select></div>
+<div><label for="sq-case">Keywords</label><select id="sq-case"><option value="upper">UPPERCASE</option><option value="lower">lowercase</option><option value="preserve">Keep as typed</option></select></div>
+<div><label for="sq-ind">Indent</label><select id="sq-ind"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="tab">Tab</option></select></div>
+</div>
+<label for="sq-out">Formatted</label><textarea id="sq-out" class="mono" readonly style="min-height:240px"></textarea>
+<div class="btns"><button class="btn" id="sq-copy" type="button">Copy SQL</button></div>
+<div id="sq-st" class="status"></div>
