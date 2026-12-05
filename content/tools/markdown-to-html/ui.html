@@ -1,0 +1,23 @@
+<div class="field"><label for="m-in">Markdown</label>
+<textarea id="m-in" class="mono"># Release notes
+
+**Toolbench** now has *more* tools.
+
+| Tool | Category |
+|---|---|
+| Diff checker | Data |
+| Token counter | AI |
+
+- [x] Runs in your browser
+- [ ] Needs an account
+
+```js
+console.log('no upload');
+```</textarea></div>
+<div class="checks"><label class="check"><input id="m-gfm" type="checkbox" checked> GitHub Flavored Markdown</label><label class="check"><input id="m-br" type="checkbox"> Line breaks become &lt;br&gt;</label></div>
+<label for="m-out">HTML</label>
+<textarea id="m-out" class="mono" readonly></textarea>
+<div class="btns"><button class="btn" id="m-copy" type="button">Copy HTML</button><button class="btn secondary" id="m-dl" type="button">Download .html</button></div>
+<label>Preview</label>
+<div id="m-prev" class="prose md-prev"></div>
+<style>.md-prev{background:var(--sb-ink);border:1px solid var(--border);border-radius:var(--radius);padding:12px 16px}.md-prev table{margin:8px 0}.md-prev pre{background:var(--code-bg);padding:8px;border-radius:4px;overflow:auto}</style>

@@ -1,0 +1,16 @@
+<div class="field"><label for="h-in">HTML</label>
+<textarea id="h-in" class="mono">&lt;article&gt;
+&lt;h1&gt;Getting started&lt;/h1&gt;
+&lt;p&gt;Install the &lt;a href="https://example.com/cli"&gt;CLI&lt;/a&gt;, then run &lt;code&gt;init&lt;/code&gt;.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Fast&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Free&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;script&gt;track()&lt;/script&gt;
+&lt;/article&gt;</textarea></div>
+<div class="row">
+<div><label for="h-head">Headings</label><select id="h-head"><option value="atx"># ATX</option><option value="setext">Underlined (Setext)</option></select></div>
+<div><label for="h-code">Code blocks</label><select id="h-code"><option value="fenced">Fenced ```</option><option value="indented">Indented</option></select></div>
+<div><label for="h-bullet">Bullet</label><select id="h-bullet"><option>-</option><option>*</option><option>+</option></select></div>
+</div>
+<label for="h-out">Markdown</label>
+<textarea id="h-out" class="mono" readonly></textarea>
+<div class="btns"><button class="btn" id="h-copy" type="button">Copy Markdown</button><button class="btn secondary" id="h-dl" type="button">Download .md</button></div>
+<div id="h-stat" class="status"></div>

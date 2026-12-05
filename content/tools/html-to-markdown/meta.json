@@ -1,0 +1,71 @@
+{
+ "slug": "html-to-markdown",
+ "name": "HTML to Markdown Converter",
+ "category": "data",
+ "order": 12,
+ "app_category": "DeveloperApplication",
+ "vendor": [
+  "turndown.js"
+ ],
+ "title": "HTML to Markdown Converter: Clean Markdown From Any HTML",
+ "description": "Paste HTML from a web page, CMS or email and get clean Markdown back. Pick heading and code block style. Good for feeding pages to AI tools. Runs in your browser.",
+ "h1": "HTML to Markdown converter",
+ "card": "Convert pasted HTML into clean Markdown for docs or AI prompts.",
+ "lede": "Paste HTML and get readable Markdown. Scripts, styles and tracking markup are dropped so the text is ready for docs, READMEs or an AI prompt.",
+ "keywords": [
+  "html to markdown",
+  "html2md",
+  "convert html",
+  "markdown",
+  "turndown",
+  "web page to markdown"
+ ],
+ "answer_q": "How do I convert HTML to Markdown?",
+ "answer": "Paste the HTML into the box. The tool parses it in your browser with the open-source Turndown library, removes scripts and styles, and returns Markdown you can copy or download.",
+ "steps": [
+  "Copy the HTML source of a page, email or CMS field.",
+  "Paste it into the HTML box.",
+  "Choose ATX (#) or Setext headings and fenced or indented code.",
+  "Copy the Markdown or download it as a .md file."
+ ],
+ "examples": [
+  {
+   "title": "A short page section",
+   "input": "<h2>FAQ</h2><p>We reply in <b>one day</b>.</p>",
+   "output": "## FAQ\n\nWe reply in **one day**."
+  },
+  {
+   "title": "Prepare a page for an AI assistant",
+   "text": "Markdown uses far fewer tokens than raw HTML, so converting a page before pasting it into ChatGPT or Claude leaves more room for your question."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does it fetch a URL?",
+   "a": "No. This page cannot read other sites. Open the page, view its source or copy the section you need, and paste the HTML here."
+  },
+  {
+   "q": "What happens to tables?",
+   "a": "Simple tables are kept as HTML inside the Markdown, which every Markdown renderer accepts."
+  },
+  {
+   "q": "Is anything uploaded?",
+   "a": "No. Conversion runs in your browser."
+  }
+ ],
+ "related": [
+  "markdown-to-html",
+  "llm-token-counter",
+  "word-counter",
+  "llms-txt-generator"
+ ],
+ "sections": [
+  {
+   "h": "Library used",
+   "p": [
+    "Conversion is done by [Turndown](https://github.com/mixmark-io/turndown), MIT License, loaded from this site."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

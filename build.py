@@ -63,12 +63,15 @@ NETWORK = [
 ]
 
 CATEGORIES = [
-    ("marketing", "Marketing", "Campaign links, list cleanup and HubSpot cost planning."),
+    ("hubspot", "HubSpot and CRM", "Property names, import prep, workflow code and seat costs for HubSpot portals."),
+    ("marketing", "Marketing", "Campaign links, A/B tests, email copy and unit economics."),
     ("seo", "SEO and AI search", "Snippets, structured data and files that search engines and AI assistants read."),
-    ("data", "Data and developer", "CSV, JSON and regex work without installing anything."),
+    ("data", "Data and developer", "CSV, JSON, diffs, encoders, JWTs and cron without installing anything."),
     ("text", "Text and writing", "Counting, casing and tidying words."),
     ("images", "Images and design", "Compress images and check color contrast."),
+    ("ai", "AI and LLM", "Token counts, model costs and MCP server configs."),
     ("utilities", "Utilities", "Passwords, QR codes and time conversions."),
+    ("directories", "Open-source directories", "Curated lists of open-source repos: MCP servers, Claude Code skills and self-hosted alternatives."),
 ]
 CAT_NAME = {k: n for k, n, _ in CATEGORIES}
 

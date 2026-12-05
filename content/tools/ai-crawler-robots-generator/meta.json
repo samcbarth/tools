@@ -1,0 +1,69 @@
+{
+ "slug": "ai-crawler-robots-generator",
+ "name": "AI Crawler robots.txt Generator",
+ "category": "seo",
+ "order": 25,
+ "app_category": "DeveloperApplication",
+ "title": "AI Crawler robots.txt Generator: Block GPTBot, ClaudeBot and More",
+ "description": "Choose which AI crawlers may read your site (training, AI search and user fetchers from OpenAI, Anthropic, Google, Perplexity, Apple, Meta and others) and get ready-to-paste robots.txt rules.",
+ "h1": "AI crawler robots.txt generator",
+ "card": "Decide which AI bots can crawl your site and get robots.txt rules.",
+ "lede": "Pick a policy (allow all, block training but stay in AI search, or block all AI) or set each crawler yourself. The tool writes the robots.txt rules and explains what each bot does, so you do not block AI search by accident.",
+ "keywords": [
+  "robots.txt",
+  "gptbot",
+  "claudebot",
+  "block ai crawlers",
+  "google-extended",
+  "ai bots",
+  "perplexitybot"
+ ],
+ "answer_q": "How do I block AI crawlers in robots.txt?",
+ "answer": "Add a `User-agent:` group for each AI crawler with `Disallow: /`. To keep appearing in AI answers while opting out of training, block the training crawlers (such as GPTBot, ClaudeBot, Google-Extended, CCBot) and allow the search crawlers (OAI-SearchBot, PerplexityBot). Googlebot itself should stay allowed or you leave Google Search.",
+ "steps": [
+  "Pick a preset policy, or set each crawler to Allow or Block.",
+  "Add any paths you want blocked for every bot (optional).",
+  "Copy the generated rules.",
+  "Paste them into robots.txt at your domain root, above or merged with existing rules.",
+  "Check the file with the robots and sitemap checker."
+ ],
+ "examples": [
+  {
+   "title": "Stay in AI search, opt out of training",
+   "output": "User-agent: GPTBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: OAI-SearchBot\nAllow: /"
+  },
+  {
+   "title": "Before blocking everything",
+   "text": "Being cited in AI answers sends referral traffic and brand mentions. Blocking all AI crawlers removes you from those answers, so decide based on your goals."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does robots.txt actually stop AI crawlers?",
+   "a": "Major AI companies say their crawlers honor robots.txt, but it is a request, not enforcement. Some fetchers that act for a user (such as ChatGPT-User or Google-NotebookLM) may not follow it. For hard blocking use server or firewall rules."
+  },
+  {
+   "q": "Will blocking Google-Extended remove me from AI Overviews?",
+   "a": "No. Google-Extended only controls Gemini training and grounding. AI Overviews and AI Mode use Googlebot, so the only way out of them is blocking Google Search entirely."
+  },
+  {
+   "q": "How do I know these user-agent names are current?",
+   "a": "The list follows the crawler taxonomy maintained in the open-source claude-seo project. Vendors add new crawlers from time to time, so check each company's crawler documentation before relying on a block."
+  }
+ ],
+ "related": [
+  "robots-sitemap-checker",
+  "llms-txt-generator",
+  "aeo-content-checker",
+  "meta-tag-generator"
+ ],
+ "sections": [
+  {
+   "h": "Where the rules in this tool come from",
+   "p": [
+    "The crawler list and the distinctions between training crawlers, AI search crawlers and user-triggered fetchers come from the technical SEO and GEO skills in claude-seo. The source is [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

@@ -227,3 +227,8 @@ mark.alt { background: #b8e3ff; }
 #h-table { min-width: 560px; }
 .tool table select { min-width: 120px; }
 .tool table input[type=number] { min-width: 76px; }
+
+/* Checklists used by analyzer tools */
+.checklist { list-style: none; padding: 0; margin: 6px 0 12px; }
+.checklist li { margin: 6px 0; line-height: 1.45; }
+.checklist .pill { min-width: 38px; text-align: center; margin-right: 4px; }

@@ -1,0 +1,68 @@
+{
+ "slug": "open-source-alternatives",
+ "name": "Open-Source Alternatives Finder",
+ "category": "directories",
+ "order": 3,
+ "app_category": "UtilitiesApplication",
+ "title": "Open-Source Alternatives: Self-Hosted Replacements for SaaS Apps",
+ "description": "Find open-source and self-hostable alternatives to Salesforce, Notion, Postman, Intercom, Vercel, Google Analytics and more, from a curated GitHub library. Search by product name.",
+ "h1": "Open-source alternatives finder",
+ "card": "Find self-hosted, open-source replacements for SaaS products.",
+ "lede": "Type a product you pay for, such as Salesforce, Notion or Google Analytics, to see open-source projects that describe themselves as an alternative, plus self-hostable apps from a curated GitHub library.",
+ "keywords": [
+  "open source alternative",
+  "self hosted",
+  "alternative to",
+  "foss",
+  "saas alternative",
+  "selfhosted"
+ ],
+ "answer_q": "Is there an open-source alternative to my SaaS tool?",
+ "answer": "Often, yes. Search the product name here. Results come from repositories whose own GitHub description names the product they replace, plus self-hostable apps. Self-hosting saves license fees but adds hosting, updates and backups to your workload.",
+ "steps": [
+  "Search the product you want to replace, for example \"Salesforce\" or \"analytics\".",
+  "Open the repository and check its license, recent activity and hosting requirements.",
+  "Try its demo or Docker image before migrating real data.",
+  "Budget for hosting, backups and updates when comparing cost."
+ ],
+ "examples": [
+  {
+   "title": "CRM",
+   "text": "Search `Salesforce` or `CRM` to see open-source CRM projects."
+  },
+  {
+   "title": "Analytics",
+   "text": "Search `analytics` to find privacy-focused, self-hostable web analytics."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is open source always free?",
+   "a": "The code is free to use under its license, but running it costs hosting and staff time. Some projects also sell a hosted version or require a paid license for commercial features."
+  },
+  {
+   "q": "What does \"Self-hosted\" in the Replaces column mean?",
+   "a": "The repository does not name a specific product it replaces, but it is a self-hostable app in the curated library."
+  },
+  {
+   "q": "Can I suggest a project?",
+   "a": "Yes. Use the contact page."
+  }
+ ],
+ "related": [
+  "mcp-server-directory",
+  "claude-code-skills-directory",
+  "hubspot-seat-cost-calculator",
+  "cac-ltv-calculator"
+ ],
+ "sections": [
+  {
+   "h": "How this list is built",
+   "p": [
+    "Toolbench keeps a hand-curated library of GitHub repositories. This page is generated from that library's saved metadata: repository name, the description the authors wrote on GitHub, primary language and star count at the time it was saved. Inclusion is not an endorsement, and star counts change; open the repository for current details and its license.",
+    "Missing a repo? Use the contact page to suggest it."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

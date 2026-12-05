@@ -1,0 +1,13 @@
+<div class="field"><label for="hr-in">Versions <span class="hint">(one per line: code URL, e.g. en-us https://example.com/)</span></label>
+<textarea id="hr-in" class="mono" style="min-height:120px">en-us https://example.com/
+en-gb https://example.com/uk/
+es https://example.com/es/
+en-uk https://example.com/uk-old/</textarea></div>
+<div class="row">
+<div><label for="hr-def">x-default URL <span class="hint">optional</span></label><input id="hr-def" type="url" value="https://example.com/"></div>
+<div><label for="hr-fmt">Output</label><select id="hr-fmt"><option value="html">HTML link tags</option><option value="xml">XML sitemap</option></select></div>
+</div>
+<ul class="checklist" id="hr-iss"></ul>
+<label for="hr-out">Result</label>
+<textarea id="hr-out" class="mono" readonly></textarea>
+<div class="btns"><button class="btn" id="hr-copy" type="button">Copy</button></div>

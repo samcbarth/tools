@@ -1,0 +1,69 @@
+{
+ "slug": "programmatic-seo-page-generator",
+ "name": "Programmatic SEO Page Generator",
+ "category": "seo",
+ "order": 23,
+ "app_category": "BusinessApplication",
+ "title": "Programmatic SEO Page Generator: Template + CSV to Pages",
+ "description": "Combine a page template with {{placeholders}} and a CSV of rows to generate many pages at once: titles, slugs, meta descriptions and body, exported as CSV, JSON or HTML files. Flags thin and duplicate pages.",
+ "h1": "Programmatic SEO page generator",
+ "card": "Turn a template and a CSV into many landing pages at once.",
+ "lede": "Write one page template with `{{column}}` placeholders, paste a CSV with one row per page, and get every page's title, slug, meta description and body. Export for a CMS import (HubSpot, WordPress, Webflow) or as HTML files.",
+ "keywords": [
+  "programmatic seo",
+  "pseo",
+  "bulk page generator",
+  "template pages",
+  "csv to pages",
+  "landing page generator"
+ ],
+ "answer_q": "What is programmatic SEO?",
+ "answer": "Programmatic SEO publishes many pages from one template and a dataset, for example one page per city, integration or comparison. It works when each page answers a real search with unique, useful data; pages that only swap a keyword are thin content and can hurt the whole site.",
+ "steps": [
+  "Paste a CSV with a header row; each row becomes one page.",
+  "Write the title, slug, meta description and body templates using {{column}} names.",
+  "Press Generate and preview the pages.",
+  "Read the warnings for thin, duplicate or too-long pages.",
+  "Export CSV or JSON for your CMS import, or a zip-free HTML bundle file."
+ ],
+ "examples": [
+  {
+   "title": "Integration pages",
+   "input": "CSV: app,category,benefit\nSlack,chat,alerts in channels\nTemplate title: HubSpot + {{app}} integration",
+   "output": "HubSpot + Slack integration (slug hubspot-slack-integration)"
+  },
+  {
+   "title": "City service pages",
+   "text": "Add columns with real local data (number of clients served, local regulations, a local case study). Without unique data per row, pages are near duplicates."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Will Google penalize programmatic pages?",
+   "a": "Google's spam policies target scaled content made mainly to rank, not mass-produced pages as such. Pages that give each visitor unique, useful information are fine; keyword-swapped clones are the risk."
+  },
+  {
+   "q": "How does the duplicate check work?",
+   "a": "It compares each page's body with the others using word overlap. Pages that are more than about 85% identical are flagged so you can add unique data."
+  },
+  {
+   "q": "Does it publish to my CMS?",
+   "a": "No. It creates import files. Upload the CSV through your CMS's import tool, such as HubSpot's HubDB or WordPress importers."
+  }
+ ],
+ "related": [
+  "slug-generator",
+  "csv-cleaner",
+  "meta-length-checker",
+  "csv-json-converter"
+ ],
+ "sections": [
+  {
+   "h": "Where the rules in this tool come from",
+   "p": [
+    "The approach (template plus dataset, unique value per page, avoiding thin keyword-swapped pages) follows the programmatic-seo playbook in the marketingskills repo. The source is [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

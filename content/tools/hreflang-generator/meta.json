@@ -1,0 +1,61 @@
+{
+ "slug": "hreflang-generator",
+ "name": "Hreflang Tag Generator",
+ "category": "seo",
+ "order": 22,
+ "app_category": "DeveloperApplication",
+ "title": "Hreflang Tag Generator: HTML Tags and XML Sitemap Entries",
+ "description": "Generate hreflang link tags and XML sitemap entries for multilingual and multi-region pages, with x-default, return links and validation of language and region codes. Free.",
+ "h1": "Hreflang tag generator",
+ "card": "Build hreflang tags or sitemap entries for translated pages.",
+ "lede": "List each language or region version of a page with its URL. The tool validates the codes, adds x-default, and outputs the link tags to put in every version's head or the matching XML sitemap block.",
+ "keywords": [
+  "hreflang",
+  "hreflang generator",
+  "international seo",
+  "multilingual seo",
+  "x-default",
+  "alternate language"
+ ],
+ "answer_q": "How do hreflang tags work?",
+ "answer": "Each language or region version of a page lists every version, including itself, with `<link rel=\"alternate\" hreflang=\"code\" href=\"url\">`. Codes are an ISO 639-1 language, optionally followed by an ISO 3166-1 region (`en-gb`). Add `x-default` for the fallback page. Every version must carry the same full set.",
+ "steps": [
+  "Add one row per version: language code, optional region, and the full URL.",
+  "Pick the x-default page (usually the language picker or main version).",
+  "Choose HTML tags or XML sitemap output.",
+  "Paste the same block into every version listed.",
+  "Fix any code the validator flags."
+ ],
+ "examples": [
+  {
+   "title": "English US, English UK, Spanish",
+   "input": "en-us https://example.com/\nen-gb https://example.com/uk/\nes https://example.com/es/",
+   "output": "<link rel=\"alternate\" hreflang=\"en-us\" href=\"https://example.com/\">\n<link rel=\"alternate\" hreflang=\"en-gb\" href=\"https://example.com/uk/\">\n<link rel=\"alternate\" hreflang=\"es\" href=\"https://example.com/es/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://example.com/\">"
+  },
+  {
+   "title": "Common mistake",
+   "text": "`en-uk` is wrong. The region code for the United Kingdom is `gb`, so use `en-gb`."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need return links?",
+   "a": "Yes. If page A lists page B, page B must list page A. Without return links search engines may ignore the annotations. Pasting the same full block on every version handles this."
+  },
+  {
+   "q": "HTML tags or sitemap?",
+   "a": "Either works. Sitemaps are easier when you have many pages or languages, because the head of each page stays small."
+  },
+  {
+   "q": "Can I target a region without a language?",
+   "a": "No. Hreflang always starts with a language. `gb` alone is invalid; use `en-gb`."
+  }
+ ],
+ "related": [
+  "meta-tag-generator",
+  "robots-sitemap-checker",
+  "json-ld-schema-generator",
+  "slug-generator"
+ ],
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "hubspot-property-name-generator",
+ "name": "HubSpot Property Internal Name Generator",
+ "category": "hubspot",
+ "order": 2,
+ "app_category": "BusinessApplication",
+ "title": "HubSpot Property Internal Name Generator and Checker",
+ "description": "Turn HubSpot property labels into valid internal names in bulk: lowercase, underscores, starts with a letter, no clashes with default properties or the hs_ prefix. Export a CSV for property creation.",
+ "h1": "HubSpot property internal name generator",
+ "card": "Turn property labels into clean, valid HubSpot internal names.",
+ "lede": "Paste property labels, one per line. Get a consistent internal name for each, with warnings for names that clash with HubSpot default properties, use the reserved `hs_` prefix, or duplicate each other. Copy the list or download a CSV.",
+ "keywords": [
+  "hubspot property",
+  "internal name",
+  "hubspot custom property",
+  "property naming",
+  "hubspot api name",
+  "hubspot admin"
+ ],
+ "answer_q": "What is a HubSpot property internal name?",
+ "answer": "It is the permanent name the API, imports, workflows and HubL use for a property. It is set when the property is created and cannot be changed later, so pick a clean, consistent one: lowercase letters, numbers and underscores, starting with a letter.",
+ "steps": [
+  "Pick the object the properties belong to (contacts, companies, deals or tickets).",
+  "Paste one property label per line.",
+  "Optionally add a team prefix such as `ops_` to group custom properties.",
+  "Fix any line marked as a clash.",
+  "Copy the names, or download the CSV to build properties or an import."
+ ],
+ "examples": [
+  {
+   "title": "Labels to internal names",
+   "input": "Lead Source (Detail)\n# of Seats\nRenewal Date",
+   "output": "lead_source_detail\nnumber_of_seats\nrenewal_date"
+  },
+  {
+   "title": "Clash with a default",
+   "input": "Job Title",
+   "output": "jobtitle already exists on contacts. Use the default property instead of creating a duplicate."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can I rename an internal name later?",
+   "a": "No. You can change a property's label at any time, but the internal name is fixed. To change it you have to create a new property and migrate the data."
+  },
+  {
+   "q": "Why avoid the hs_ prefix?",
+   "a": "HubSpot uses `hs_` for its own properties. Custom properties that start with it are confusing to read and can collide with properties HubSpot adds later."
+  },
+  {
+   "q": "Should I use a prefix for custom properties?",
+   "a": "Many admins prefix custom properties with a team or integration name (for example `ops_` or `sf_`) so they sort together and are easy to tell apart from defaults."
+  },
+  {
+   "q": "Does this create the properties in HubSpot?",
+   "a": "No. It generates names and a CSV. Create the properties in Settings > Properties, or via the CRM properties API."
+  }
+ ],
+ "related": [
+  "hubspot-import-column-mapper",
+  "hubspot-workflow-code-library",
+  "slug-generator",
+  "hubspot-seat-cost-calculator"
+ ],
+ "updated": "2026-12-05"
+}

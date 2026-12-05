@@ -1,0 +1,68 @@
+{
+ "slug": "mcp-server-directory",
+ "name": "Open-Source MCP Server Directory",
+ "category": "directories",
+ "order": 1,
+ "app_category": "DeveloperApplication",
+ "title": "Open-Source MCP Servers: Searchable Directory With Stars",
+ "description": "Search a curated list of open-source Model Context Protocol (MCP) servers and frameworks for Claude, Cursor and other AI clients, filter by language and sort by GitHub stars.",
+ "h1": "Open-source MCP server directory",
+ "card": "Search curated open-source MCP servers by task, language and stars.",
+ "lede": "A searchable list of open-source MCP servers, clients and frameworks from a curated GitHub library: scraping, browsers, code search, CRMs, memory and more. Search by what you need, then set one up with the MCP config builder.",
+ "keywords": [
+  "mcp servers",
+  "model context protocol",
+  "mcp directory",
+  "awesome mcp",
+  "claude mcp servers",
+  "open source mcp"
+ ],
+ "answer_q": "What is an MCP server?",
+ "answer": "An MCP (Model Context Protocol) server is a small program that gives an AI assistant such as Claude, Cursor or ChatGPT access to a tool or data source, for example a browser, a database or a CRM, through one standard interface.",
+ "steps": [
+  "Search for a task or product, such as \"browser\", \"hubspot\" or \"memory\".",
+  "Filter by language if you need a runtime you already have (TypeScript servers usually run with npx, Python with uvx).",
+  "Open the repository and read its setup instructions and license.",
+  "Use the MCP config builder to produce the config for your AI client."
+ ],
+ "examples": [
+  {
+   "title": "Find a scraping server",
+   "text": "Search `scrap` to see web scraping and crawling MCP servers sorted by stars."
+  },
+  {
+   "title": "CRM access",
+   "text": "Search `hubspot` to find community MCP servers for HubSpot."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are these servers safe to install?",
+   "a": "They are third-party code that runs on your machine with whatever access you give it. Read the code or stick to servers from known vendors, and never give a server more credentials than it needs."
+  },
+  {
+   "q": "How often is the list updated?",
+   "a": "When the curated library is updated. The date at the top of the data file shows the last refresh."
+  },
+  {
+   "q": "Does it include closed-source servers?",
+   "a": "No. Only public GitHub repositories are listed."
+  }
+ ],
+ "related": [
+  "mcp-config-builder",
+  "claude-code-skills-directory",
+  "open-source-alternatives",
+  "llm-token-counter"
+ ],
+ "sections": [
+  {
+   "h": "How this list is built",
+   "p": [
+    "Toolbench keeps a hand-curated library of GitHub repositories. This page is generated from that library's saved metadata: repository name, the description the authors wrote on GitHub, primary language and star count at the time it was saved. Inclusion is not an endorsement, and star counts change; open the repository for current details and its license.",
+    "Missing a repo? Use the contact page to suggest it."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

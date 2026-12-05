@@ -1,0 +1,73 @@
+{
+ "slug": "llm-token-counter",
+ "name": "LLM Token Counter and Cost Calculator",
+ "category": "ai",
+ "order": 1,
+ "app_category": "DeveloperApplication",
+ "vendor": [
+  "gpt-tokenizer-o200k.js"
+ ],
+ "title": "LLM Token Counter: Count Tokens and Estimate API Cost",
+ "description": "Count tokens in a prompt with the real o200k tokenizer used by recent OpenAI models, see characters and words per token, and estimate API cost per request and per month at your own prices.",
+ "h1": "LLM token counter and cost calculator",
+ "card": "Count prompt tokens and estimate API cost per request and month.",
+ "lede": "Paste a prompt, document or system message to count its tokens with the open-source o200k tokenizer. Enter your model's price per million tokens to see the cost of one request and of your monthly volume.",
+ "keywords": [
+  "token counter",
+  "llm tokens",
+  "tiktoken",
+  "gpt tokenizer",
+  "api cost calculator",
+  "prompt tokens",
+  "context window"
+ ],
+ "answer_q": "How many tokens is my text?",
+ "answer": "Paste it in and the tool counts it with the o200k_base tokenizer (the encoding used by GPT-4o and newer OpenAI models). English prose usually lands around four characters per token. Other providers such as Anthropic and Google use their own tokenizers, so treat the count as a close estimate for their models.",
+ "steps": [
+  "Paste your prompt or document.",
+  "Read the token, word and character counts.",
+  "Enter your model's input and output prices per million tokens from the provider's pricing page.",
+  "Enter expected output tokens and requests per month.",
+  "Read the cost per request and per month."
+ ],
+ "examples": [
+  {
+   "title": "Short sentence",
+   "input": "Hello world, this is a test.",
+   "output": "8 tokens (o200k_base)"
+  },
+  {
+   "title": "Cut costs before you send",
+   "text": "Convert HTML pages to Markdown with the HTML to Markdown converter before pasting them into a prompt; markup can make up most of the tokens."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why doesn't the count match Claude or Gemini exactly?",
+   "a": "Each provider trains its own tokenizer, so the same text splits into a different number of tokens. Use the provider's own token counting API when you need an exact figure for billing."
+  },
+  {
+   "q": "Why are there no built-in prices?",
+   "a": "Model prices change often and vary by tier, batch and caching discounts. Enter the current numbers from your provider's pricing page so the estimate is right for your account."
+  },
+  {
+   "q": "Is my prompt sent anywhere?",
+   "a": "No. The tokenizer runs in your browser. The first visit downloads the tokenizer file (about 2.8 MB), and nothing you paste leaves the page."
+  }
+ ],
+ "related": [
+  "html-to-markdown",
+  "mcp-config-builder",
+  "word-counter",
+  "llms-txt-generator"
+ ],
+ "sections": [
+  {
+   "h": "Library used",
+   "p": [
+    "Token counts come from [gpt-tokenizer](https://github.com/niieani/gpt-tokenizer) (MIT License), a JavaScript port of OpenAI's tiktoken, loaded from this site."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

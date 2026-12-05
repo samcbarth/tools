@@ -1,0 +1,60 @@
+{
+ "slug": "heading-structure-checker",
+ "name": "Heading Structure Checker",
+ "category": "seo",
+ "order": 21,
+ "app_category": "BusinessApplication",
+ "title": "Heading Structure Checker: H1 to H6 Outline From HTML",
+ "description": "Paste page HTML to see its H1 to H6 outline as a tree, and find missing H1s, multiple H1s, skipped levels, empty or duplicate headings and overly long ones. Runs in your browser.",
+ "h1": "Heading structure checker",
+ "card": "See a page's H1 to H6 outline and fix skipped or duplicate headings.",
+ "lede": "Paste the HTML of a page. You get its heading outline as an indented tree plus a list of problems that hurt accessibility and make the page harder for search engines and AI tools to understand.",
+ "keywords": [
+  "heading structure",
+  "h1 checker",
+  "heading hierarchy",
+  "html outline",
+  "h1 h2 h3",
+  "accessibility headings"
+ ],
+ "answer_q": "What is a correct heading structure?",
+ "answer": "One H1 that names the page, H2s for main sections, H3s inside H2s, and so on, without skipping levels (an H4 straight after an H2). Each heading should be unique and describe the content below it.",
+ "steps": [
+  "Open the page, view source (Ctrl+U) and copy all of it.",
+  "Paste the HTML into the box.",
+  "Read the outline to check the page reads logically.",
+  "Fix each issue listed, starting with H1 problems."
+ ],
+ "examples": [
+  {
+   "title": "Skipped level",
+   "input": "<h1>Pricing</h1><h3>Starter</h3>",
+   "output": "Skipped level: H3 after H1 (expected H2)"
+  },
+  {
+   "title": "Theme logos as H1",
+   "text": "Many themes wrap the logo in an H1 on every page, which gives the page two H1s. Change the logo to a plain link or div."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is more than one H1 bad for SEO?",
+   "a": "Google has said multiple H1s are not a ranking problem by themselves. One clear H1 is still the cleanest structure for readers, screen readers and AI tools, so the checker flags it as a warning."
+  },
+  {
+   "q": "Does it fetch my page?",
+   "a": "No. Browsers block one site from reading another, so paste the HTML yourself."
+  },
+  {
+   "q": "Why do skipped levels matter?",
+   "a": "Screen reader users jump between headings by level. A jump from H2 to H4 suggests missing content and makes the outline confusing."
+  }
+ ],
+ "related": [
+  "aeo-content-checker",
+  "meta-length-checker",
+  "robots-sitemap-checker",
+  "meta-tag-generator"
+ ],
+ "updated": "2026-12-05"
+}

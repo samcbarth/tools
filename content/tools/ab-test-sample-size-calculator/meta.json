@@ -1,0 +1,69 @@
+{
+ "slug": "ab-test-sample-size-calculator",
+ "name": "A/B Test Sample Size Calculator",
+ "category": "marketing",
+ "order": 11,
+ "app_category": "BusinessApplication",
+ "title": "A/B Test Sample Size Calculator: Visitors Needed per Variant",
+ "description": "Find how many visitors each variant needs before you start an A/B test, from baseline conversion rate, minimum detectable lift, confidence and power. Also estimates test duration.",
+ "h1": "A/B test sample size calculator",
+ "card": "Work out how much traffic an A/B test needs before you start it.",
+ "lede": "Enter your current conversion rate and the smallest lift worth detecting. The calculator returns the visitors needed per variant and, with your daily traffic, how many days the test should run.",
+ "keywords": [
+  "sample size",
+  "ab test sample size",
+  "minimum detectable effect",
+  "statistical power",
+  "test duration",
+  "mde"
+ ],
+ "answer_q": "How many visitors do I need for an A/B test?",
+ "answer": "It depends on your baseline conversion rate and the smallest lift you want to detect. Low baselines and small lifts need far more traffic. For example, a 5% baseline and a 20% relative lift need roughly 8,000 visitors per variant at 95% confidence and 80% power.",
+ "steps": [
+  "Enter the current conversion rate of the page or email.",
+  "Enter the minimum relative lift you care about, for example 10% or 20%.",
+  "Keep 95% confidence and 80% power unless you have a reason to change them.",
+  "Add daily visitors and the number of variants to get a duration.",
+  "Commit to that sample size before launching, and do not stop early."
+ ],
+ "examples": [
+  {
+   "title": "Signup page",
+   "input": "Baseline 3%, lift 20%, 95% / 80%, 2 variants, 1,000 visitors a day",
+   "output": "About 13,900 per variant, about 28 days"
+  },
+  {
+   "title": "Low traffic site",
+   "text": "If the duration comes out longer than six to eight weeks, test a bigger change (a new offer or page layout) rather than a button color, so the lift you need to detect is larger."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is minimum detectable effect?",
+   "a": "The smallest real improvement the test can reliably catch. Smaller effects need more visitors, roughly four times as many when you halve the effect."
+  },
+  {
+   "q": "What does 80% power mean?",
+   "a": "If the lift you entered is real, the test has an 80% chance of detecting it. The other 20% of the time it would wrongly come back flat."
+  },
+  {
+   "q": "Should I run tests for full weeks?",
+   "a": "Yes. Round the duration up to whole weeks so weekday and weekend behavior are both represented."
+  }
+ ],
+ "related": [
+  "ab-test-significance-calculator",
+  "landing-page-cro-checklist",
+  "cac-ltv-calculator",
+  "utm-builder"
+ ],
+ "sections": [
+  {
+   "h": "Where the rules in this tool come from",
+   "p": [
+    "The rule to fix sample size before launching, and the quick-reference approach to baseline and lift, come from the A/B testing playbook in the marketingskills repo. The formula is the standard two-proportion power calculation. The source is [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

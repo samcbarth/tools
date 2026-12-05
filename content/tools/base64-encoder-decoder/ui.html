@@ -1,0 +1,8 @@
+<div class="tabs" role="tablist"><button type="button" role="tab" id="b-enc" aria-selected="true">Encode</button><button type="button" role="tab" id="b-dec" aria-selected="false">Decode</button></div>
+<div class="field"><label for="b-in">Input</label><textarea id="b-in" class="mono">Toolbench: no uploads. Café ✓</textarea>
+<input id="b-file" type="file" aria-label="Open a file to encode"></div>
+<div class="checks"><label class="check"><input id="b-url" type="checkbox"> URL-safe (base64url)</label><label class="check"><input id="b-uri" type="checkbox"> Output as data URI (files)</label></div>
+<label for="b-out">Output</label>
+<textarea id="b-out" class="mono" readonly></textarea>
+<div class="btns"><button class="btn" id="b-copy" type="button">Copy</button><button class="btn secondary" id="b-dl" type="button">Download decoded bytes</button></div>
+<div id="b-st" class="status"></div>

@@ -1,0 +1,10 @@
+<div class="field"><label for="tk-in">Text</label><textarea id="tk-in" style="min-height:180px">You are a helpful assistant for a HubSpot consultant. Summarize the call notes below in five bullet points, then list next steps with owners and dates.</textarea></div>
+<div class="stats" id="tk-stats"></div>
+<div class="row">
+<div><label for="tk-pin">Input price <span class="hint">$ per 1M tokens</span></label><input id="tk-pin" type="number" min="0" step="0.01" placeholder="from pricing page"></div>
+<div><label for="tk-pout">Output price <span class="hint">$ per 1M tokens</span></label><input id="tk-pout" type="number" min="0" step="0.01" placeholder="from pricing page"></div>
+<div><label for="tk-out">Expected output tokens</label><input id="tk-out" type="number" min="0" value="500"></div>
+<div><label for="tk-n">Requests per month</label><input id="tk-n" type="number" min="0" value="1000"></div>
+</div>
+<div id="tk-cost" class="answer"></div>
+<div id="tk-st" class="status"></div>

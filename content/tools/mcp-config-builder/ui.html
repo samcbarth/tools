@@ -1,0 +1,22 @@
+<div class="row">
+<div><label for="mc-pre">Preset</label><select id="mc-pre"><option value="">Custom</option><option value="firecrawl" selected>Firecrawl (local)</option><option value="playwright">Playwright (local)</option><option value="reddit">Reddit MCP Buddy (local)</option><option value="context7">Context7 (remote)</option></select></div>
+<div><label for="mc-name">Server name</label><input id="mc-name" type="text"></div>
+<div><label for="mc-type">Transport</label><select id="mc-type"><option value="stdio">Local command (stdio)</option><option value="http">Remote URL (HTTP)</option></select></div>
+</div>
+<div id="mc-local">
+<div class="row two">
+<div><label for="mc-cmd">Command</label><input id="mc-cmd" type="text" placeholder="npx"></div>
+<div><label for="mc-args">Arguments <span class="hint">space separated</span></label><input id="mc-args" type="text" placeholder="-y package-name"></div>
+</div>
+<div class="field"><label for="mc-env">Environment variables <span class="hint">one KEY=value per line</span></label><textarea id="mc-env" class="mono" style="min-height:60px"></textarea></div>
+</div>
+<div id="mc-remote" hidden>
+<div class="field"><label for="mc-url">Server URL</label><input id="mc-url" type="url" placeholder="https://example.com/mcp"></div>
+<div class="field"><label for="mc-head">Headers <span class="hint">one Name=value per line</span></label><textarea id="mc-head" class="mono" style="min-height:60px"></textarea></div>
+</div>
+<div class="tabs" role="tablist" id="mc-tabs"><button type="button" data-c="desktop" aria-selected="true">Claude Desktop</button><button type="button" data-c="code" aria-selected="false">Claude Code</button><button type="button" data-c="cursor" aria-selected="false">Cursor</button><button type="button" data-c="vscode" aria-selected="false">VS Code</button></div>
+<div id="mc-where" class="status"></div>
+<label for="mc-out">Config</label>
+<textarea id="mc-out" class="mono" readonly style="min-height:200px"></textarea>
+<div class="btns"><button class="btn" id="mc-copy" type="button">Copy</button></div>
+<div id="mc-cli-wrap"><label for="mc-cli">Claude Code command</label><div id="mc-cli" class="out"></div></div>

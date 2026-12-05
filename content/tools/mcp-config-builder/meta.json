@@ -1,0 +1,69 @@
+{
+ "slug": "mcp-config-builder",
+ "name": "MCP Server Config Builder",
+ "category": "ai",
+ "order": 2,
+ "app_category": "DeveloperApplication",
+ "title": "MCP Config Builder: JSON for Claude Desktop, Claude Code, Cursor and VS Code",
+ "description": "Fill in an MCP server's command, arguments and environment variables (or a remote URL) once and get the config for Claude Desktop, Claude Code (.mcp.json and CLI), Cursor and VS Code.",
+ "h1": "MCP server config builder",
+ "card": "Write one MCP server config and get it for every AI client.",
+ "lede": "Model Context Protocol servers are set up with a slightly different JSON shape in every client. Enter the server once (a local command or a remote URL) and copy the exact config for Claude Desktop, Claude Code, Cursor or VS Code.",
+ "keywords": [
+  "mcp",
+  "model context protocol",
+  "mcp config",
+  "claude desktop config",
+  "mcp.json",
+  "cursor mcp",
+  "vs code mcp"
+ ],
+ "answer_q": "How do I add an MCP server to Claude or Cursor?",
+ "answer": "Local servers are described by a command, arguments and environment variables under `mcpServers` in Claude Desktop, Claude Code's `.mcp.json` and Cursor's `mcp.json`. VS Code uses a `servers` key with a `type` field. Remote servers use a URL instead of a command. Pick your client below and copy the matching block.",
+ "steps": [
+  "Pick a preset or enter the server name.",
+  "For a local server, enter the command (often npx or uvx), the arguments and any environment variables such as API keys.",
+  "For a remote server, choose HTTP and enter its URL and any headers.",
+  "Choose your client tab and copy the config.",
+  "Paste it into the file named under the output, then restart the client."
+ ],
+ "examples": [
+  {
+   "title": "Firecrawl in Claude Desktop",
+   "output": "{\n  \"mcpServers\": {\n    \"firecrawl\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"firecrawl-mcp\"],\n      \"env\": { \"FIRECRAWL_API_KEY\": \"fc-YOUR_API_KEY\" }\n    }\n  }\n}"
+  },
+  {
+   "title": "Claude Code one-liner",
+   "output": "claude mcp add firecrawl -e FIRECRAWL_API_KEY=fc-YOUR_API_KEY -- npx -y firecrawl-mcp"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is the Claude Desktop config file?",
+   "a": "Open Claude Desktop, go to Settings > Developer > Edit Config. It opens `claude_desktop_config.json`. Merge the server into the existing `mcpServers` object rather than replacing the file."
+  },
+  {
+   "q": "Is it safe to put API keys in these files?",
+   "a": "They are stored in plain text on your machine. Do not commit project files such as `.mcp.json` with real keys to a public repository; use placeholders or environment variables."
+  },
+  {
+   "q": "Where do I find MCP servers?",
+   "a": "See the open-source MCP server directory on Toolbench, built from a curated GitHub library."
+  }
+ ],
+ "related": [
+  "mcp-server-directory",
+  "claude-code-skills-directory",
+  "llm-token-counter",
+  "json-formatter"
+ ],
+ "sections": [
+  {
+   "h": "Presets",
+   "p": [
+    "Preset commands are copied from each server's own README: [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server), [mcp-playwright](https://github.com/executeautomation/mcp-playwright), [reddit-mcp-buddy](https://github.com/karanb192/reddit-mcp-buddy) and [context7](https://github.com/upstash/context7). Check the README for the latest options."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

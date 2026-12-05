@@ -1,0 +1,60 @@
+{
+ "slug": "url-encoder-decoder",
+ "name": "URL Encoder and Decoder",
+ "category": "data",
+ "order": 14,
+ "app_category": "DeveloperApplication",
+ "title": "URL Encode and Decode Online: Percent-Encoding and Query Parser",
+ "description": "Percent-encode or decode URLs and query strings, and break any URL into its parts and parameters in a readable table. Runs in your browser.",
+ "h1": "URL encoder and decoder",
+ "card": "Percent-encode, decode and break apart URLs and query strings.",
+ "lede": "Encode text for safe use in a URL, decode a messy tracking link, or paste a full URL to see its host, path and every query parameter decoded.",
+ "keywords": [
+  "url encode",
+  "url decode",
+  "percent encoding",
+  "query string",
+  "urlencode",
+  "parse url"
+ ],
+ "answer_q": "How do I decode a URL?",
+ "answer": "Paste the URL and choose Decode. Sequences like `%20` and `%3D` turn back into spaces and equals signs. The parts table also lists each query parameter with its decoded value.",
+ "steps": [
+  "Paste a URL or a piece of text.",
+  "Choose Encode component, Encode full URL, or Decode.",
+  "Copy the result.",
+  "Read the parts table to inspect host, path and parameters."
+ ],
+ "examples": [
+  {
+   "title": "Encode a search phrase",
+   "input": "crm & email tools",
+   "output": "crm%20%26%20email%20tools"
+  },
+  {
+   "title": "Read a tracking link",
+   "text": "Paste a long ad or email link to see every `utm_` and click-id parameter decoded in the table."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between encoding a component and a full URL?",
+   "a": "Component encoding escapes everything except letters, digits and `-_.!~*'()`, which is right for a single parameter value. Full URL encoding keeps `:/?&=#` so the link still works."
+  },
+  {
+   "q": "Why do I see + instead of %20?",
+   "a": "HTML forms encode spaces as `+` in query strings. Tick Treat + as space when decoding those."
+  },
+  {
+   "q": "Is anything sent to a server?",
+   "a": "No. Encoding and parsing use the browser's built-in functions."
+  }
+ ],
+ "related": [
+  "utm-builder",
+  "base64-encoder-decoder",
+  "slug-generator",
+  "jwt-decoder"
+ ],
+ "updated": "2026-12-05"
+}

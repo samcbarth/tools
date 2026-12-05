@@ -1,0 +1,74 @@
+{
+ "slug": "ab-test-significance-calculator",
+ "name": "A/B Test Significance Calculator",
+ "category": "marketing",
+ "order": 10,
+ "app_category": "BusinessApplication",
+ "title": "A/B Test Significance Calculator: Is Your Result Real?",
+ "description": "Enter visitors and conversions for control and variant to get conversion rates, relative lift, p-value, confidence and a 95% interval for the difference. Free, in your browser.",
+ "h1": "A/B test significance calculator",
+ "card": "Check whether an A/B test winner is statistically significant.",
+ "lede": "Enter visitors and conversions for each version. The calculator runs a two-proportion z-test and tells you the lift, the p-value and whether the difference clears your confidence threshold.",
+ "keywords": [
+  "ab test",
+  "a/b test",
+  "statistical significance",
+  "p-value",
+  "conversion rate",
+  "split test",
+  "confidence"
+ ],
+ "answer_q": "How do I know if my A/B test result is significant?",
+ "answer": "Compare the two conversion rates with a two-proportion z-test. If the p-value is below 0.05 (95% confidence), the difference is unlikely to be random noise. This calculator does the math and also shows the confidence interval for the lift.",
+ "steps": [
+  "Enter visitors (or sessions, or recipients) for control A.",
+  "Enter conversions for control A.",
+  "Enter the same two numbers for variant B.",
+  "Pick a confidence level, usually 95%.",
+  "Read the verdict, lift and interval before you call a winner."
+ ],
+ "examples": [
+  {
+   "title": "Landing page headline test",
+   "input": "A: 5,000 visitors, 200 sign-ups\nB: 5,000 visitors, 250 sign-ups",
+   "output": "A 4.00%, B 5.00%, lift +25%, p about 0.016, significant at 95%"
+  },
+  {
+   "title": "Email subject test",
+   "text": "Use recipients as visitors and clicks (not opens) as conversions. Apple Mail Privacy Protection inflates opens, so clicks are the steadier metric."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can I stop the test as soon as it turns significant?",
+   "a": "No. Checking repeatedly and stopping at the first significant reading raises the false positive rate. Decide the sample size up front with the sample size calculator and run to that number."
+  },
+  {
+   "q": "What confidence level should I use?",
+   "a": "95% is the common default. Use 90% for low-risk changes where speed matters, and 99% for changes that are expensive to reverse."
+  },
+  {
+   "q": "Is this a one-tailed or two-tailed test?",
+   "a": "Two-tailed. It asks whether B differs from A in either direction, which is the safer default."
+  },
+  {
+   "q": "What if I tested more than two variants?",
+   "a": "Compare each variant with control separately, and be stricter (for example 99%) because every extra comparison adds another chance of a false positive."
+  }
+ ],
+ "related": [
+  "ab-test-sample-size-calculator",
+  "utm-builder",
+  "headline-analyzer",
+  "landing-page-cro-checklist"
+ ],
+ "sections": [
+  {
+   "h": "Where the rules in this tool come from",
+   "p": [
+    "The test discipline here (hypothesis first, fixed sample size, no early stopping, one variable per test) follows the A/B testing playbook in the marketingskills repo. The source is [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

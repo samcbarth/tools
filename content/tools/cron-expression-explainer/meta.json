@@ -1,0 +1,61 @@
+{
+ "slug": "cron-expression-explainer",
+ "name": "Cron Expression Explainer",
+ "category": "data",
+ "order": 16,
+ "app_category": "DeveloperApplication",
+ "title": "Cron Expression Explainer: Plain English and Next Run Times",
+ "description": "Paste a cron expression to read it in plain English and see the next 10 run times in your time zone. Supports ranges, steps, lists and @daily shortcuts.",
+ "h1": "Cron expression explainer",
+ "card": "Turn a cron schedule into plain English and its next run times.",
+ "lede": "Type a five-field cron expression and get a plain English description plus the next ten times it will run, so you can confirm a schedule before you deploy it.",
+ "keywords": [
+  "cron",
+  "crontab",
+  "cron expression",
+  "cron schedule",
+  "cron generator",
+  "next run"
+ ],
+ "answer_q": "How do I read a cron expression?",
+ "answer": "A standard cron expression has five fields: minute, hour, day of month, month and day of week. `*` means every value, `*/15` means every 15th, `1-5` is a range and `1,15` is a list. So `0 9 * * 1-5` runs at 9:00 every weekday.",
+ "steps": [
+  "Type or paste a cron expression, or pick a preset.",
+  "Read the plain English description.",
+  "Check the next run times, shown in your browser's time zone.",
+  "Copy the expression into your crontab, GitHub Action or scheduler."
+ ],
+ "examples": [
+  {
+   "title": "Every weekday morning",
+   "input": "0 9 * * 1-5",
+   "output": "At 09:00, Monday through Friday."
+  },
+  {
+   "title": "Every 15 minutes",
+   "input": "*/15 * * * *",
+   "output": "Every 15 minutes."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which time zone do schedules use?",
+   "a": "Cron runs in the server's time zone. GitHub Actions schedules use UTC. This tool shows times in your browser's zone, with a UTC option."
+  },
+  {
+   "q": "What if both day of month and day of week are set?",
+   "a": "Standard cron runs when either one matches. `0 0 1 * 1` runs on the 1st of the month and on every Monday."
+  },
+  {
+   "q": "Does it support seconds or the year field?",
+   "a": "No. It covers the standard five-field format used by crontab, GitHub Actions and most schedulers."
+  }
+ ],
+ "related": [
+  "timestamp-converter",
+  "regex-tester",
+  "json-formatter",
+  "jwt-decoder"
+ ],
+ "updated": "2026-12-05"
+}

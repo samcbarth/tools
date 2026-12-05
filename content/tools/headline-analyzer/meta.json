@@ -1,0 +1,68 @@
+{
+ "slug": "headline-analyzer",
+ "name": "Headline Analyzer",
+ "category": "marketing",
+ "order": 12,
+ "app_category": "BusinessApplication",
+ "title": "Headline Analyzer: Check Clarity, Specificity and Length",
+ "description": "Paste a headline or page title and get a checklist on clarity, specificity, length, numbers, buzzwords, passive voice and search truncation, based on open-source copywriting rules.",
+ "h1": "Headline analyzer",
+ "card": "Score a headline on clarity, specificity and length.",
+ "lede": "Paste up to ten headline options, one per line. Each gets a checklist based on copywriting principles (clarity over cleverness, specific over vague, benefits over features) and they are ranked side by side.",
+ "keywords": [
+  "headline analyzer",
+  "headline checker",
+  "title checker",
+  "copywriting",
+  "blog title",
+  "landing page headline"
+ ],
+ "answer_q": "What makes a good headline?",
+ "answer": "A good headline says what the reader gets in plain words, is specific (a number, timeframe or concrete outcome), avoids buzzwords and exclamation points, and fits in about 60 characters so search results do not cut it off.",
+ "steps": [
+  "Paste one or more headline options, one per line.",
+  "Pick the context: landing page, blog post or search title.",
+  "Read the checklist for each line and fix the failed checks.",
+  "Compare the options in the ranking table and test the top two."
+ ],
+ "examples": [
+  {
+   "title": "Vague vs specific",
+   "input": "Supercharge your workflow!\nCut weekly reporting from 4 hours to 15 minutes",
+   "output": "Line 2 passes specificity and buzzword checks; line 1 fails both and uses an exclamation point."
+  },
+  {
+   "title": "Outcome without pain formula",
+   "text": "\"Get [outcome] without [pain]\" is one of the structures the copywriting playbook suggests, for example \"Clean CRM data without spreadsheet cleanup\"."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is the score a prediction of click-through rate?",
+   "a": "No. It counts how many writing checks pass. Only a real test with your audience tells you which headline performs better. Use the A/B test tools for that."
+  },
+  {
+   "q": "How long should a headline be?",
+   "a": "For search results, keep page titles near 50 to 60 characters. On a landing page, length matters less than clarity, but six to twelve words is a comfortable range to aim for."
+  },
+  {
+   "q": "Which words count as buzzwords?",
+   "a": "Words that sound impressive but say little, such as `leverage`, `synergy`, `revolutionary`, `best-in-class` and `cutting-edge`. The full list shows when a check fails."
+  }
+ ],
+ "related": [
+  "email-subject-line-checker",
+  "meta-length-checker",
+  "landing-page-cro-checklist",
+  "ab-test-significance-calculator"
+ ],
+ "sections": [
+  {
+   "h": "Where the rules in this tool come from",
+   "p": [
+    "The checks follow the copywriting and CRO playbooks in the marketingskills repo: clarity over cleverness, benefits over features, specificity over vagueness, no exclamation points, and the headline formulas listed there. The source is [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

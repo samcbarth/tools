@@ -1,0 +1,68 @@
+{
+ "slug": "claude-code-skills-directory",
+ "name": "Claude Code Skills and Plugins Directory",
+ "category": "directories",
+ "order": 2,
+ "app_category": "DeveloperApplication",
+ "title": "Claude Code Skills Directory: Open-Source Skills, Plugins and Agents",
+ "description": "Search a curated list of open-source Claude Code skills, plugins and agent skill packs on GitHub: marketing, SEO, coding workflows, memory and token savers. Filter by language, sort by stars.",
+ "h1": "Claude Code skills and plugins directory",
+ "card": "Find open-source Claude Code skills, plugins and agent packs.",
+ "lede": "A searchable list of open-source skill packs, plugins and agent setups for Claude Code and other coding agents, taken from a curated GitHub library. Search by job to be done and open the repo for install steps.",
+ "keywords": [
+  "claude code skills",
+  "agent skills",
+  "claude code plugins",
+  "claude skills",
+  "skill.md",
+  "ai agent skills"
+ ],
+ "answer_q": "What are Claude Code skills?",
+ "answer": "Skills are folders with a `SKILL.md` file of instructions (plus optional scripts and references) that Claude loads when a task matches. They package a repeatable workflow, such as an SEO audit or a deploy checklist, so the agent follows it without you re-explaining it each time.",
+ "steps": [
+  "Search for the job you want help with, such as \"seo\", \"marketing\" or \"memory\".",
+  "Open the repository and read its README and license.",
+  "Install it as the README describes, usually by copying the skill folder into ~/.claude/skills or adding a plugin marketplace.",
+  "Restart Claude Code and ask for the task to see the skill load."
+ ],
+ "examples": [
+  {
+   "title": "Marketing skills",
+   "text": "Search `marketing` to find packs with copywriting, CRO and SEO skills, like the one several Toolbench tools draw their rules from."
+  },
+  {
+   "title": "Token savers",
+   "text": "Search `token` for skills and tools that reduce context and output size."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do skills cost tokens when not in use?",
+   "a": "Only a short description of each installed skill sits in context; the full instructions load when the skill is used. Installing hundreds still adds up, so keep the ones you use."
+  },
+  {
+   "q": "Do these work outside Claude Code?",
+   "a": "Many skill packs also support Codex, Cursor, Gemini CLI and other agents. Check each README."
+  },
+  {
+   "q": "Are they safe?",
+   "a": "Skills can include scripts that run on your machine. Read them before installing, as you would any code."
+  }
+ ],
+ "related": [
+  "mcp-server-directory",
+  "mcp-config-builder",
+  "open-source-alternatives",
+  "llm-token-counter"
+ ],
+ "sections": [
+  {
+   "h": "How this list is built",
+   "p": [
+    "Toolbench keeps a hand-curated library of GitHub repositories. This page is generated from that library's saved metadata: repository name, the description the authors wrote on GitHub, primary language and star count at the time it was saved. Inclusion is not an endorsement, and star counts change; open the repository for current details and its license.",
+    "Missing a repo? Use the contact page to suggest it."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

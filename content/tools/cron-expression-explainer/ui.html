@@ -1,0 +1,10 @@
+<div class="row">
+<div class="field"><label for="cr-in">Cron expression</label><input id="cr-in" type="text" value="0 9 * * 1-5" autocomplete="off" spellcheck="false" style="font-family:var(--mono)"></div>
+<div class="field"><label for="cr-pre">Presets</label><select id="cr-pre"><option value="">Choose a preset</option><option>*/5 * * * *</option><option>0 * * * *</option><option>0 9 * * 1-5</option><option>30 2 * * *</option><option>0 0 * * 0</option><option>0 0 1 * *</option><option>0 8 1,15 * *</option><option>@daily</option><option>@weekly</option></select></div>
+</div>
+<label class="check"><input id="cr-utc" type="checkbox"> Show times in UTC</label>
+<label>Meaning</label>
+<div id="cr-txt" class="answer" style="font-size:1rem"></div>
+<div id="cr-st" class="status"></div>
+<label>Next 10 runs</label>
+<div id="cr-next" class="out"></div>

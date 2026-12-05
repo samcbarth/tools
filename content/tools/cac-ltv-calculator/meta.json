@@ -1,0 +1,70 @@
+{
+ "slug": "cac-ltv-calculator",
+ "name": "CAC, LTV and Payback Calculator",
+ "category": "marketing",
+ "order": 15,
+ "app_category": "BusinessApplication",
+ "title": "CAC LTV Calculator: Customer Lifetime Value, CAC and Payback",
+ "description": "Calculate customer acquisition cost, lifetime value, LTV to CAC ratio and CAC payback months from spend, new customers, revenue per customer, gross margin and churn. Free.",
+ "h1": "CAC, LTV and payback calculator",
+ "card": "Work out CAC, lifetime value, LTV:CAC and payback period.",
+ "lede": "Enter what you spent on sales and marketing, how many customers it brought in, and your revenue, margin and churn. Get CAC, LTV, the LTV to CAC ratio and how many months it takes to earn the acquisition cost back.",
+ "keywords": [
+  "cac",
+  "ltv",
+  "ltv cac ratio",
+  "customer lifetime value",
+  "payback period",
+  "unit economics",
+  "saas metrics"
+ ],
+ "answer_q": "How do I calculate LTV to CAC?",
+ "answer": "CAC is sales and marketing spend divided by new customers. LTV is monthly revenue per customer times gross margin, divided by monthly churn. Divide LTV by CAC. A ratio around 3 or higher is the common benchmark for a healthy subscription business; payback is CAC divided by monthly gross profit per customer.",
+ "steps": [
+  "Enter total sales and marketing spend for a period.",
+  "Enter the number of new customers won in that period.",
+  "Enter average monthly revenue per customer and gross margin.",
+  "Enter monthly churn (the share of customers who cancel each month).",
+  "Read CAC, LTV, the ratio and payback months."
+ ],
+ "examples": [
+  {
+   "title": "Small SaaS",
+   "input": "Spend $30,000, 60 new customers, $150/month, 80% margin, 3% churn",
+   "output": "CAC $500, LTV $4,000, LTV:CAC 8.0, payback 4.2 months"
+  },
+  {
+   "title": "Agency retainer",
+   "text": "Use retainer value per month as revenue and the share of clients who leave each month as churn. A 24-month average retention is about 4.2% monthly churn."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What should count in CAC?",
+   "a": "Everything spent to win new customers in the period: ad spend, sales and marketing salaries and commissions, tools and agency fees. Leaving out salaries makes CAC look far better than it is."
+  },
+  {
+   "q": "Why use gross margin in LTV?",
+   "a": "Revenue is not profit. Multiplying by gross margin shows what a customer actually contributes after the cost of serving them."
+  },
+  {
+   "q": "What if churn is very low?",
+   "a": "LTV gets very large as churn approaches zero. Many teams cap the lifetime at three to five years so the number stays realistic. Use the lifetime cap field."
+  }
+ ],
+ "related": [
+  "hubspot-seat-cost-calculator",
+  "ab-test-sample-size-calculator",
+  "utm-builder",
+  "landing-page-cro-checklist"
+ ],
+ "sections": [
+  {
+   "h": "Where the rules in this tool come from",
+   "p": [
+    "The metric set (CAC, LTV, LTV to CAC, payback) follows the revops and pricing playbooks in the marketingskills repo. The formulas are the standard subscription unit economics definitions. The source is [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

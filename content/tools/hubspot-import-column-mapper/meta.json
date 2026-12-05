@@ -1,0 +1,61 @@
+{
+ "slug": "hubspot-import-column-mapper",
+ "name": "HubSpot Import Column Mapper",
+ "category": "hubspot",
+ "order": 3,
+ "app_category": "BusinessApplication",
+ "title": "HubSpot Import Column Mapper: Match CSV Headers to Properties",
+ "description": "Map spreadsheet column headers to HubSpot contact, company and deal property internal names before an import. Renames headers so HubSpot auto-matches them and flags missing unique identifiers.",
+ "h1": "HubSpot import column mapper",
+ "card": "Match CSV headers to HubSpot properties before you import.",
+ "lede": "Paste or open a CSV. Each column is matched to the closest HubSpot default property (contacts, companies or deals), you can override any match, and the tool gives you the same file with headers renamed so HubSpot's import maps them automatically.",
+ "keywords": [
+  "hubspot import",
+  "csv import",
+  "hubspot column mapping",
+  "import contacts hubspot",
+  "hubspot properties",
+  "data migration"
+ ],
+ "answer_q": "How do I make HubSpot map my import columns automatically?",
+ "answer": "Name each column header after the HubSpot property's internal name or exact label, for example `email`, `firstname`, `lastname`, `company`. HubSpot's import tool matches those automatically, so only genuinely new columns need manual mapping or a new property.",
+ "steps": [
+  "Choose the object you are importing: contacts, companies or deals.",
+  "Paste the CSV or open the file.",
+  "Check each suggested match and change any that are wrong.",
+  "Fix the warnings, especially a missing unique identifier (email for contacts, domain for companies).",
+  "Download the renamed CSV and import it in HubSpot under CRM > Import."
+ ],
+ "examples": [
+  {
+   "title": "Messy export headers",
+   "input": "E-mail Address, First, Last, Org, Title, Mobile",
+   "output": "email, firstname, lastname, company, jobtitle, mobilephone"
+  },
+  {
+   "title": "Unmatched column",
+   "text": "A column such as `Webinar Attended` with no default match is marked New property. Create it first (use the property name generator) or map it during import."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which column deduplicates contacts?",
+   "a": "Email. HubSpot uses email to update existing contacts instead of creating duplicates. For companies it is the company domain name. Without these, every row becomes a new record."
+  },
+  {
+   "q": "Is my CSV uploaded?",
+   "a": "No. The file is read and rewritten in your browser."
+  },
+  {
+   "q": "Can I import contacts and companies together?",
+   "a": "Yes, HubSpot supports importing two associated objects from one file. Map the contact columns and the company columns (company name and domain) in HubSpot's import screen; this tool handles one object's headers at a time."
+  }
+ ],
+ "related": [
+  "csv-cleaner",
+  "email-list-cleaner",
+  "hubspot-property-name-generator",
+  "csv-json-converter"
+ ],
+ "updated": "2026-12-05"
+}

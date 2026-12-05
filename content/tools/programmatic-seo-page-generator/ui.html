@@ -1,0 +1,21 @@
+<div class="field"><label for="ps-csv">Data CSV <span class="hint">(header row + one row per page)</span></label>
+<textarea id="ps-csv" class="mono" style="min-height:110px">app,category,benefit,setup_minutes
+Slack,chat,deal alerts in a channel,10
+Gmail,email,emails logged to the right contact,5
+Zoom,video,meetings recorded on the timeline,15</textarea>
+<input id="ps-file" type="file" accept=".csv,text/csv" aria-label="Open a CSV file"></div>
+<div class="row two">
+<div class="field"><label for="ps-title">Title template</label><input id="ps-title" type="text" value="HubSpot + {{app}} integration: setup in {{setup_minutes}} minutes"></div>
+<div class="field"><label for="ps-slug">Slug template</label><input id="ps-slug" type="text" value="hubspot-{{app}}-integration"></div>
+</div>
+<div class="field"><label for="ps-meta">Meta description template</label><input id="ps-meta" type="text" value="Connect HubSpot and {{app}} for {{benefit}}. Step-by-step setup that takes about {{setup_minutes}} minutes."></div>
+<div class="field"><label for="ps-body">Body template <span class="hint">(HTML or Markdown)</span></label>
+<textarea id="ps-body" class="mono">## What does the HubSpot {{app}} integration do?
+It gives your team {{benefit}}, so {{category}} activity shows up in the CRM without copy and paste.
+
+## How long does setup take?
+About {{setup_minutes}} minutes from the HubSpot App Marketplace.</textarea></div>
+<div class="btns"><button class="btn" id="ps-run" type="button">Generate pages</button><button class="btn secondary" id="ps-csvout" type="button">Download CSV</button><button class="btn secondary" id="ps-json" type="button">Download JSON</button><button class="btn secondary" id="ps-html" type="button">Download HTML bundle</button></div>
+<div class="stats" id="ps-stats"></div>
+<ul class="checklist" id="ps-iss"></ul>
+<div class="table-wrap" id="ps-prev"></div>

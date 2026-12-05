@@ -1,0 +1,15 @@
+<div class="row">
+<div><label for="hp-obj">Object</label><select id="hp-obj"><option value="contacts">Contacts</option><option value="companies">Companies</option><option value="deals">Deals</option><option value="tickets">Tickets</option></select></div>
+<div><label for="hp-pre">Prefix <span class="hint">optional, e.g. ops_</span></label><input id="hp-pre" type="text" value=""></div>
+<div><label for="hp-type">Field type for CSV</label><select id="hp-type"><option>string</option><option>number</option><option>date</option><option>enumeration</option><option>bool</option></select></div>
+</div>
+<div class="field"><label for="hp-in">Property labels <span class="hint">(one per line)</span></label>
+<textarea id="hp-in" style="min-height:140px">Lead Source (Detail)
+# of Seats
+Renewal Date
+Job Title
+HS Score Override
+Customer Tier
+Customer tier</textarea></div>
+<div class="table-wrap" id="hp-tbl"></div>
+<div class="btns"><button class="btn" id="hp-copy" type="button">Copy internal names</button><button class="btn secondary" id="hp-dl" type="button">Download CSV</button></div>

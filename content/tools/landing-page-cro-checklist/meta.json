@@ -1,0 +1,67 @@
+{
+ "slug": "landing-page-cro-checklist",
+ "name": "Landing Page CRO Checklist",
+ "category": "marketing",
+ "order": 16,
+ "app_category": "BusinessApplication",
+ "title": "Landing Page CRO Checklist: Score Your Page in 5 Minutes",
+ "description": "Interactive conversion rate optimization checklist for landing pages: value proposition, headline, CTA, trust, objections and friction. Get a score, a fix list and test ideas. Free.",
+ "h1": "Landing page CRO checklist",
+ "card": "Audit a landing page against a conversion checklist and get a fix list.",
+ "lede": "Open your landing page next to this checklist and tick what is true. You get a score per area, a prioritized fix list (value proposition first, because it has the most impact) and A/B test ideas to try next.",
+ "keywords": [
+  "cro checklist",
+  "landing page checklist",
+  "conversion rate optimization",
+  "landing page audit",
+  "cro audit"
+ ],
+ "answer_q": "How do I audit a landing page for conversions?",
+ "answer": "Work from highest to lowest impact: value proposition clarity, headline, call to action, trust signals, objection handling, then friction. Fix gaps in that order, then A/B test the biggest remaining question.",
+ "steps": [
+  "Open the landing page in another tab or on your phone.",
+  "Go through each section and tick the statements that are true.",
+  "Read the score per section.",
+  "Copy the fix list, which is ordered by impact.",
+  "Pick one fix to A/B test using the sample size calculator."
+ ],
+ "examples": [
+  {
+   "title": "Typical first audit",
+   "text": "Most pages pass the CTA basics and fail on specificity and proof: a vague headline, no numbers, and testimonials without names."
+  },
+  {
+   "title": "Share with a client",
+   "text": "Copy the fix list as text and paste it into an email, a HubSpot task or a ticket."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is value proposition first?",
+   "a": "If visitors do not understand what the page offers, nothing below it matters. The CRO playbook this checklist is based on rates value proposition clarity as the highest-impact area."
+  },
+  {
+   "q": "Is the score saved?",
+   "a": "Your ticks stay in this browser (local storage) so you can come back. Nothing is sent anywhere."
+  },
+  {
+   "q": "Does a perfect score mean the page converts well?",
+   "a": "No. It means the page follows good practice. Conversion depends on the offer, traffic quality and price. Test changes to know what works."
+  }
+ ],
+ "related": [
+  "headline-analyzer",
+  "ab-test-sample-size-calculator",
+  "ab-test-significance-calculator",
+  "og-preview"
+ ],
+ "sections": [
+  {
+   "h": "Where the rules in this tool come from",
+   "p": [
+    "The sections and their order of impact follow the CRO analysis framework in the marketingskills repo: value proposition, headline, CTA, visual hierarchy, trust, objections and friction. The source is [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

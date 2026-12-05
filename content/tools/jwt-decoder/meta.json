@@ -1,0 +1,59 @@
+{
+ "slug": "jwt-decoder",
+ "name": "JWT Decoder",
+ "category": "data",
+ "order": 15,
+ "app_category": "DeveloperApplication",
+ "title": "JWT Decoder: Read JSON Web Token Header, Claims and Expiry",
+ "description": "Decode a JSON Web Token to read its header and payload, see issued and expiry times in plain dates, and check whether it has expired. Nothing is uploaded.",
+ "h1": "JWT decoder",
+ "card": "Decode a JSON Web Token and check its claims and expiry.",
+ "lede": "Paste a JWT to read its header and payload as formatted JSON. Time claims like `exp` and `iat` are converted to readable dates, and the tool tells you if the token has expired.",
+ "keywords": [
+  "jwt",
+  "json web token",
+  "decode jwt",
+  "jwt parser",
+  "bearer token",
+  "exp claim"
+ ],
+ "answer_q": "How do I decode a JWT?",
+ "answer": "A JWT is three Base64URL parts separated by dots: header, payload and signature. Paste the token here and the first two parts are decoded into JSON. The signature is shown but not verified, because that needs the issuer's secret or public key.",
+ "steps": [
+  "Copy the token, without the word Bearer.",
+  "Paste it into the token box.",
+  "Read the header (algorithm and key id) and payload (claims).",
+  "Check the expiry line to see if the token is still valid."
+ ],
+ "examples": [
+  {
+   "title": "Check why an API call fails",
+   "text": "If an API returns 401, decode the access token. An `exp` time in the past means it expired and must be refreshed."
+  },
+  {
+   "title": "Read scopes",
+   "text": "Many OAuth providers put granted scopes in a `scope` or `scp` claim, which shows up in the payload table."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is it safe to paste a token here?",
+   "a": "The token never leaves your browser. Even so, a live token grants access to whatever it is for, so prefer expired or test tokens and never share a live one."
+  },
+  {
+   "q": "Does this verify the signature?",
+   "a": "No. Verification needs the signing secret or the issuer's public key. This tool only reads the contents."
+  },
+  {
+   "q": "What do iat, nbf and exp mean?",
+   "a": "Issued at, not before, and expires at. All three are Unix timestamps in seconds."
+  }
+ ],
+ "related": [
+  "base64-encoder-decoder",
+  "json-formatter",
+  "timestamp-converter",
+  "url-encoder-decoder"
+ ],
+ "updated": "2026-12-05"
+}

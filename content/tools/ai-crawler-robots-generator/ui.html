@@ -1,0 +1,10 @@
+<div class="row">
+<div><label for="ai-pre">Preset</label><select id="ai-pre"><option value="custom">Custom</option><option value="train" selected>Block training, allow AI search</option><option value="all">Block all AI crawlers</option><option value="none">Allow all AI crawlers</option></select></div>
+<div><label for="ai-paths">Also block these paths for all bots <span class="hint">optional, comma separated</span></label><input id="ai-paths" type="text" placeholder="/admin/, /cart/"></div>
+<div><label for="ai-sm">Sitemap URL <span class="hint">optional</span></label><input id="ai-sm" type="url" placeholder="https://example.com/sitemap.xml"></div>
+</div>
+<div class="table-wrap" id="ai-tbl"></div>
+<label for="ai-out">robots.txt</label>
+<textarea id="ai-out" class="mono" readonly style="min-height:240px"></textarea>
+<div class="btns"><button class="btn" id="ai-copy" type="button">Copy</button><button class="btn secondary" id="ai-dl" type="button">Download robots.txt</button></div>
+<p class="status">User-triggered fetchers (ChatGPT-User, Google-NotebookLM and similar) may ignore robots.txt. Use server rules for hard blocks.</p>

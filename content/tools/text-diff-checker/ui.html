@@ -1,0 +1,19 @@
+<div class="row two">
+<div class="field"><label for="d-a">Original</label><textarea id="d-a" class="mono">Toolbench runs in your browser.
+Nothing is uploaded.
+Tools: 20
+Contact: email</textarea></div>
+<div class="field"><label for="d-b">Changed</label><textarea id="d-b" class="mono">Toolbench runs in your browser.
+Nothing you paste is uploaded.
+Tools: 48
+Contact: email
+News: weekly</textarea></div>
+</div>
+<div class="checks">
+<label class="check"><input id="d-ws" type="checkbox"> Ignore whitespace</label>
+<label class="check"><input id="d-case" type="checkbox"> Ignore case</label>
+</div>
+<div class="btns"><button class="btn" id="d-run" type="button">Compare</button><button class="btn secondary" id="d-copy" type="button">Copy unified diff</button></div>
+<div class="stats" id="d-stats"></div>
+<div id="d-out" class="out diff-out" aria-live="polite"></div>
+<style>.diff-out{word-break:normal;overflow-x:auto}.diff-out div{white-space:pre-wrap;padding:0 6px;border-radius:3px}.diff-out .add{background:rgba(76,196,151,.16)}.diff-out .del{background:rgba(255,107,107,.16)}.diff-out ins{background:rgba(76,196,151,.45);text-decoration:none}.diff-out del{background:rgba(255,107,107,.45);text-decoration:none}</style>

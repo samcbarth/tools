@@ -1,0 +1,65 @@
+{
+ "slug": "text-diff-checker",
+ "name": "Text Diff Checker",
+ "category": "data",
+ "order": 10,
+ "app_category": "DeveloperApplication",
+ "title": "Text Diff Checker: Compare Two Texts Line by Line, Free",
+ "description": "Paste two versions of a text, config or code file and see every added, removed and changed line highlighted, with word-level detail. Runs in your browser.",
+ "h1": "Text diff checker",
+ "card": "Compare two versions of text or code and highlight what changed.",
+ "lede": "Paste the original on the left and the new version on the right. Added lines show in green, removed lines in red, and changed words are marked inside each line.",
+ "keywords": [
+  "diff",
+  "compare text",
+  "text compare",
+  "diff checker",
+  "code diff",
+  "difference"
+ ],
+ "answer_q": "How do I compare two blocks of text?",
+ "answer": "Paste the original text into the first box and the changed text into the second, then press Compare. The tool lines them up with a longest-common-subsequence diff and marks each line as added, removed or unchanged.",
+ "steps": [
+  "Paste the original text into Original.",
+  "Paste the new version into Changed.",
+  "Pick whether to ignore whitespace or letter case.",
+  "Press Compare and read the highlighted result.",
+  "Copy the unified diff if you need to share it."
+ ],
+ "examples": [
+  {
+   "title": "Spot a changed setting",
+   "input": "Original: timeout=30\\nretries=3\nChanged:  timeout=60\\nretries=3",
+   "output": "- timeout=30\n+ timeout=60\n  retries=3"
+  },
+  {
+   "title": "Contract or policy edits",
+   "text": "Paste two versions of a paragraph to see exactly which words a reviewer changed, without relying on tracked changes."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is my text uploaded anywhere?",
+   "a": "No. The comparison runs in JavaScript on this page. Nothing leaves your browser."
+  },
+  {
+   "q": "How large can the texts be?",
+   "a": "A few thousand lines each works well. Very large files can take a few seconds because the algorithm compares every line against every other line."
+  },
+  {
+   "q": "What is a unified diff?",
+   "a": "It is the plain text format Git and patch tools use: lines starting with `-` were removed, lines starting with `+` were added, and lines starting with a space are unchanged."
+  },
+  {
+   "q": "Can it ignore indentation changes?",
+   "a": "Yes. Tick Ignore whitespace and lines that differ only in spaces or tabs count as the same."
+  }
+ ],
+ "related": [
+  "json-formatter",
+  "regex-tester",
+  "case-converter",
+  "word-counter"
+ ],
+ "updated": "2026-12-05"
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "cold-email-checker",
+ "name": "Cold Email Checker",
+ "category": "marketing",
+ "order": 14,
+ "app_category": "BusinessApplication",
+ "title": "Cold Email Checker: Length, Reading Level, Ask and Cliches",
+ "description": "Paste a cold email to check word count, reading grade, you-versus-I balance, number of asks and links, template cliches and jargon, using rules from an open-source cold email playbook.",
+ "h1": "Cold email checker",
+ "card": "Review a cold email for length, cliches and a single clear ask.",
+ "lede": "Paste a cold email draft. The checker flags length, reading level, how much it talks about you versus the reader, how many asks and links it has, and the opening lines that make emails look templated.",
+ "keywords": [
+  "cold email",
+  "cold email checker",
+  "sales email",
+  "outreach email",
+  "email copy",
+  "prospecting email"
+ ],
+ "answer_q": "What makes a good cold email?",
+ "answer": "Short, about the reader's world, with one low-friction ask. The marketingskills cold email playbook recommends 25 to 75 words, an observation tied to a real problem, one proof point, and a simple question instead of a 30-minute meeting request.",
+ "steps": [
+  "Paste the email body (and the subject on the first line if you like, starting with Subject:).",
+  "Read the stats: words, reading grade, you-to-I ratio.",
+  "Fix every item marked Fix, starting with length and the ask.",
+  "Recheck, then send yourself a test before it goes to a prospect."
+ ],
+ "examples": [
+  {
+   "title": "Templated opener",
+   "input": "I hope this email finds you well. My name is Sam and I work at...",
+   "output": "Fix: cliche opener, talks about the sender first."
+  },
+  {
+   "title": "Good shape",
+   "text": "Observation, problem, proof, ask: \"Saw you are hiring two HubSpot admins. That usually means the portal outgrew its setup. We cleaned up a similar 40-seat portal in three weeks. Worth a look?\""
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the checker count you versus I?",
+   "a": "Emails that talk about the reader's situation read as relevant; emails full of \"we\" and \"I\" read as a pitch. The playbook's advice is to lead with their world, not yours."
+  },
+  {
+   "q": "How is reading grade calculated?",
+   "a": "With the Flesch-Kincaid grade formula, which uses sentence length and syllables per word. Lower is easier. Most cold emails read best below grade 8."
+  },
+  {
+   "q": "Does this send or store my email?",
+   "a": "No. It runs in your browser and nothing is saved."
+  }
+ ],
+ "related": [
+  "email-subject-line-checker",
+  "word-counter",
+  "headline-analyzer",
+  "email-list-cleaner"
+ ],
+ "sections": [
+  {
+   "h": "Where the rules in this tool come from",
+   "p": [
+    "Checks for brevity (25 to 75 words), one low-friction ask, peer tone, no HTML or multiple links, and the list of cliches and jargon to avoid come from the cold-email playbook in the marketingskills repo. The source is [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

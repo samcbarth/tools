@@ -1,6 +1,6 @@
 # Toolbench (tools.samcbarth.com)
 
-20 free browser tools for marketers, developers and small business, plus a news section (Toolbench Dispatch). Part of the samcbarth.com site network; shared rules live in `C:\SamSites\NETWORK.md`.
+48 free browser tools for marketers, HubSpot admins, developers and small business, plus a news section (Toolbench Dispatch). Part of the samcbarth.com site network; shared rules live in `C:\SamSites\NETWORK.md`.
 
 Every tool runs entirely in the visitor's browser. Nothing a visitor enters is uploaded.
 
@@ -39,7 +39,7 @@ Rules from NETWORK.md: original write-up only, every fact from the linked source
 - `content/tools/<slug>/ui.html` (inputs, buttons, outputs)
 - `assets/tools/<slug>.js` (the logic; use the `TB` helpers in `assets/site.js` for copy, download, CSV parsing)
 
-Categories: `marketing`, `seo`, `data`, `text`, `images`, `utilities` (defined in `build.py`). Optional `"vendor": ["file.js"]` loads a file from `assets/vendor/`.
+Categories: `hubspot`, `marketing`, `seo`, `data`, `text`, `images`, `ai`, `utilities`, `directories` (defined in `build.py`). Optional `"vendor": ["file.js"]` loads a file from `assets/vendor/`.
 
 In copy fields, `` `code` `` and `[label](url)` are supported.
 
@@ -71,3 +71,13 @@ Then in the GitHub repo: Settings, Pages, source `main` / root, custom domain `t
 - AdSense approval and ad unit ids (config above).
 - HubSpot contact form GUID (optional; meetings link works now).
 - GitHub repo and push: not created yet, waiting on Sam's yes.
+
+## Data-driven tools (GitHub Library)
+
+`python build_data.py` regenerates `assets/data/*.json` from Sam's local GitHub Library (`OneDrive/Desktop/GITHUBS/index.json`) and HubSpot's Apache-2.0 sample-workflow-custom-code repo. Run it, then `python build.py`, whenever the library changes. It feeds:
+- `mcp-server-directory`, `claude-code-skills-directory`, `open-source-alternatives` (public repo metadata only; `samcbarth/*` repos are skipped)
+- `hubspot-workflow-code-library`
+
+Several checkers port rules from MIT-licensed repos in the library and credit them on the page: coreyhaines31/marketingskills (A/B tests, headlines, subject lines, cold email, CRO, CAC/LTV, programmatic SEO) and AgriciDaniel/claude-seo (AEO checker, AI crawler list). HubSpot's public API spec repo was left out on purpose: its README says it is not licensed for external use.
+
+Vendored libraries in `assets/vendor/` (all MIT): `qrcode.js`, `marked.js` 18.4.0, `turndown.js` 7.2.5, `gpt-tokenizer-o200k.js` (gpt-tokenizer 4.1.2, o200k encoding bundled to an IIFE with esbuild, about 2.8 MB, loaded only on the token counter page).

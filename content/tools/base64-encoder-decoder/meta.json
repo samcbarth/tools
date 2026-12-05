@@ -1,0 +1,61 @@
+{
+ "slug": "base64-encoder-decoder",
+ "name": "Base64 Encoder and Decoder",
+ "category": "data",
+ "order": 13,
+ "app_category": "DeveloperApplication",
+ "title": "Base64 Encode and Decode Online: Text and Files, UTF-8 Safe",
+ "description": "Encode text or files to Base64 and decode Base64 back to text. UTF-8 safe, supports URL-safe Base64 and data URIs. Runs entirely in your browser.",
+ "h1": "Base64 encoder and decoder",
+ "card": "Encode or decode Base64 text, files and data URIs.",
+ "lede": "Paste text to encode it, paste Base64 to decode it, or open a file to get its Base64 string or data URI. Emoji and accented characters are handled as UTF-8.",
+ "keywords": [
+  "base64",
+  "encode",
+  "decode",
+  "data uri",
+  "base64url",
+  "btoa"
+ ],
+ "answer_q": "How do I decode a Base64 string?",
+ "answer": "Paste the Base64 string into the input, choose Decode, and the original text appears. The tool accepts standard and URL-safe Base64, with or without `=` padding.",
+ "steps": [
+  "Pick Encode or Decode.",
+  "Paste your text or Base64 string, or open a file to encode.",
+  "Tick URL-safe if the string goes into a URL or JWT.",
+  "Copy the result."
+ ],
+ "examples": [
+  {
+   "title": "Encode text",
+   "input": "hello world",
+   "output": "aGVsbG8gd29ybGQ="
+  },
+  {
+   "title": "Basic auth header",
+   "input": "user:pass",
+   "output": "dXNlcjpwYXNz (send as Authorization: Basic dXNlcjpwYXNz)"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is Base64 encryption?",
+   "a": "No. Base64 only changes how bytes are written. Anyone can decode it, so never treat it as a way to hide passwords or keys."
+  },
+  {
+   "q": "What is URL-safe Base64?",
+   "a": "It swaps `+` for `-` and `/` for `_` and usually drops `=` padding, so the string can sit in a URL or a JWT without escaping."
+  },
+  {
+   "q": "Why does my decoded text look garbled?",
+   "a": "The original was probably binary (an image or PDF), not text. Decode it as a file instead, or check that the string was not cut off."
+  }
+ ],
+ "related": [
+  "url-encoder-decoder",
+  "jwt-decoder",
+  "image-compressor",
+  "json-formatter"
+ ],
+ "updated": "2026-12-05"
+}

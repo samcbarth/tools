@@ -1,0 +1,61 @@
+{
+ "slug": "meta-tag-generator",
+ "name": "Meta Tag Generator",
+ "category": "seo",
+ "order": 24,
+ "app_category": "DeveloperApplication",
+ "title": "Meta Tag Generator: Title, Description, Open Graph and Twitter Tags",
+ "description": "Generate a complete set of head tags: title, meta description, canonical, robots, Open Graph and Twitter card tags, with length checks and a search result preview. Free, in your browser.",
+ "h1": "Meta tag generator",
+ "card": "Generate title, description, canonical, Open Graph and Twitter tags.",
+ "lede": "Fill in the page details once and copy a ready-to-paste block of head tags: title, description, canonical, robots, Open Graph and Twitter card tags, with a search result preview and length warnings.",
+ "keywords": [
+  "meta tag generator",
+  "meta tags",
+  "open graph",
+  "twitter card",
+  "canonical tag",
+  "seo tags"
+ ],
+ "answer_q": "Which meta tags does a page need?",
+ "answer": "Every page needs a unique `<title>`, a `meta description`, a `canonical` link and a viewport tag. Add Open Graph (`og:title`, `og:description`, `og:image`, `og:url`) and a Twitter card so links look right when shared. Robots tags are only needed to block indexing or link following.",
+ "steps": [
+  "Enter the page title and description.",
+  "Enter the page's canonical URL and the share image URL.",
+  "Pick robots settings (leave index, follow for normal pages).",
+  "Check the preview and length warnings.",
+  "Copy the block into the page's <head>."
+ ],
+ "examples": [
+  {
+   "title": "Product page",
+   "input": "Title: HubSpot onboarding in 30 days\nURL: https://example.com/onboarding",
+   "output": "<title>HubSpot onboarding in 30 days</title>\n<link rel=\"canonical\" href=\"https://example.com/onboarding\">\n<meta property=\"og:title\" ...>"
+  },
+  {
+   "title": "HubSpot pages",
+   "text": "HubSpot fills title, description and canonical from page settings. Paste only the extra Open Graph or Twitter tags into Settings > Advanced > Head HTML."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long should a title and description be?",
+   "a": "Search results usually show about 50 to 60 characters of a title and about 150 to 160 of a description. Longer text is cut off, so put the important words first."
+  },
+  {
+   "q": "What size should the share image be?",
+   "a": "1200 by 630 pixels works across Facebook, LinkedIn and X. Keep text in the center so cropping does not cut it."
+  },
+  {
+   "q": "Do meta keywords matter?",
+   "a": "No. Google ignores the keywords meta tag, so this generator leaves it out."
+  }
+ ],
+ "related": [
+  "meta-length-checker",
+  "og-preview",
+  "json-ld-schema-generator",
+  "hreflang-generator"
+ ],
+ "updated": "2026-12-05"
+}

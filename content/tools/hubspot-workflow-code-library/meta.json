@@ -1,0 +1,68 @@
+{
+ "slug": "hubspot-workflow-code-library",
+ "name": "HubSpot Workflow Custom Code Library",
+ "category": "hubspot",
+ "order": 4,
+ "app_category": "DeveloperApplication",
+ "title": "HubSpot Workflow Custom Code Examples: Searchable Library",
+ "description": "Search 26 ready-made HubSpot workflow custom code actions (Node.js and Python) from HubSpot's open-source samples: format phone numbers, capitalize names, dedupe contacts, rotate leads, create renewal deals and more.",
+ "h1": "HubSpot workflow custom code library",
+ "card": "Search HubSpot's sample custom code actions and copy one into a workflow.",
+ "lede": "Browse HubSpot's open-source collection of custom code workflow actions. Search by task, read what each snippet does, and copy the code straight into a Custom code action in Operations Hub Professional or Enterprise.",
+ "keywords": [
+  "hubspot custom code",
+  "workflow custom code",
+  "hubspot workflow",
+  "operations hub",
+  "custom coded action",
+  "hubspot node.js"
+ ],
+ "answer_q": "How do I use custom code in a HubSpot workflow?",
+ "answer": "Add a Custom code action to a workflow (Operations Hub Professional or Enterprise), choose Node.js or Python, add any secrets the code needs (such as a private app token), map input properties, paste the code and define outputs. Test it on one record before turning the workflow on.",
+ "steps": [
+  "Search for the task you need, for example \"phone\" or \"renewal\".",
+  "Open a result to read what it does and see the code.",
+  "Copy the code.",
+  "In HubSpot, add a Custom code action, add the secret the code reads (for example a private app access token), and paste the code.",
+  "Test with a single enrolled record before activating."
+ ],
+ "examples": [
+  {
+   "title": "Clean name capitalization",
+   "text": "`capitalize_name.js` turns `ANGUS` into `Angus` and `o'connor` into `O'Connor` on the contact record."
+  },
+  {
+   "title": "Renewal deals",
+   "text": "`create_renewal_deal_and_associate_with_company.js` creates the next renewal deal when a deal closes and associates it with the company."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which HubSpot plan includes custom code actions?",
+   "a": "Custom code actions are part of Operations Hub (Data Hub) Professional and Enterprise."
+  },
+  {
+   "q": "Do these samples work as is?",
+   "a": "They are starting points written by HubSpot and the community, some several years old. Check the property names, secret names and the HubSpot client library version before using them on live data."
+  },
+  {
+   "q": "What license are they under?",
+   "a": "Apache License 2.0, from HubSpot's sample-workflow-custom-code repository on GitHub. Keep the license notice if you redistribute them."
+  }
+ ],
+ "related": [
+  "hubspot-property-name-generator",
+  "hubspot-import-column-mapper",
+  "json-formatter",
+  "hubspot-seat-cost-calculator"
+ ],
+ "sections": [
+  {
+   "h": "Source and license",
+   "p": [
+    "All snippets come from [HubSpot/sample-workflow-custom-code](https://github.com/HubSpot/sample-workflow-custom-code), licensed under the Apache License 2.0. Toolbench only indexes and displays them; each result links to the original file."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

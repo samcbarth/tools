@@ -1,0 +1,71 @@
+{
+ "slug": "markdown-to-html",
+ "name": "Markdown to HTML Converter",
+ "category": "data",
+ "order": 11,
+ "app_category": "DeveloperApplication",
+ "vendor": [
+  "marked.js"
+ ],
+ "title": "Markdown to HTML Converter: Free, Live Preview, No Upload",
+ "description": "Convert Markdown to clean HTML with a live preview. Supports GitHub-style tables, task lists and code blocks. Copy or download the HTML. Runs in your browser.",
+ "h1": "Markdown to HTML converter",
+ "card": "Turn Markdown into clean HTML with a live preview.",
+ "lede": "Type or paste Markdown and get the HTML instantly, with a rendered preview underneath. Useful for CMS fields, emails and README snippets.",
+ "keywords": [
+  "markdown",
+  "html",
+  "md to html",
+  "converter",
+  "gfm",
+  "markdown preview"
+ ],
+ "answer_q": "How do I convert Markdown to HTML?",
+ "answer": "Paste the Markdown into the box. The tool parses it with the open-source `marked` library (GitHub Flavored Markdown on by default) and shows the HTML and a preview. Copy the HTML or download it as a file.",
+ "steps": [
+  "Paste or type Markdown into the input box.",
+  "Leave GitHub Flavored Markdown on for tables and task lists.",
+  "Read the rendered preview to check the result.",
+  "Copy the HTML or download it as an .html file."
+ ],
+ "examples": [
+  {
+   "title": "Heading and list",
+   "input": "## Pricing\n- Free\n- Pro",
+   "output": "<h2>Pricing</h2>\n<ul>\n<li>Free</li>\n<li>Pro</li>\n</ul>"
+  },
+  {
+   "title": "HubSpot rich text",
+   "text": "Draft in Markdown, convert here, then paste the HTML into a HubSpot rich text module's source code view."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is the HTML safe to paste into my site?",
+   "a": "Raw HTML inside your Markdown passes through unchanged. If the Markdown came from someone else, review it before publishing, because it can contain scripts."
+  },
+  {
+   "q": "Which Markdown flavor is supported?",
+   "a": "CommonMark plus GitHub Flavored Markdown: tables, strikethrough, task lists and autolinks."
+  },
+  {
+   "q": "Does it add CSS?",
+   "a": "No. You get plain semantic HTML that picks up your site's existing styles."
+  }
+ ],
+ "related": [
+  "html-to-markdown",
+  "word-counter",
+  "text-diff-checker",
+  "meta-length-checker"
+ ],
+ "sections": [
+  {
+   "h": "Library used",
+   "p": [
+    "Parsing is done by [marked](https://github.com/markedjs/marked), MIT License, loaded from this site."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}

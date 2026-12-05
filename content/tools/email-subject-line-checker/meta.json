@@ -1,0 +1,73 @@
+{
+ "slug": "email-subject-line-checker",
+ "name": "Email Subject Line Checker",
+ "category": "marketing",
+ "order": 13,
+ "app_category": "BusinessApplication",
+ "title": "Email Subject Line Checker: Length, Spam Words and Preview Text",
+ "description": "Check email subject lines and preview text for length, spam trigger words, all caps, fake Re: and Fwd:, emojis and personalization. Separate rules for cold outreach and marketing email.",
+ "h1": "Email subject line checker",
+ "card": "Check subject lines and preview text before you hit send.",
+ "lede": "Paste subject lines (one per line) and an optional preview text. Pick cold outreach or marketing email, since the two follow different rules, and get a pass or fix list for each line with a mobile inbox preview.",
+ "keywords": [
+  "subject line checker",
+  "email subject line",
+  "spam words",
+  "preview text",
+  "cold email subject",
+  "subject line tester"
+ ],
+ "answer_q": "What makes a good email subject line?",
+ "answer": "For marketing email, a clear subject of roughly 40 to 60 characters paired with preview text that adds new information. For cold outreach, the marketingskills cold email playbook recommends 2 to 4 lowercase words that look like they came from a colleague, with no pitch, urgency, emoji or first name.",
+ "steps": [
+  "Choose Cold outreach or Marketing email.",
+  "Paste one or more subject lines, one per line.",
+  "Add the preview text (preheader) if you have one.",
+  "Fix any line marked Fix, then compare the inbox preview."
+ ],
+ "examples": [
+  {
+   "title": "Cold outreach",
+   "input": "Quick question about your HubSpot setup!!!\nhubspot cleanup",
+   "output": "Line 1: too long, exclamation points. Line 2: passes the 2 to 4 word, lowercase rule."
+  },
+  {
+   "title": "Newsletter",
+   "input": "Subject: December HubSpot changes you should know\nPreview: Three settings to check before year end",
+   "output": "Subject 47 characters, preview adds new detail: passes."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do spam words really get emails blocked?",
+   "a": "Filters today weigh sender reputation and authentication (SPF, DKIM, DMARC) far more than single words. Spammy wording still hurts trust with readers and can add to a filter's score, so the checker flags it as a warning, not a block."
+  },
+  {
+   "q": "Should I put the recipient's first name in the subject?",
+   "a": "For marketing email it can help when the data is clean. The cold email playbook advises against it in cold outreach, because it reads as a template."
+  },
+  {
+   "q": "What is preview text?",
+   "a": "The snippet inboxes show after the subject. If you leave it empty, the inbox grabs the first text in your email, often \"View in browser\"."
+  },
+  {
+   "q": "Are fake Re: and Fwd: prefixes OK?",
+   "a": "No. They trick the reader into thinking there is an existing thread, which damages trust and can break anti-spam rules."
+  }
+ ],
+ "related": [
+  "cold-email-checker",
+  "headline-analyzer",
+  "email-list-cleaner",
+  "utm-builder"
+ ],
+ "sections": [
+  {
+   "h": "Where the rules in this tool come from",
+   "p": [
+    "The cold outreach rules (2 to 4 words, lowercase, no fake Re:, no pitch, no first name) and the marketing email length guidance (40 to 60 character subjects, 90 to 140 character preview text) come from the cold-email and emails playbooks in the marketingskills repo. The source is [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) on GitHub, used under its open-source license. Toolbench rewrote the logic to run in your browser."
+   ]
+  }
+ ],
+ "updated": "2026-12-05"
+}
