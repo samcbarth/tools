@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+User-agent: AhrefsSiteAudit
+Disallow: /
+
 Sitemap: https://tools.samcbarth.com/sitemap.xml
